@@ -1,0 +1,135 @@
+{
+  "timeline_id": "3862f59e8d8c354e",
+  "fps": 24,
+  "frames": 1440,
+  "edition": "silent picture cut from the approved shot plates, before final subtitle and timeline overlays",
+  "events": {
+    "first_stay": 514,
+    "second_stay": 541,
+    "door_crossing": 878,
+    "rocket_departure": 963,
+    "first_exposure": 980,
+    "second_exposure": 991,
+    "moon": 1044
+  },
+  "shots": [
+    {
+      "shot": "mv-dial",
+      "in_frame": 0,
+      "out_frame_exclusive": 90,
+      "layers": [
+        "blender"
+      ]
+    },
+    {
+      "shot": "mv-crt",
+      "in_frame": 90,
+      "out_frame_exclusive": 279,
+      "layers": [
+        "blender"
+      ]
+    },
+    {
+      "shot": "al-arrival",
+      "in_frame": 279,
+      "out_frame_exclusive": 467,
+      "layers": [
+        "seedance",
+        "canvas"
+      ]
+    },
+    {
+      "shot": "hl-stay",
+      "in_frame": 467,
+      "out_frame_exclusive": 558,
+      "layers": [
+        "code2video"
+      ]
+    },
+    {
+      "shot": "al-navigation",
+      "in_frame": 558,
+      "out_frame_exclusive": 648,
+      "layers": [
+        "threejs",
+        "canvas"
+      ]
+    },
+    {
+      "shot": "al-switchyard",
+      "in_frame": 648,
+      "out_frame_exclusive": 756,
+      "layers": [
+        "threejs"
+      ]
+    },
+    {
+      "shot": "hl-glass",
+      "in_frame": 756,
+      "out_frame_exclusive": 893,
+      "layers": [
+        "imagegen",
+        "canvas"
+      ]
+    },
+    {
+      "shot": "hl-rail",
+      "in_frame": 893,
+      "out_frame_exclusive": 991,
+      "layers": [
+        "canvas"
+      ]
+    },
+    {
+      "shot": "hl-expose",
+      "in_frame": 991,
+      "out_frame_exclusive": 1044,
+      "layers": [
+        "canvas"
+      ]
+    },
+    {
+      "shot": "al-chrome",
+      "in_frame": 1044,
+      "out_frame_exclusive": 1206,
+      "layers": [
+        "seedance",
+        "canvas"
+      ]
+    },
+    {
+      "shot": "al-chrome-lift",
+      "in_frame": 1206,
+      "out_frame_exclusive": 1260,
+      "layers": [
+        "seedance",
+        "canvas",
+        "threejs"
+      ]
+    },
+    {
+      "shot": "hl-vault",
+      "in_frame": 1260,
+      "out_frame_exclusive": 1368,
+      "layers": [
+        "threejs"
+      ]
+    },
+    {
+      "shot": "mv-ack",
+      "in_frame": 1368,
+      "out_frame_exclusive": 1394,
+      "layers": [
+        "code2video"
+      ]
+    },
+    {
+      "shot": "mv-tail",
+      "in_frame": 1394,
+      "out_frame_exclusive": 1440,
+      "layers": [
+        "seedance"
+      ]
+    }
+  ]
+}

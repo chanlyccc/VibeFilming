@@ -1,25 +1,33 @@
-# VibeFilming 2.0 · AI Music Video Director
+# VibeFilming 2.0 · AI 音乐视频导演
 
-Turn a song into a beat-synced music video. VibeFilming analyzes the audio and visual material before writing the script. Its Director Plan chooses how to make each shot, then cuts the shots and lyric captions on the same frame timeline.
+[English](README.en.md) · [作品放映室](docs/examples/README.md) · [本地安装](SETUP.md)
 
-给 VF2.0 一首歌，可以用真实素材讲故事，用 Seedance 生成表演镜头，再用 Blender、Three.js、Canvas 或 WebGL 做镜头与叠层。你可以在导演画布查看每个切点，指定几秒重剪，然后对照前后版本。
+**同一句「STAY」唱了两遍，第二遍该怎么拍？** 在《末班信号》里，我们把这个词放进站台的电子屏。人声进来前，屏幕先暗两帧。歌手一开口，整块字牌亮起来，字和镜头一起震动，再各自回弹。两次落点分别在第 514 和 541 帧。
 
-![A paper boat generated with Seedance cuts to a code-rendered title on the music cue](docs/examples/paper-boat.gif)
+![《末班信号》实拍感生成镜头。一位乘客站在粉色灯箱旁，青蓝色列车驶过雨夜站台。](docs/examples/nightline-arrival.gif)
 
-**Watch with sound** · [Paper boat, 6 seconds](docs/examples/mixed-instrumental.mp4) · [Lyric captions, 9 seconds](docs/examples/lyrics.mp4) · [Shot timing and music credits](docs/examples/README.md)
+**《末班信号》** · 60 秒 · 14 镜。上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。往后看，同一列车还会穿过像素夜城、液态铬轨道和三维拱廊。[下载完整无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [逐镜时间线与工具](docs/examples/nightline-cues.json)
 
-## How a song becomes a cut
+VibeFilming 把一首歌、一个创意和手头的素材放进同一张导演画布。你可以听着歌写下「这两秒还不够狠」，回到那一镜调整字光、机位或切点，再把两版放在同一帧比较。
 
-| Stage | What you can inspect |
-|---|---|
-| Inputs | Parallel analysis of audio and footage. Inspect beat candidates, energy, sections and available lyric timings in `analysis.json`. Instrumentals use the music events directly. |
-| Director Plan | A script, shot lengths, camera moves, renderer choices and intended cut points. The art direction records palette, lighting and key art or reference constraints. |
-| Shot production | Generate video with Seedance, reuse supplied footage, or render code-driven shots. Blender handles 3D scenes. Three.js, Canvas and WebGL handle programmable motion. Code2Video can also overlay a generated shot. |
-| Review and export | Compare revisions, inspect shot receipts and adjust a time range. FFmpeg assembles the original soundtrack, picture and timed subtitles. Studio provides MP4, SRT and an offline HTML viewing package for a completed timeline. |
+## 戴上耳机，看两种完全不同的卡点
 
-## Run locally
+| PHASE / 01 · 原创电子乐 × WebGL 产品片 | SIGNAL / EARTH · 太空摄影 × 节拍剪辑 |
+| --- | --- |
+| [![音响组件在第二次重拍散开，冷色声场转暖](docs/examples/phase-01-drop.gif)](docs/examples/phase-01-excerpt.mp4) | [![极光与地平线交替，ORBIT 字样随乐句出现](docs/examples/signal-earth-orbit.gif)](docs/examples/signal-earth-excerpt.mp4) |
+| **听 45 秒那一下。** 前一镜的隧道收成一线，低音落下，金属弧片从中心爆开，灯光切成暖色。17 个镜头由同一份 WebGL 场景绘制，配乐也是为这支片合成的。[7.5 秒有声片段](docs/examples/phase-01-excerpt.mp4) · [60 秒完整版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/phase-01.mp4) | **看地球怎样越剪越快。** 开场给城市灯火留四拍；到极光段，切点收紧到一拍，四个动词依次占满画面。25.7 秒剪出 27 个切点，镜头全部来自已有的 NASA 太空摄影。[5.2 秒有声片段](docs/examples/signal-earth-excerpt.mp4) · [完整版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/signal-earth.mp4) |
 
-Use a source checkout with Python 3.10–3.13. Python 3.12 is the version used for the release check.
+## 一句反馈能改到哪一帧？
+
+「20～22 秒的 STAY 卡点不够有冲击力。」这是《末班信号》制作时的一条反馈。下面**左边是上一版，右边是定稿**。盯住第一个词头。左边的 STAY 已经亮着。右边先熄灯，再让四个字母撑满站牌。两边从同一帧起播，时间窗都是 20.50–23.00 秒。
+
+![两版站牌同步播放，右侧在词头放大 STAY 后回弹](docs/examples/stay-word-ab.gif)
+
+另一个难剪的地方在 **36.58 秒**。上一镜还是挂满雨滴的车窗，下一镜已经是像素电车。编导让窗柱先扫过镜头，像素街区从遮挡后露出来，列车沿同一方向接着走。这个转场可以逐帧看。[看车窗转像素电车](docs/examples/window-to-pixels.gif) · [下载原帧率 A/B](docs/examples/stay-word-ab.mp4) · [反馈改片 skill](skills/vf2-mv-revision/SKILL.md)
+
+## 换一首自己的歌
+
+支持纯音乐、带歌词的歌和已有的视频素材。在 macOS 或 Linux 上准备 Python 3.10–3.13，然后运行：
 
 ```sh
 git clone https://github.com/chanlyccc/VibeFilming.git
@@ -27,33 +35,22 @@ cd VibeFilming
 bash setup.sh
 ```
 
-Open the generated `vibefilming.config.json` and set **`ark.api_key`** to your Volcengine Ark API key. The director, visual review, Seedream images and Seedance video use this credential. Your Ark account needs access to the model IDs in `ark.models`.
+在生成的 `vibefilming.config.json` 里填一次 **`ark.api_key`**，即可供已开通的方舟文本、视觉、Seedream 和 Seedance 模型共用。运行 `.venv/bin/python agentmain.py --open-studio`，上传一首歌，试试这个 brief：
 
-```sh
-.venv/bin/python agentmain.py --open-studio
-```
+> 做一支 15 秒的夜班车 MV。前四拍留在车窗外，副歌第一拍穿过玻璃进到车厢。让歌词出现在车内电子屏上。先给我看分镜和预定切点。
 
-Studio prints its local URL and defaults to `http://127.0.0.1:8764/`. Upload an audio file and describe the desired cut. For example, “做一段 15 秒 MV。前四拍保留长镜头，副歌第一拍切入三维场景，保留原曲，并给我看逐镜时间线。”
+Studio 会把音频和画面分析汇总到 `analysis.json`，再写剧本。Director Plan 为每镜选素材、视频模型或代码渲染器。你可以在画布里检查它为什么这么选，最后导出 MP4、SRT 和离线放映包。[制作流程](docs/VF2.md) · [接口与凭据](docs/API.md)
 
-**Try the pipeline without a cloud key.** After setup, this test generates a local source clip, renders a code title and captions, composes the movie and verifies that changing a subtitle reuses the existing shots.
+想先体验一次本地出片，安装后可以直接运行这个免云端 key 的例子。它生成测试素材、渲染标题、合成字幕，然后改一次字幕并核对镜头复用。
 
 ```sh
 .venv/bin/python -m unittest smoke_tests.test_39_vf2_production.VF2ProductionTests.test_renders_mixed_routes_and_reuses_shots_when_caption_changes
 ```
 
-Browser-rendered shots require Playwright and its Chromium browser. The compatible Three.js runtime is included. Install Blender for Blender shots. Timed lyrics can be supplied directly or produced with the optional local transcription setup. [Setup and service credentials](SETUP.md) · [Renderer setup and workflow](docs/VF2.md)
+## 接着看
 
-## Explore the project
+- **做美术和镜头**　[雨夜与液态铬的 Key Art](docs/examples/README.md#末班信号) · [PHASE / 01 的 WebGL 场景源码](docs/examples/phase-scene.html) · [场内合成 skill](skills/vf2-scene-compositing/SKILL.md)
+- **接入自己的工具**　[导演工作流](DIRECTOR_WORKFLOW.md) · [镜头计划](film/vf2_plan.py) · [执行器](film/vf2_execution.py) · [扩展 skills](SKILLS_ARCHITECTURE.md)
+- **给另一个 agent**　[纯文本项目索引](llms.txt)
 
-| If you want to… | Start here |
-|---|---|
-| Follow the workflow in Chinese | [VF2.0 使用说明](docs/VF2.md) · [导演工作流](DIRECTOR_WORKFLOW.md) |
-| Check which services use the project key | [API and credential map](docs/API.md) |
-| Trace a cut from audio analysis to delivery | [Input analysis](film/input_analysis.py) · [Plan](film/vf2_plan.py) · [Execution](film/vf2_execution.py) |
-| Teach the director a new visual technique | [Skills architecture](SKILLS_ARCHITECTURE.md) · [Art direction](skills/vf2-mv-art-direction/SKILL.md) · [Scene compositing](skills/vf2-scene-compositing/SKILL.md) |
-| Turn timecoded feedback into a revision | [Revision skill](skills/vf2-mv-revision/SKILL.md) · [Local production tests](smoke_tests/test_39_vf2_production.py) |
-| Navigate the repository from an AI coding agent | [Plain-text project index](llms.txt) |
-
-## Credits and license
-
-VF2.0 extends the reference-video direction workflow of [wangzai-double-milk/Vibefilming](https://github.com/wangzai-double-milk/Vibefilming). The code is distributed under the [MIT license](LICENSE). The example recordings have their own [credits and terms](docs/examples/README.md). The bundled Three.js build includes its [license](assets/vendor/three/LICENSE).
+VF2.0 基于 [VibeFilming 上游项目](https://github.com/wangzai-double-milk/Vibefilming) 的参考片导演流程扩展。代码采用 [MIT 许可](LICENSE)。[样片音乐、影像来源与署名](docs/examples/README.md) · [Three.js 许可](assets/vendor/three/LICENSE)
