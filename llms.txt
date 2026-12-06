@@ -1,0 +1,14 @@
+# VibeFilming 2.0
+
+> A Python AI music video director. It analyzes music and footage before scripting, selects a renderer per shot, aligns edits and captions to frames, and exports a local film and its production records. The Chinese name used in the project is VF2.0 音乐视频导演工作台.
+
+## Start
+- [README](https://github.com/chanlyccc/VibeFilming/blob/main/README.md) — Start Studio, watch short demos, run the local edit test.
+- [API and credentials](https://github.com/chanlyccc/VibeFilming/blob/main/docs/API.md) — Ark models, optional providers and local Studio routes.
+- [Examples and credits](https://github.com/chanlyccc/VibeFilming/blob/main/docs/examples/README.md) — Instrumental and lyric cuts with exact frame timings and music attribution.
+
+## Production
+- [Workflow](https://github.com/chanlyccc/VibeFilming/blob/main/docs/VF2.md) — Data contracts, audio events, per-shot production and delivery.
+- [Director Plan](https://github.com/chanlyccc/VibeFilming/blob/main/film/vf2_plan.py) — Shot specification, compilation and validation.
+- [Shot execution](https://github.com/chanlyccc/VibeFilming/blob/main/film/vf2_execution.py) — Generation, reuse, resuming jobs and local renderers.
+- [Skills](https://github.com/chanlyccc/VibeFilming/tree/main/skills) — Art direction, lyric timing, scene compositing and timecoded revisions.

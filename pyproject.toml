@@ -1,0 +1,60 @@
+# AI install hint: choose deps by OS/env + needed ui/bot. do NOT install all.
+# minimal core first; missing packages can be installed on demand.
+
+[project]
+name = "vibefilming"
+version = "2.0.0"
+description = "AI music video director with beat-synced editing, lyric captions, generative video and code rendering."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.28",
+    "beautifulsoup4>=4.12",
+    "bleach>=6.0",
+    "bottle>=0.12",
+    "simple-websocket-server>=0.4",
+    "aiohttp>=3.9",
+    "imageio-ffmpeg>=0.4",
+    "mistune>=3.0,<4",
+    "prompt_toolkit>=3.0",
+    "cozeloop>=0.1.28,<0.2",
+]
+
+keywords = ["music-video", "video-generation", "beat-sync", "code2video", "ffmpeg"]
+
+[project.urls]
+Repository = "https://github.com/chanlyccc/VibeFilming"
+Issues = "https://github.com/chanlyccc/VibeFilming/issues"
+
+[project.optional-dependencies]
+rhythm = [
+    "numpy>=1.26",
+    "pillow>=10",
+    "librosa>=0.10,<0.12",
+]
+# select extras, not all. match current task/env.
+# examples: install .[feishu] only when the Feishu bot frontend is needed.
+ui = [
+    "pillow>=9.0",
+]
+feishu = [
+    "lark-oapi>=1.0",
+]
+storage = [
+    "tos>=2.8",
+]
+cli = [
+    "psutil>=5.9",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []
+packages = ["ga_cli"]
+
+[project.scripts]
+vibefilming = "ga_cli.cli:main"

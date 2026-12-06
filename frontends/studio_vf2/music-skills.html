@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>音乐 Skills · VF2.0</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141618;color:#f3eee5;font:14px/1.5 "Avenir Next","PingFang SC",sans-serif;color-scheme:dark}main{max-width:1230px;margin:auto;padding:20px 24px}h1{margin:0;font-size:26px;letter-spacing:-.05em}h2{font-size:15px;margin:0 0 10px}button,select,input{font:inherit}button,select{border:1px solid #484743;color:inherit;background:#242729;border-radius:6px;padding:6px 10px}button{cursor:pointer}button:disabled,select:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #edb767}button[aria-pressed=true],button.primary{background:#e3b56e;color:#211a12;border-color:#e3b56e}header,.bar,.transport,.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}header output,.muted,#result{color:#c4bdb0;font-size:13px}.grid{display:grid;grid-template-columns:minmax(220px,.68fr) minmax(0,1.6fr);gap:22px}.bank{border-top:1px solid #4a4944}.skill{border-bottom:1px solid #353736;padding:8px 0}.skill label{display:flex;gap:9px;align-items:center;font-weight:650;cursor:pointer}input{accent-color:#e3b56e}.skill p{margin:5px 0 2px 23px;font-size:12px;color:#bab4aa}summary{cursor:pointer;color:#d8b884;font-size:12px;margin:4px 0 0 23px}details pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 inherit;color:#ccc3b5;margin:8px}.bar{margin-bottom:9px}.bar label{display:grid;gap:4px;color:#bdb7aa;font-size:12px;min-width:0}.bar select{max-width:100%;color:#f7f2e7}.line{flex:1;min-width:130px}.view{background:#070a10;aspect-ratio:16/9;position:relative;border-radius:8px;overflow:hidden}.view canvas,.view video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}.transport{margin:9px 0}.transport input{flex:1;min-width:60px}.pads{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 15px}.pads button{font-size:12px;border-color:#55524a}.actions{border-top:1px solid #454440;padding-top:12px}#status{margin:5px 0;color:#cdbb9e}.view [hidden]{display:none}output{font-variant-numeric:tabular-nums}button[hidden]{display:none}
+@media(max-width:720px){main{padding:12px}.grid{grid-template-columns:1fr;gap:14px}.right{grid-row:1}.skill{padding:6px 0}.bar select{max-width:78vw}}
+</style>
+<main><header><h1>音乐 Skills</h1><output id="song"></output></header><div class="grid"><section><h2>制作方法</h2><div id="bank" class="bank"></div></section>
+<section class="right"><div class="bar"><label class="line">本曲乐句或段落<select id="clip"></select></label><label>试演效果<select id="mode"><option value="glass">街景入屏</option><option value="dive">人声俯冲</option><option value="pass">穿字揭景</option><option value="echo">共振字影</option></select></label></div>
+<div class="bar" id="wordbar"><label>招牌一<select id="word1"></select></label><label>招牌二<select id="word2"></select></label></div>
+<div class="view"><canvas id="stage" width="800" height="450"></canvas><video id="picture" playsinline muted hidden></video></div><audio id="clock" preload="metadata"></audio>
+<div class="transport"><button id="play">播放</button><input type="range" id="seek" aria-label="成片帧" step="1"><output id="time"></output><button id="loop" aria-pressed="true">循环</button></div>
+<div class="bar" aria-label="画面版本"><button id="scene" aria-pressed="true">动效试演</button><button id="prior" aria-pressed="false">A · 上一版</button><button id="master" aria-pressed="false">B · 当前版</button></div>
+<div class="pads" id="pads" aria-label="节奏打击垫"></div><p id="status" role="status"></p>
+<div class="actions"><button id="apply" class="primary">保存到本项目</button><button id="direct">交给导演制作</button><output id="result" aria-live="polite"></output></div>
+</section></div></main>
+<script type="application/json" id="data">__VF2_DATA__</script><script>__VF2_SCENE__</script>
+<script>
+const state=JSON.parse(document.getElementById('data').textContent),el=id=>document.getElementById(id);
+const clock=el('clock'),picture=el('picture'),select=el('clip'),seek=el('seek'),fps=state.fps||24;
+const checks=new Map(),s=state.saved||{},has=state.clips.length>0;let streetMode=s.street_mode||'dive';let frame=0,view='scene',draw,loop=true,pads=[],token=0;
+const kinds={kick:'底鼓',snare:'军鼓',downbeat:'小节',beat:'节拍',onset:'起音'};
+const option=(target,value,text)=>target.add(new Option(text,String(value)));
+for(const row of state.library){
+ const box=document.createElement('div');box.className='skill';
+ const label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';
+ input.checked=(s.skills||['vf2-street-lyrics']).includes(row.name);checks.set(row.name,input);
+ label.append(input,row.label);const p=document.createElement('p');p.textContent=row.description;
+ const details=document.createElement('details'),summary=document.createElement('summary'),guide=document.createElement('pre');
+ summary.textContent='做法';guide.textContent=row.guide.replace(/^#.+\n+/,'');details.append(summary,guide);box.append(label,p,details);
+ for(const doc of row.documents||[]){const d=document.createElement('details'),s=document.createElement('summary'),t=document.createElement('pre');s.textContent=doc.title;t.textContent=doc.text;d.append(s,t);details.append(d);}
+ el('bank').append(box);
+}
+el('song').textContent=state.sound?state.sound.path.split('/').pop():'当前项目';
+state.clips.forEach((c,i)=>option(select,i,(c.pivot/fps).toFixed(2)+' s · '+c.text));
+function selected(){return [...checks].filter(([,v])=>v.checked).map(([k])=>k);}
+function wordIds(){return [...new Set([el('word1').value,el('word2').value].filter(x=>x!=='').map(Number))].sort((a,b)=>a-b);}
+function cue(){
+ const c=state.clips[select.selectedIndex],idx=wordIds(),signs=idx.map(i=>c.words[i]);
+ if(!signs.length&&c.level!=='instrumental')signs.push({text:c.text,frame:c.pivot,status:c.level});
+ return {...c,signs,fps,beats:state.beats.filter(e=>e.frame>=c.start&&e.frame<c.end)};
+}
+function selection(){return {revision:state.revision,skills:selected(),clip:select.selectedIndex,mode:el('mode').value,street_mode:streetMode,words:wordIds()};}
+function prepared(){
+ const c=cue();draw=musicStreetScene(el('stage'),c,el('mode').value);draw(frame);
+ const hits=c.beats.filter(e=>['kick','snare','downbeat'].includes(e.kind));
+ const chosen=c.signs.map(w=>({frame:w.frame,label:w.text}));
+ const pool=hits.length?hits:c.beats;
+ for(const part of [0,.33,.67,1]){
+   const target=c.start+(c.end-c.start)*part;
+   const e=[...pool].sort((a,b)=>Math.abs(a.frame-target)-Math.abs(b.frame-target)).find(x=>chosen.every(y=>Math.abs(y.frame-x.frame)>fps*.09));
+   if(e)chosen.push({...e,label:kinds[e.kind]});
+   if(chosen.length>=4)break;
+ }
+ pads=chosen.sort((a,b)=>a.frame-b.frame).slice(0,4);el('pads').replaceChildren();
+ pads.forEach((p,i)=>{const b=document.createElement('button');b.textContent=(i+1)+' · '+p.label+' · '+(p.frame/fps).toFixed(2)+' s';
+ b.onclick=()=>jumpPad(i);el('pads').append(b);});
+ el('result').textContent='';
+}
+function setClip(restore){
+ clock.pause();const c=state.clips[select.selectedIndex];frame=c.start;
+ for(const id of ['word1','word2']){
+  const box=el(id);box.replaceChildren();option(box,'',id==='word1'?'整句 / 无词':'无');
+  c.words.forEach((w,i)=>option(box,i,w.text+' · '+(w.frame/fps).toFixed(2)+' s'));
+  box.disabled=!c.words.length;
+ }
+ const ids=restore&&s.words?s.words:c.words.map((_,i)=>i).slice(0,2);
+ el('word1').value=ids[0]??'';el('word2').value=ids[1]??'';
+ seek.min=c.start;seek.max=c.end-1;prepared();jump(c.start);
+ el('status').textContent=c.level==='instrumental'?'按本段音乐的灯标和节拍试演。':c.words.length?'数字键 1–4 试听落点，空格播放，A / B 同帧切换。':(c.level==='candidate'?'候选乐句，需试听确认。':'当前乐句只有句级锚点。')+'整句作为一块招牌。';
+}
+function audioTime(f){return state.master?f/fps:state.sound.start_s+(f-state.sound.offset_frame)/fps;}
+function filmFrame(){return Math.floor((state.master?clock.currentTime:clock.currentTime-state.sound.start_s+state.sound.offset_frame/fps)*fps+.001);}
+function paint(){seek.value=frame;el('time').value=(frame/fps).toFixed(2)+' s';if(view==='scene')draw(frame);}
+function jump(f){frame=Math.max(+seek.min,Math.min(+seek.max,Math.round(f)));clock.currentTime=audioTime(frame);
+ if(view!=='scene'&&picture.readyState)picture.currentTime=frame/fps;paint();}
+function sync(){if(view==='scene'||!picture.readyState)return;
+ if(Math.abs(picture.currentTime-frame/fps)>.08)picture.currentTime=frame/fps;
+ if(!clock.paused&&picture.paused)picture.play().catch(()=>{});}
+function tick(n){if(n!==token||clock.paused)return;frame=filmFrame();
+ if(frame>+seek.max){if(loop)jump(+seek.min);else{clock.pause();jump(+seek.max);return;}}
+ if(frame<+seek.min)frame=+seek.min;sync();paint();requestAnimationFrame(()=>tick(n));}
+async function play(){if(frame>=+seek.max||clock.ended)jump(+seek.min);
+ try{await clock.play();}catch(e){el('status').textContent='音轨播放失败：'+e.message;}}
+clock.onplaying=()=>{el('play').textContent='暂停';sync();tick(++token);};
+clock.onpause=()=>{token++;picture.pause();el('play').textContent='播放';};
+clock.onended=()=>{if(loop&&has){jump(+seek.min);play();}};
+function jumpPad(i){if(pads[i]){jump(pads[i].frame-Math.max(1,Math.round(fps*.15)));play();}}
+function choose(v){if(v!=='scene'&&!state[v])return;view=v;
+ for(const k of ['scene','master','prior'])el(k).setAttribute('aria-pressed',String(k===v));
+ picture.pause();picture.hidden=v==='scene';el('stage').hidden=v!=='scene';
+ if(v!=='scene'){picture.src=state[v];picture.onloadedmetadata=()=>{picture.currentTime=frame/fps;sync();};}else paint();}
+el('prior').disabled=!state.prior;el('master').disabled=!state.master;
+for(const k of ['scene','master','prior'])el(k).onclick=()=>choose(k);
+el('play').onclick=()=>clock.paused?play():clock.pause();seek.oninput=()=>jump(+seek.value);
+el('loop').onclick=()=>{loop=!loop;el('loop').setAttribute('aria-pressed',String(loop));};
+document.addEventListener('keydown',e=>{if(!has||e.target.closest('select,input,textarea,[contenteditable=true]')||e.ctrlKey||e.metaKey||e.altKey)return;
+ if('1234'.includes(e.key)&&e.key.length===1)jumpPad(+e.key-1);
+ else if(e.key===' '&&!e.target.closest('button,summary')){e.preventDefault();el('play').click();}else if(e.key.toLowerCase()==='a')choose('prior');else if(e.key.toLowerCase()==='b')choose('master');});
+async function post(url,body){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const data=await r.json();if(!r.ok)throw Error(data.error||r.status);return data;}
+async function apply(director){
+ const ids=selected();if(!ids.length){el('result').textContent='请至少选择一种制作方法。';return;}
+ el('apply').disabled=el('direct').disabled=true;
+ try{
+ let path='';
+ if(has){const doc=await post('music-skills.json',selection());path=doc.request;el('result').textContent='制作单已保存到本项目。';}
+ if(director){const intent=path?'请按本项目 '+path+' 的技能、乐句和镜头帧窗制作一个新版本；读入制作单中的方法与场景，保留原曲和窗外剪辑，给我成片和同帧对照。':'请在当前项目使用 '+ids.join('、')+'。先分析本曲的主轨、乐句和起音，再按其证据选择镜头。';
+ const job=await post('/api/chat',{project_id:state.project,message:intent});
+ el('result').textContent='已交给导演，可在工作台查看进度。';}
+ }catch(e){el('result').textContent=e.message;}finally{el('apply').disabled=!has||!state.web;el('direct').disabled=!state.web;}}
+el('apply').onclick=()=>apply(false);el('direct').onclick=()=>apply(true);
+if(has){select.value=s.clip??0;el('mode').value=s.mode||'dive';clock.src=state.master||state.audio;
+ select.onchange=()=>setClip(false);el('mode').onchange=()=>{if(el('mode').value!=='echo')streetMode=el('mode').value;checks.get(el('mode').value==='echo'?'vf2-kinetic-type':'vf2-street-lyrics').checked=true;prepared();};el('word1').onchange=el('word2').onchange=prepared;
+ for(const [key,box] of checks)box.onchange=()=>{
+   if(key==='vf2-kinetic-type'&&box.checked){if(el('mode').value!=='echo')streetMode=el('mode').value;el('mode').value='echo';}
+   if(key==='vf2-street-lyrics'&&box.checked)el('mode').value=streetMode;
+   if(!checks.get('vf2-kinetic-type').checked&&el('mode').value==='echo')el('mode').value=streetMode;
+   if(!checks.get('vf2-street-lyrics').checked&&checks.get('vf2-kinetic-type').checked)el('mode').value='echo';
+   prepared();
+ };setClip(true);
+}else{el('status').textContent=state.reason||'请先在工作台上传歌曲并分析。';document.querySelectorAll('.right select,.transport button,#seek,#scene,#apply').forEach(v=>v.disabled=true);}
+if(!state.web){el('apply').disabled=el('direct').disabled=true;el('result').textContent='打开工作台中的项目画布可保存并交给导演。';}
+</script></html>

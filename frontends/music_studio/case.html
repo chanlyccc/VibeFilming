@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VibeFilming 2.0 音乐驱动剪辑项目，包含成片、制作流程和审片修正实验。">
+  <title>VibeFilming 2.0 · 项目展示</title>
+  <link rel="stylesheet" href="showcase.css">
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true">VF</span><span>VibeFilming <strong>2.0</strong></span></a>
+      <a class="header-link" href="#workspace">使用工作台</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="outline">
+      <nav aria-label="项目目录">
+        <p>项目目录</p>
+        <a href="#overview" aria-current="location">项目概览</a>
+        <a href="#pipeline">制作流程</a>
+        <a href="#review">审片前后对比</a>
+        <a href="#scope">自动化到哪一步</a>
+        <a href="#decisions">设计取舍</a>
+        <a href="#workspace">使用工作台</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section id="overview" class="intro">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">VibeFilming 2.0 项目展示</p>
+            <h1>让音乐参与编导</h1>
+            <p class="lede">给 VF 一首歌和一组素材，把选镜、动作落点和剪辑理由写进同一份计划，再按帧剪出成片。</p>
+            <div class="actions">
+              <a class="button primary" href="showcase-media/film.mp4" data-seek="0"><span class="play-icon" aria-hidden="true"></span>播放成片</a>
+              <a class="button secondary" href="#review">对比修正前后</a>
+            </div>
+          </div>
+          <figure class="hero-film">
+            <video id="film" src="showcase-media/film.mp4" poster="showcase-media/film.jpg" preload="none" controls playsinline aria-label="《向光而行》30 秒正式成片"></video>
+            <figcaption>
+              <strong>《向光而行》</strong>
+              <span>30 秒 · 10 个镜头 · 24 fps</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="moments" aria-label="定位成片亮点">
+          <a class="moment" href="showcase-media/film.mp4#t=0" data-seek="0"><span>00:00</span><strong>镜面开场</strong><small>用倒影建立人物的自我对照</small></a>
+          <a class="moment" href="showcase-media/film.mp4#t=8.125" data-seek="8.125"><span>00:08</span><strong>手臂展开</strong><small>让身体动作回应乐句转折</small></a>
+          <a class="moment" href="showcase-media/film.mp4#t=20.167" data-seek="20.167"><span>00:20</span><strong>起跳与落地</strong><small>用腾空接重音，保留完整动作</small></a>
+        </div>
+        <p class="note">案例使用现有舞蹈素材重剪。选镜依据来自会话视觉分析、连续抽帧和本地音乐特征。</p>
+      </section>
+
+      <section id="pipeline" class="chapter" aria-labelledby="pipeline-title">
+        <h2 id="pipeline-title">从素材分析到成片</h2>
+        <p class="chapter-lede">以《向光而行》为例。先测出音乐事件和素材的可用区间，再决定画面如何回应音乐，最后按计划剪辑，并回看实际成片。</p>
+        <ol class="pipeline" aria-label="制作流程，可跳转到各阶段">
+          <li><a href="#stage-materials"><span>1</span><strong>素材分析</strong><small>提取音频特征与源镜头</small></a></li>
+          <li><a href="#stage-evidence"><span>2</span><strong>乐句与动作标注</strong><small>标记画面能回应的时刻</small></a></li>
+          <li><a href="#stage-edit"><span>3</span><strong>镜头编排与卡点</strong><small>确定选镜、入点和落点</small></a></li>
+          <li><a href="#stage-render"><span>4</span><strong>时间轴校验与渲染</strong><small>按帧剪辑并合成音轨</small></a></li>
+          <li><a href="#stage-quality"><span>5</span><strong>成片复核与返工</strong><small>核对实际画面和音轨</small></a></li>
+        </ol>
+
+        <div class="steps">
+          <section class="step" id="stage-materials" aria-labelledby="stage-materials-title">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">01</span>
+              <h3 id="stage-materials-title">素材分析</h3>
+            </div>
+            <p>先用本地工具读音轨和原片，得到候选时间点、镜头边界和可用素材范围。</p>
+            <div class="table-frame">
+              <table class="analysis-table">
+                <thead><tr><th scope="col">分析对象</th><th scope="col">用什么、怎么看</th><th scope="col">这个案例的产出</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">音乐节奏</th><td><strong>FFmpeg</strong> 截取并解码音频。<strong>librosa</strong> 从声音变化检测起音，从起音序列估计拍速和节拍，并记录低、中、高频能量。</td><td>从原音轨 29.70 秒处取 29.40 秒。估计约 121.6 BPM、114 个起音候选。起音表示声音的明显起始或变化，具体是不是鼓点需要另判断。</td></tr>
+                  <tr><th scope="row">歌词线索</th><td>本地语音转写。仓库提供 <strong>faster-whisper-base</strong> 转写入口，输出带时间的语句，供下一步对照乐句。</td><td>案例复用离线转写得到的歌词片段，保留演唱识别的不确定性。</td></tr>
+                  <tr><th scope="row">原片画面</th><td><strong>FFmpeg</strong> 用画面突变得分快速找切点，再为每个区间抽中间帧作为缩略图，记录原片起止时间。</td><td>从约 220 秒原片建立 70 个候选镜头。渐变转场可能漏检，关键区间后续需要看连续帧。</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="step" id="stage-evidence" aria-labelledby="stage-evidence-title">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">02</span>
+              <h3 id="stage-evidence-title">乐句与动作标注</h3>
+            </div>
+            <dl class="step-detail">
+              <div><dt>音乐看什么</dt><dd>对照带时间的歌词转写、节奏候选和频带变化，标出适合换段或强调的时刻。本例用 librosa 的 HPSS 分离持续成分与打击性成分，在后者里筛选起音候选。「自我对照 → 抬头 → 释放 → 收束」来自这些线索和素材内容的剪辑解读。</dd></div>
+              <div><dt>画面怎么看</dt><dd>本例用 <strong>Codex 会话中的视觉模型</strong>先看带源时间的分镜拼图，记录主体、景别和动作，再对关键段加密抽帧。比如原片 36 秒附近，每 1/12 秒取一帧，把腾空高点标成约 <strong>36.25–36.50 秒</strong>的区间。</dd></div>
+              <div><dt>交给下一步</dt><dd>带依据的音乐段落、镜头观察和候选动作区间。选镜时可以回查对应画面、声音候选和观察误差。</dd></div>
+            </dl>
+            <p class="note">案例记录了会话视觉分析来源，未记录具体视觉型号，也未调用应用内独立视觉 API。</p>
+            <a class="text-link step-link" href="showcase-media/film-evidence.json">查看实际音画观察记录</a>
+          </section>
+
+          <section class="step" id="stage-edit" aria-labelledby="stage-edit-title">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">03</span>
+              <h3 id="stage-edit-title">镜头编排与卡点</h3>
+            </div>
+            <dl class="step-detail">
+              <div><dt>怎么选镜</dt><dd>本例在 Codex 会话里结合标注选镜，再把计划导入 VF。先确定每段要表达什么，再选能交代完整动作的镜头。乐句转折可以切镜，短重音可以用镜内动作回应，也可以留住镜头，让表演完整结束。</dd></div>
+              <div><dt>怎么定入点</dt><dd>选中的起音在成片约 21.705 秒，按 24 fps 换算为第 <strong>521 帧</strong>。镜头从第 <strong>484 帧</strong>开始，所以画面需要在镜头开始后 37 帧到达腾空高点。源片高点取观察区间中点 36.375 秒，往前推 37 帧，就得到源素材入点约 <strong>34.83 秒</strong>。镜头出点为落地保留了时长。</dd></div>
+              <div><dt>交给下一步</dt><dd>一份 10 镜头剪辑计划。每镜有素材编号、源入点、成片起止帧、选镜理由，有卡点的镜头另记源动作时间和目标帧。</dd></div>
+            </dl>
+            <a class="text-link step-link" href="showcase-media/film-plan.json">查看逐镜剪辑计划</a>
+          </section>
+
+          <section class="step" id="stage-render" aria-labelledby="stage-render-title">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">04</span>
+              <h3 id="stage-render-title">时间轴校验与渲染</h3>
+            </div>
+            <dl class="step-detail">
+              <div><dt>怎么校验</dt><dd>Python 检查帧区间连续、无重叠，源入点和出点在同一可用镜头内，并核对源动作时间能否映射到目标帧。</dd></div>
+              <div><dt>怎么渲染</dt><dd><strong>FFmpeg</strong> 按计划裁出各镜头，统一到 24 fps，拼接后铺回选定音轨。先出低清预览，再用同一版本计划正式导出。</dd></div>
+              <div><dt>交付什么</dt><dd>本例交付 30 秒 MP4，预览和正式成片都可以追溯到对应计划。</dd></div>
+            </dl>
+          </section>
+
+          <section class="step" id="stage-quality" aria-labelledby="stage-quality-title">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">05</span>
+              <h3 id="stage-quality-title">成片复核与返工</h3>
+            </div>
+            <dl class="step-detail">
+              <div><dt>机器检查什么</dt><dd>重新解码 MP4，确认实际得到 720 帧，比较导出音轨与选定音轨，并标记计划切点附近之外的大幅画面变化。</dd></div>
+              <div><dt>画面复查什么</dt><dd>用实际导出视频的连续帧核对动作是否完整、高点是否落在目标时刻附近。观察有疑问就重标，动作位置偏晚且源片有余量时，可以调整入点并重新导出。</dd></div>
+              <div><dt>验证到哪一步</dt><dd>已在单个故意错位的样片上，验证会话视觉复查能指导一次入点修正。应用内自动复核和实际节省的人审时间仍待评估。</dd></div>
+            </dl>
+            <a class="text-link step-link" href="#review">看修正前后的实测对比</a>
+          </section>
+        </div>
+
+        <details class="model-details">
+          <summary>接入新素材时，可以用哪些模型？</summary>
+          <p>主 VF 的文本模型负责理解任务和调度 Skill。新素材可用主 VF 已配置的视觉模型，也可从音乐工作台调用单独配置的视觉 API，输入带时间戳的抽帧拼图、起音信息和可用转写。稀疏拼图适合筛选镜头，精确动作仍需加密抽帧。</p>
+          <p>需要补镜头时，可交给原 VF 的 Seedream 生成图片参考，或交给 Seedance 生成视频。《向光而行》全部复用已有画面。</p>
+        </details>
+      </section>
+
+      <section id="review" class="chapter" aria-labelledby="review-title">
+        <h2 id="review-title">审片前后对比</h2>
+        <p class="chapter-lede">对同一段画面故意加上 12 帧延迟，保留同一段音乐。视觉复查定位到腾空高点偏晚，脚本根据观察结果把画面提前了 14 帧。</p>
+        <div class="review-panel">
+          <div class="review-player">
+            <div class="segmented" role="group" aria-label="切换修正样片">
+              <button type="button" data-compare="before" aria-pressed="true" aria-controls="comparison">修正前</button>
+              <button type="button" data-compare="after" aria-pressed="false" aria-controls="comparison">修正后</button>
+            </div>
+            <video id="comparison" src="showcase-media/before.mp4" poster="showcase-media/before.jpg" preload="none" controls playsinline aria-label="腾空动作修正前"></video>
+            <p id="compare-status" role="status">修正前 · 目标时刻到来时，人物仍在上升。</p>
+          </div>
+          <div class="review-data">
+            <h3>看同一个目标时刻</h3>
+            <p>虚线是音乐候选点 <strong>1.69 秒</strong>，色块是逐帧观察到的腾空高点区间。</p>
+            <div class="intervals" role="img" aria-label="1.69 秒的目标早于修正前的 2.13 至 2.46 秒区间，落入修正后的 1.54 至 1.88 秒区间。">
+              <div class="interval-row"><span>修正前</span><div class="track"><i class="range before"></i><i class="target"></i></div><small>2.13–2.46 秒</small></div>
+              <div class="interval-row"><span>修正后</span><div class="track"><i class="range after"></i><i class="target"></i></div><small>1.54–1.88 秒</small></div>
+            </div>
+            <button type="button" class="button secondary jump" data-compare-seek>跳到 1.69 秒</button>
+            <p class="note">这是一次单样片实验。成片观察由会话视觉模型完成，脚本执行入点修正。</p>
+            <a class="text-link" href="showcase-media/review-summary.json">查看实验记录</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="scope" class="chapter" aria-labelledby="scope-title">
+        <h2 id="scope-title">自动化到哪一步</h2>
+        <p class="chapter-lede">用户可以跳过逐刀审批。正式交付时，关键动作、听感和审美取舍仍需要证据充分的复查。</p>
+        <div class="table-frame">
+          <table class="scope-table">
+            <thead><tr><th scope="col">任务</th><th scope="col">当前版本</th><th scope="col">已有证据或边界</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">有音乐和素材，剪出成片</th><td><span class="status verified">已跑通</span></td><td>自动分析信号和索引镜头，依据已确认的计划渲染。《向光而行》解码得到 720 帧。</td></tr>
+              <tr><th scope="row">判断怎么选镜、在哪卡点</th><td><span class="status assisted">模型辅助</span></td><td>样片用会话视觉分析形成证据和计划。新素材需要配置模型或导入观察结果。</td></tr>
+              <tr><th scope="row">只有音乐，或缺几个镜头</th><td><span class="status connected">已接入</span></td><td>可写生成、复用和代码合成的镜头需求，交给原 VF。全新画面端到端出片待验证。</td></tr>
+              <tr><th scope="row">审完直接发布</th><td><span class="status pending">待验证</span></td><td>技术校验已自动化，局部修正在单样片上成立。应用内自动审片和人工省时幅度尚待验证。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="evidence-links">
+          <a class="text-link" href="showcase-media/film-validation.json">查看成片检查</a>
+          <a class="text-link" href="showcase-media/film-plan.json">查看逐镜计划</a>
+        </div>
+      </section>
+
+      <section id="decisions" class="chapter" aria-labelledby="decisions-title">
+        <h2 id="decisions-title">设计取舍</h2>
+        <div class="questions">
+          <details>
+            <summary>没有影视科班背景，怎么知道哪些经验值得做成 Skill？</summary>
+            <p>从反复想接手的地方找。比如用户希望看清落地，Agent 却在人还在空中时切走，就能用具体时间和画面说明问题。换素材还会遇到、Agent 能根据证据做判断、改完可以复查，这样的经验才写进 Skill。两个版本都满足目标时，节奏偏好留给用户。</p>
+          </details>
+          <details>
+            <summary>哪些判断交给 Agent，哪些交给代码？</summary>
+            <p>Agent 根据表达目标和素材决定切镜、保留动作还是停留，并说明理由。代码校验时间轴、素材范围和动作映射，再按给定入点渲染。它们通过可检查的剪辑计划协作。</p>
+          </details>
+          <details>
+            <summary>怎么判断是否真的少用了人工复查时间？</summary>
+            <p>下一步用同一批素材对比按拍切、根据内容选镜、加入局部返工三个版本。在漏检率相当的前提下，记录人实际花在复查和修正上的分钟数，以及接手了多少次。</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="workspace" class="chapter workspace" aria-labelledby="workspace-title">
+        <h2 id="workspace-title">使用工作台</h2>
+        <p class="note" id="offline-note" hidden>当前打开的是离线展示。要编辑计划或上传素材，先按本节底部的说明启动本地工作台。</p>
+        <div class="workspace-actions">
+          <div>
+            <h3>从现成案例开始</h3>
+            <p>打开《向光而行》，点一个镜头看理由。想试剪，可以在导演计划里调整素材入点，保存检查后生成预览。</p>
+            <a class="button primary" href="music?project=ec0012026117" data-local-studio>打开案例</a>
+          </div>
+          <div>
+            <h3>用自己的素材</h3>
+            <p>上传一段带音乐的视频，选取成片区间，再分析音乐和镜头。新素材的视觉判断需要模型或已导入的观察结果。</p>
+            <a class="button secondary" href="music?project=ec0012026117#setup" data-local-studio>去上传视频</a>
+          </div>
+        </div>
+        <details id="local-start">
+          <summary>如何启动本地工作台</summary>
+          <p>在项目根目录运行下方命令，再用本页按钮进入。集成预览可编辑已完成案例。执行新对话需要从正常 VF 入口配置模型。</p>
+          <pre><code>.venv/bin/python scripts/start_music_feature_preview.py --port 8770</code></pre>
+        </details>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

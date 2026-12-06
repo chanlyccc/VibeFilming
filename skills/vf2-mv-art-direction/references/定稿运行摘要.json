@@ -1,0 +1,345 @@
+{
+  "project": "p_stay_vf2_neon",
+  "timeline": "3862f59e8d8c354e",
+  "fps": 24,
+  "shots": [
+    {
+      "id": "mv-dial",
+      "frames": [
+        0,
+        90
+      ],
+      "method": "Blender 原镜 · dial",
+      "decision": "琥珀指示灯随显像管亮起，冷色反光进入桌边。",
+      "source_sha256": "6b8b117d77d1fc06f8e0b23c716c49ca89e01017105aecafe268f532b70ffc46"
+    },
+    {
+      "id": "mv-crt",
+      "frames": [
+        90,
+        279
+      ],
+      "method": "Blender 原镜 · crt",
+      "decision": "沿用电视机和推进轨迹，屏幕内的小光点接到真实车头。",
+      "source_sha256": "4dbe2d9d036459b87eda7e226d94bdf1e25186d509d88d24c829a037f2a17fc1"
+    },
+    {
+      "id": "al-arrival",
+      "frames": [
+        279,
+        467
+      ],
+      "method": "Seedance 2.5 × Canvas 车窗字轨",
+      "decision": "列车从远景驶入，显示框只在左侧车窗下沿亮起。CHANGE 随人声换字，近处乘客始终压在框前。",
+      "source_sha256": "41c5d362e25fdc73f3f888036175953d602b5fcda227102f1a079accef098236"
+    },
+    {
+      "id": "hl-stay",
+      "frames": [
+        467,
+        558
+      ],
+      "method": "歌词点阵与光学撞击",
+      "decision": "词头前先抽去字光。第 514、541 帧点亮大写 STAY，镜头与字符受同一冲击，再分别回弹。",
+      "source_sha256": "41653bfffc3411099c2c406ed61b5b994b65aef34fecc3494ec2784cb1e8f2ff"
+    },
+    {
+      "id": "al-navigation",
+      "frames": [
+        558,
+        648
+      ],
+      "method": "Three.js 街景俯冲 × Canvas 玻璃",
+      "decision": "用原创三维街区重做屏内内容。镜头穿过屏面，WAKE UP 横跨高架，贴着同一组钢架俯冲进下一镜。",
+      "source_sha256": "687b0027d76b0feda90cd51a2e491dcbf7e49a3169c8a4745bb80311bc36d939"
+    },
+    {
+      "id": "al-switchyard",
+      "frames": [
+        648,
+        756
+      ],
+      "method": "Three.js 轨道俯冲 × 近柱甩镜",
+      "decision": "相机顺轨滑行，近侧钢柱在 kick-0030 前放大并偏转，让下一镜紧贴的车窗立柱接住同一动势。",
+      "source_sha256": "fd2f0531ad50c73421c302b0e664aabf67fd20bc3850dfbd5601d04de8619ae3"
+    },
+    {
+      "id": "hl-glass",
+      "frames": [
+        756,
+        893
+      ],
+      "method": "原创蝶群与雨窗遮挡",
+      "decision": "雨玻璃中六只透明蝶错层飞行。前景立柱扫过镜头，车窗中的微光变成满幅像素列车，运动从上一镜连续进入下一镜。",
+      "source_sha256": "074e2c8a13a084af6d604e194677ca9ea1104a71278a06b9588720610d3c90df"
+    },
+    {
+      "id": "hl-rail",
+      "frames": [
+        893,
+        991
+      ],
+      "method": "原作像素夜城与照片烟花 · 升空",
+      "decision": "像素夜城直接铺满画幅，电车接续相同时间和坐标。车头经过站灯时一枚琥珀色光点沿弧线上升。",
+      "source_sha256": "14701d6afec422fa40588ee3364006b6ced9a9929061f0ff5fc54a75585eff42"
+    },
+    {
+      "id": "hl-expose",
+      "frames": [
+        991,
+        1044
+      ],
+      "method": "照片烟花 · 显影与月亮接镜",
+      "decision": "烟花第二次闪亮时八张本片剧照沿不同纵深翻面。银蓝、淡金的余光在河面闪过，照片落暗后保留像素月亮转入铬环。",
+      "source_sha256": "2331d9e165d38c648f79d6c02bab36d9ebbc3ab151f311266b9eadaa4a2ba8fe"
+    },
+    {
+      "id": "al-chrome",
+      "frames": [
+        1044,
+        1206
+      ],
+      "method": "Seedance 2.5 × Canvas 铬面转印",
+      "decision": "从 Seedance 原始任务底片起步。液态铬环完整出场，车身侧面的短行灯纹在 RIGHT 字头换版，随后回到真实反光。",
+      "source_sha256": "8f5ecbbe5dd3a6bc4ce0450b8189a24f9e254696b487d06a3813f539c1693565"
+    },
+    {
+      "id": "al-chrome-lift",
+      "frames": [
+        1206,
+        1260
+      ],
+      "method": "Seedance 2.5 × Canvas 双折幕墙 × Three.js",
+      "decision": "灯轨从车身指向天际线，把楼的玻璃变成两片可旋转幕墙；镜头穿过中缝进入同一消失方向的原创三维街区。",
+      "source_sha256": "03dcd9b92563f03d7b6e46bc7023330d1652d8106f0c46158851bf2848d05e28"
+    },
+    {
+      "id": "hl-vault",
+      "frames": [
+        1260,
+        1368
+      ],
+      "method": "Three.js 港城高架与无尽回廊",
+      "decision": "从楼顶看到拱券沿路延伸，镜头掠入拱下。柱脚、拱石和交叉肋拱给出近中远三层视差，摄影机在回执前追上电车。",
+      "source_sha256": "6c92dad8924a35fd2e905a81ae4ae87080de7db7f3bd61c5ca4df7f5eb93d88f"
+    },
+    {
+      "id": "mv-ack",
+      "frames": [
+        1368,
+        1394
+      ],
+      "method": "Code2Video · 目的地牌 · ack",
+      "decision": "同一条线路由等待滚动为接收，亮灯从近端传到远端。",
+      "source_sha256": "8620d29269e8d5467513bc86a9448b856b3e8f269814303d98a3971c9ee3b109"
+    },
+    {
+      "id": "mv-tail",
+      "frames": [
+        1394,
+        1440
+      ],
+      "method": "Seedance 雨夜未用尾段 · tail",
+      "decision": "回到雨夜等车的人，保留车身越过机位的运动到片尾。",
+      "source_sha256": "ade0abe94edda769e8828bf81c22e92bbc8aedb125d13700693f50e384384bdd"
+    }
+  ],
+  "study_cases": [
+    {
+      "title": "银色粒子雕塑",
+      "author": "海",
+      "url": "https://www.rednote.com/discovery/item/6adca9df000000002c038939",
+      "use": "观察暗部留白，本版让完整的铬环先出现。",
+      "adopted_footage": false
+    },
+    {
+      "title": "P(doom) 代码 MV",
+      "author": "造梦师手册 / 原作 mexicat",
+      "url": "https://www.rednote.com/discovery/item/6acf3a77000000001803b8af",
+      "use": "在词头给屏中大字短促回弹。",
+      "adopted_footage": false
+    },
+    {
+      "title": "从显像管进入像素街景",
+      "author": "柚子酱虾球 / MotionHarness",
+      "url": "https://www.rednote.com/discovery/item/6af40ff00000000024030422",
+      "use": "让导航玻璃框变成进入城市的入口，保留自制像素夜城。",
+      "adopted_footage": false
+    },
+    {
+      "title": "坠入世界的另一面",
+      "author": "Oile",
+      "url": "https://www.rednote.com/discovery/item/6abccfc400000000190329d0",
+      "use": "同一消失点从模型镜头引向手工建模的立体楼群。",
+      "adopted_footage": false
+    },
+    {
+      "title": "宇宙光影",
+      "author": "小白和大强 / RAN design",
+      "url": "https://www.rednote.com/discovery/item/6b042d2d000000001802465c",
+      "use": "研究亮头及余光衰减，重新绘制车身字轨。",
+      "adopted_footage": false
+    },
+    {
+      "title": "Freedom",
+      "author": "小团子",
+      "url": "https://www.rednote.com/discovery/item/6aff157d000000002b034e67",
+      "use": "研究聚形、振翅与散形；本版用原创参数化翼膜、翼脉和光粒完成玻璃中的蝶影。",
+      "adopted_footage": false
+    },
+    {
+      "title": "和你，等一场星辰大海",
+      "author": "momo",
+      "url": "https://www.rednote.com/discovery/item/6a9c317a0000000028033f8a",
+      "use": "近景人物遮住站台发光物。",
+      "adopted_footage": false
+    },
+    {
+      "title": "ChatGPT+代码做3D歌词，没用AE",
+      "author": "T.",
+      "url": "https://www.rednote.com/discovery/item/6b062c02000000002b038456",
+      "use": "让文字依附在真实感车身和三维路牌上。",
+      "adopted_footage": false
+    },
+    {
+      "title": "Manifold 无尽回廊",
+      "author": "兼容不可",
+      "url": "https://www.rednote.com/discovery/item/6aa94d8000000000190275a1",
+      "use": "近处桥拱越过摄影机，之后再次出现层层柱列和透视中心。本版独立建模拱石、柱身、横向肋、长廊与高架。",
+      "adopted_footage": false
+    },
+    {
+      "title": "照片烟花",
+      "author": "罗伯特亚当斯",
+      "url": "https://www.rednote.com/discovery/item/6af21fd9000000002c03a9ea",
+      "use": "暗夜先出现一枚上行光点，照片向四周分层展开，近景可以辨认图像。本版使用原创剧照，重新设计发射、两次绽放、显影和河面反射。",
+      "adopted_footage": false
+    }
+  ],
+  "admission_checks": {
+    "missing-anchor": "mv-navigation 缺少视觉锚点",
+    "unknown-slot": "mv-network 的渲染参数超出模板槽位",
+    "changed-core": "已锁定的渲染模板发生改变：production/rail-core.js"
+  },
+  "audio_and_captions": {
+    "audio": {
+      "has_audio": true,
+      "packets_equal": true,
+      "pcm_equal": true,
+      "packets": "SHA256=81dd44415168966b15e8a7a783b08480de6717b1099eb57ecd1c5d6d83feff6b",
+      "pcm": "SHA256=f7c40d4555dd56b6bee084686e420ca2f2016b2399ccaee9d11737930a08a631"
+    },
+    "caption_intervals_equal": true
+  },
+  "seams": [
+    {
+      "frames": [
+        507,
+        514,
+        525
+      ],
+      "pivot_s": 21.416667,
+      "pivot_jump": {
+        "before": 5.205,
+        "after": 45.402
+      },
+      "peak_window_jump": {
+        "before": 5.205,
+        "after": 45.402
+      }
+    },
+    {
+      "frames": [
+        535,
+        541,
+        550
+      ],
+      "pivot_s": 22.541667,
+      "pivot_jump": {
+        "before": 4.984,
+        "after": 45.076
+      },
+      "peak_window_jump": {
+        "before": 4.984,
+        "after": 45.076
+      }
+    },
+    {
+      "frames": [
+        863,
+        878,
+        893
+      ],
+      "pivot_s": 36.583333,
+      "pivot_jump": {
+        "before": 5.558,
+        "after": 4.793
+      },
+      "peak_window_jump": {
+        "before": 18.298,
+        "after": 7.097
+      }
+    },
+    {
+      "frames": [
+        972,
+        980,
+        991
+      ],
+      "pivot_s": 40.833333,
+      "pivot_jump": {
+        "before": 4.179,
+        "after": 4.863
+      },
+      "peak_window_jump": {
+        "before": 5.165,
+        "after": 4.863
+      }
+    },
+    {
+      "frames": [
+        984,
+        991,
+        1005
+      ],
+      "pivot_s": 41.291667,
+      "pivot_jump": {
+        "before": 2.875,
+        "after": 4.067
+      },
+      "peak_window_jump": {
+        "before": 28.356,
+        "after": 28.107
+      }
+    },
+    {
+      "frames": [
+        1276,
+        1292,
+        1310
+      ],
+      "pivot_s": 53.833333,
+      "pivot_jump": {
+        "before": 14.21,
+        "after": 26.055
+      },
+      "peak_window_jump": {
+        "before": 15.782,
+        "after": 40.225
+      }
+    }
+  ],
+  "master": {
+    "frameCount": 1440,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "captionLines": 9,
+    "timedWords": 79,
+    "protectedFrames": 860,
+    "nearBlack": [],
+    "isolatedFlashes": [],
+    "newProviderSeconds": 0
+  }
+}

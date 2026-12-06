@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<canvas></canvas>
+<script>
+  const canvas = document.querySelector('canvas');
+  const ctx = canvas.getContext('2d');
+  let fps, width, height;
+
+  window.vf2Init = (spec) => {
+    ({fps, width, height} = spec);
+    canvas.width = width;
+    canvas.height = height;
+  };
+
+  function lyricLine(lyric, baseline, accent) {
+    if (!lyric) return;
+    ctx.font = '700 65px sans-serif';
+    if (!lyric.words.length) {
+      ctx.fillStyle = '#e4f3ef';
+      ctx.fillText(lyric.text, 86, baseline, 788);
+      return;
+    }
+    let x = 86;
+    for (const word of lyric.words) {
+      const wordWidth = ctx.measureText(word.text).width;
+      const y = baseline - (word.active ? Math.sin(word.progress * Math.PI) * 9 : 0);
+      ctx.fillStyle = '#658381';
+      ctx.fillText(word.text, x, y);
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(x - 1, y - 75, (wordWidth + 2) * word.progress, 85);
+      ctx.clip();
+      ctx.fillStyle = accent;
+      ctx.fillText(word.text, x, y);
+      ctx.restore();
+      x += wordWidth + ctx.measureText(' ').width;
+    }
+  }
+
+  window.vf2RenderFrame = (frame, music) => {
+    const time = frame / fps;
+    const locked = (music.actions['锁定信号']?.elapsedFrames ?? -1) >= 0;
+    const home = (music.actions['信号归位']?.elapsedFrames ?? -1) >= 0;
+    const noiseAge = (music.actions['进入噪声']?.elapsedFrames ?? -1) / fps;
+    const noise = noiseAge >= 0 ? Math.exp(-noiseAge * 4) : 0;
+    const accent = home ? '#f4c483' : '#a1f9e1';
+    const pulse = music.downbeat.pulse;
+
+    ctx.setTransform(width / 960, 0, 0, height / 540, 0, 0);
+    ctx.fillStyle = '#081919';
+    ctx.fillRect(0, 0, 960, 540);
+    const glow = ctx.createRadialGradient(710, 237, 0, 710, 237, 365);
+    glow.addColorStop(0, home ? '#574c31' : '#19483f');
+    glow.addColorStop(1, '#081919');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, 960, 540);
+
+    ctx.strokeStyle = '#294941';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (let x = 86; x <= 870; x += 28) {
+      ctx.moveTo(x, 120); ctx.lineTo(x, 374);
+    }
+    for (let y = 122; y <= 374; y += 28) {
+      ctx.moveTo(86, y); ctx.lineTo(870, y);
+    }
+    ctx.stroke();
+
+    if (music.snare.pulse > .08) {
+      ctx.fillStyle = accent;
+      ctx.globalAlpha = music.snare.pulse * .24;
+      ctx.fillRect(86, 244, 784, 4);
+      ctx.globalAlpha = 1;
+    }
+    const radius = 33 + pulse * 20 + music.vocal.pulse * 8;
+    ctx.strokeStyle = accent;
+    ctx.globalAlpha = .40 + pulse * .35;
+    ctx.beginPath();
+    ctx.arc(870 - 124, 246, radius, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+    ctx.lineWidth = home ? 3 : 2;
+    ctx.beginPath();
+    for (let x = 86; x <= 870; x += 3) {
+      const u = (x - 86) / 784;
+      const envelope = Math.sin(u * Math.PI) ** 2;
+      const phase = u * (locked ? 35 : 22) - time * 6;
+      const wave = Math.sin(phase) + .3 * Math.sin(phase * 2.2);
+      const flutter = 28 * noise * Math.sin(x * 1.7 + frame * 4);
+      const amplitude = (home ? 16 : 27) + 18 * music.beat.pulse + 15 * music.onset.pulse + 25 * music.kick.pulse;
+      const y = 246 + envelope * (wave * amplitude + flutter);
+      if (x === 86) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+    if (music.hat.pulse > .1) {
+      ctx.fillStyle = accent;
+      ctx.globalAlpha = music.hat.pulse;
+      ctx.fillRect(862, 123, 6, 6);
+      ctx.globalAlpha = 1;
+    }
+
+    ctx.fillStyle = '#ccded9';
+    ctx.font = '500 19px monospace';
+    ctx.fillText(home ? 'SIGNAL RECOVERED' : locked ? 'TRACKING SIGNAL' : 'SEARCHING FOR SIGNAL', 86, 90);
+    lyricLine(music.lyric, 454, accent);
+    return canvas;
+  };
+</script>
+</html>

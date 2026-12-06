@@ -1,0 +1,80 @@
+temp/
+outputs/
+tmp/
+
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+.streamlit/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db
+
+*.log
+.env
+auth.json
+model_responses.txt
+
+# Sensitive files (API keys, credentials)
+vibefilming.config.json
+vibefilming.config.json.*
+.env.*
+!.env.example
+
+tasks/
+
+# VibeFilming 项目产出（含真实生成的 mp4/mp3 几百MB，不推上 git）
+projects/
+
+# VibeFilming 冒烟测试产出
+smoke_tests/outputs/
+smoketest/
+
+# 根目录散乱文件
+20260529-111958.jpg
+dalao.txt
+
+*.zip
+*.exe
+
+memory/*
+!memory/L4_raw_sessions/
+memory/L4_raw_sessions/*
+!memory/L4_raw_sessions/compress_session.py
+# 注：所有原 memory/ 下的 SOP 与 skill 知识库已迁移到 skills/，整目录默认推送（无需白名单）
+# memory/ 现仅保留运行时记忆产物（global_mem.txt / global_mem_insight.txt 等），默认屏蔽
+
+
+# Visual Studio
+.vs/
+restore_commit.txt
+
+sche_tasks/
+# CDP Bridge 密钥配置（首次运行自动生成）
+assets/tmwd_cdp_bridge/config.js
+assets/copilot_proxy.pyw
+**log.*
+
+# Reflect (ignore new files, whitelist existing)
+reflect/*
+!reflect/autonomous.py
+!reflect/scheduler.py
+!reflect/agent_team_worker.py
+!reflect/goal_mode.py
+
+# Universal: never track __pycache__ anywhere
+**/__pycache__/
+
+.claude/

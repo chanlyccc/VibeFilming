@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VibeFilming · 简洁布局预览</title><link rel="stylesheet" href="/concepts/style.css"></head>
+<body data-layout="chat">
+<header class="topbar"><a class="brand" href="/concepts"><span class="brandmark">v.</span> VibeFilming <span class="edition">界面试验</span></a><nav aria-label="切换布局"><a data-layout="chat" href="?layout=chat">A · 对话</a><a data-layout="stage" href="?layout=stage">B · 成片</a><a data-layout="notes" href="?layout=notes">C · 记录</a></nav><a class="original" href="/">保留的原版 ↗</a></header>
+<main>
+<section class="intro"><div class="eyebrow" id="layoutLabel">01 / CONVERSATION</div><h1 id="headline">说说你想怎么拍。</h1><p id="layoutDescription">素材放进来，剩下的在对话里完成。</p></section>
+<div class="workspace">
+<section class="conversation" aria-label="创作对话">
+ <div class="section-label"><span class="dot"></span><span id="projectTitle">正在读取当前影片</span></div>
+ <h2 id="conversationTitle">继续打磨这部影片</h2><p class="muted" id="caseSummary">项目里的素材、制作记录和成片会出现在这里。</p>
+ <div id="materials" class="materials"></div>
+ <div id="messages" class="messages" aria-live="polite"></div>
+ <form id="composer"><label class="sr-only" for="prompt">告诉导演你的想法</label><textarea id="prompt" rows="3" placeholder="根据这首歌和素材剪一版。动作完整一点，别加没意义的抖动。"></textarea><div class="composer-footer"><div class="attach"><label class="sr-only" for="uploadCategory">素材用途</label><select id="uploadCategory" aria-label="素材用途"></select><button type="button" id="upload">＋ 添加素材</button><input type="file" id="file" hidden multiple></div><button class="send" type="submit" id="send" disabled>连接中… <span>↗</span></button></div></form>
+ <div class="composer-note"><span id="connection">读取连接状态…</span><button id="stop" hidden>停止等待</button></div>
+ <p id="notice" role="status"></p>
+</section>
+<section class="result" aria-label="当前成片"><div class="section-label"><span>当前版本</span><span id="duration">—</span></div><div class="screen"><video id="video" controls playsinline preload="metadata" aria-label="当前项目成片"></video><p id="videoEmpty" hidden>成片将在这里出现</p></div><div class="result-footer"><div><h2>向光而行</h2><p id="resultNote">读取实际成片…</p></div><a id="download" class="round-link" download hidden aria-label="下载成片">↓</a></div></section>
+<section class="process" id="process" hidden><details id="processDetails"><summary><span><span class="process-icon">≋</span><strong>音乐与画面，是怎么配上的？</strong><small id="processSummary">查看本次制作记录</small></span><span class="expand">展开 ↓</span></summary><div class="process-content"><div id="sections" class="sections"></div><p class="muted" id="reason"></p><div class="anchor-list" id="anchors"></div><div class="report-row"><span>具体选择与观察依据，收在一份可播放的说明里。</span><a id="report" target="_blank" rel="noopener" hidden>打开交互报告 ↗</a></div></div></details></section>
+</div>
+<footer class="page-footer"><span id="variantNote">对话是主角，过程按需展开。</span><span>布局预览 · 当前项目真实产物</span></footer>
+</main><script src="/concepts/app.js"></script></body></html>
