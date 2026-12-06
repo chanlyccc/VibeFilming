@@ -4,7 +4,7 @@
 
 ## Start
 
-- [Interactive Studio demo](https://chanlyccc.github.io/VibeFilming/) — Read-only PHASE / 01 project with playback, a 17-shot timeline, frame stepping and an L0–L5 director canvas.
+- [Interactive Studio demo](https://chanlyccc.github.io/VibeFilming/) — Read-only STAY / Nightline Halo cut with its Adt Remix soundtrack, nine lyric cues, a 14-shot timeline and an L0–L5 director canvas.
 - [README](https://github.com/chanlyccc/VibeFilming/blob/main/README.md) — Chinese landing page with a timecoded before/after edit, two scored films and local quickstart.
 - [English overview](https://github.com/chanlyccc/VibeFilming/blob/main/README.en.md) — Screening notes and English quickstart.
 - [API and credentials](https://github.com/chanlyccc/VibeFilming/blob/main/docs/API.md) — Ark models, optional providers and local Studio routes.

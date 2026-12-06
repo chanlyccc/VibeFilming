@@ -8,11 +8,11 @@ A singer asks someone to stay twice. How do you give the second plea its own cut
 
 **Nightline** follows one train through a rain-soaked station, a pixel city and a chrome rail loop. Its 14-shot Director Plan mixes Blender, Seedance and code-rendered scenes. [60-second silent picture cut](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [Frame-by-frame revision comparison](docs/examples/stay-word-ab.mp4) · [Shot list and cue frames](docs/examples/nightline-cues.json)
 
-## Step inside the edit
+## Step inside the STAY edit
 
-[![The PHASE / 01 edit in VF2 Studio, with the shot inspector and separate caption, picture and waveform tracks](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
+[![The station sign at the second vocal accent in STAY, with separate caption, shot and waveform tracks](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
 
-Scrub to **44 seconds** and press Space. The tunnel narrows just before the bass lands. Select the warm burst on the timeline to read its shot decision, or use the arrow keys to step through the cut. The public Studio opens this 17-shot project in read-only mode. The local app also accepts new songs and runs generation. [Explore the director canvas](https://chanlyccc.github.io/VibeFilming/project/direction.html) · [Download the offline screening ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/phase-01-offline.zip)
+Play the **60-second Halo cut** from the CRT opening with its finished lyric captions and the Adt Remix of *STAY* by The Kid LAROI and Justin Bieber. Scrub to **20.5 seconds** to hear the two vocal accents land on frames 514 and 541. Around **37 seconds**, a passing window pillar carries the train into a pixel city. Select any of the 14 shots or use the arrow keys to step one frame at a time. [Director canvas](https://chanlyccc.github.io/VibeFilming/stay/project/direction.html) · [Offline screening ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/STAY-Halo-offline.zip)
 
 ## Two cuts to watch with sound
 

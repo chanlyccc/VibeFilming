@@ -6,15 +6,15 @@
 
 ![《末班信号》实拍感生成镜头。一位乘客站在粉色灯箱旁，青蓝色列车驶过雨夜站台。](docs/examples/nightline-arrival.gif)
 
-**《末班信号》** · 60 秒 · 14 镜。上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。往后看，同一列车还会穿过像素夜城、液态铬轨道和三维拱廊。[下载完整无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [逐镜时间线与工具](docs/examples/nightline-cues.json)
+**《末班信号》** · 60 秒 · 14 镜。上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。往后看，同一列车还会穿过像素夜城、液态铬轨道和三维拱廊。[播放带音乐与歌词的定稿](https://chanlyccc.github.io/VibeFilming/) · [下载无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [逐镜时间线与工具](docs/examples/nightline-cues.json)
 
 镜律 CineTakt（原 VF2.0）把一首歌、一个创意和手头的素材放进同一张导演画布。你可以听着歌写下「这两秒还不够狠」，回到那一镜调整字光、机位或切点，再把两版放在同一帧比较。
 
-## 打开 Studio，看看 45 秒的重拍是怎么剪的
+## 在 Studio 里听《STAY》，看那两个词怎么落下
 
-[![VF2 剪辑工作台实屏。中间是暖色爆发的成片预览，下方并排显示字幕、画面、音频三条轨道，右侧是该镜头的导演选型。](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
+[![《STAY · 末班信号》工作台，站台字牌在第二次词头亮起，字幕、镜头和音频波形位于同一条时间线上。](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
 
-点图就能进入《PHASE / 01》的真实剪辑界面，无需安装或填 Key。把时间线拖到 **44 秒**，按空格听隧道收紧，再看低音回来的那一帧。点「暖色爆发」能看导演为什么选这一镜，左右方向键可以逐帧对照。公开版供浏览和试听，上传新歌和生成镜头在本地 Studio 里完成。[打开导演画布](https://chanlyccc.github.io/VibeFilming/project/direction.html) · [下载可离线播放的项目 ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/phase-01-offline.zip)
+点图从电视机开场播放 **60 秒回响版**，配乐是 The Kid LAROI 与 Justin Bieber 的《STAY》（Adt Remix），保留定稿的歌词字幕。把时间线拖到 **20.5 秒**，听两次词头，看站牌在第 514、541 帧亮起。继续看到 **37 秒**，车窗擦过镜头，雨夜站台切进像素电车。14 个镜头都可以点选，左右方向键可逐帧查看。[打开导演画布](https://chanlyccc.github.io/VibeFilming/stay/project/direction.html) · [下载离线放映版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/STAY-Halo-offline.zip)
 
 ## 戴上耳机，看两种完全不同的卡点
 
