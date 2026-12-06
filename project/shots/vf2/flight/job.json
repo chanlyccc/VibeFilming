@@ -1,0 +1,13 @@
+{
+  "id": "flight",
+  "route": "code2video",
+  "request": "8c279a091d16d351a6c63048cb81881452b94940eafa1a30ba45184599e22068",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/flight/8c279a091d16d351.mp4",
+  "duration_s": 2.8333337,
+  "observed_frames": 68,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "96b7fd1fcf71ba764f1b07b5c155a61cbecd74cf32369bbe60667501e5e330a5"
+}

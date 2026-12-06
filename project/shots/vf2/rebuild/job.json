@@ -1,0 +1,13 @@
+{
+  "id": "rebuild",
+  "route": "code2video",
+  "request": "4b075041cde2fec296c94927fa4a928936f56aadccaf41fa55e0deecddec10a4",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/rebuild/4b075041cde2fec2.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "4050269411e593ef06348b59cb974f6874f73690637ece50c7cc4abde57d21ef"
+}

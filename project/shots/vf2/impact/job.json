@@ -1,0 +1,13 @@
+{
+  "id": "impact",
+  "route": "code2video",
+  "request": "5f168d6ed45e216a98c37f0a3a69cc30026960de3d7645618b45696ef60408fe",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/impact/5f168d6ed45e216a.mp4",
+  "duration_s": 4.6666667,
+  "observed_frames": 112,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "f0bd215d0bb8d4c2684ff30f94c277937977ba99cb9f581b09c3253309723e78"
+}

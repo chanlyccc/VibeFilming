@@ -1,0 +1,13 @@
+{
+  "id": "wave",
+  "route": "code2video",
+  "request": "c8ef4f41d62036df630432506d417516342757cb7cbda90face7ddf29f7df474",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/wave/c8ef4f41d62036df.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "5d367f34a88a2e72a37cfe86a9ea7b4786b0fe3e486e9efba207cd6846d0fdb7"
+}

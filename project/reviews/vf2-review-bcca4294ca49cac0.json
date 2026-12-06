@@ -1,0 +1,7 @@
+{
+  "contract": "vibefilming.review-final/v1",
+  "passed": true,
+  "timeline_id": "bcca4294ca49cac0",
+  "video": "composed/vf2-bcca4294ca49cac0.mp4",
+  "findings": "先锁定 17 镜编导和三帧分镜，再从每个独立 Code2Video MP4 解码核验 1440 帧、16 个转场、实体姿态变化与原曲对齐。"
+}

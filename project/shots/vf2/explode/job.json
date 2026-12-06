@@ -1,0 +1,13 @@
+{
+  "id": "explode",
+  "route": "code2video",
+  "request": "fa1132addbe79371bc8e9046f0565148b3edcecf4e85f273a84fc47a9b9fd47d",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/explode/fa1132addbe79371.mp4",
+  "duration_s": 2.8333337,
+  "observed_frames": 68,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "b52bd05a7ef62a623891e2ea5c3cb7ef2ab5fa0f6346962a998c00341a9268cf"
+}

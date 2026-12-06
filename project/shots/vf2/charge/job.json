@@ -1,0 +1,13 @@
+{
+  "id": "charge",
+  "route": "code2video",
+  "request": "2df20b45a61c25249e813cbdaf69aed6bddf3f783b45d2559feb72393aea3e0b",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/charge/2df20b45a61c2524.mp4",
+  "duration_s": 0.9166667,
+  "observed_frames": 22,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "6890bcbb53d806e1492a4c2838e5d336ca42115364e3d27d562f73c86b53b288"
+}

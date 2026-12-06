@@ -1,0 +1,13 @@
+{
+  "id": "silence",
+  "route": "code2video",
+  "request": "48b664f8f1993da38e567c11f749a770dce21afafe9497223078c79a7ef732df",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/silence/48b664f8f1993da3.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "eb8a3798bde82a0c7f6b73a5a3bc0cbc39acf2232dad6fd22aadafe56d73292b"
+}

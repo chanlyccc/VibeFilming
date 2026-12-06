@@ -1,0 +1,12 @@
+{
+  "contract": "vibefilming.delivery-manifest/v1",
+  "status": "passed",
+  "vf2_timeline": "bcca4294ca49cac0",
+  "revision": "bfabbf72f7994f83ae6986c24395707cbe747b46e60f3a35c1db4c093ede46e3",
+  "files": {
+    "video": "composed/vf2-bcca4294ca49cac0.mp4",
+    "timeline": "composed/vf2-bcca4294ca49cac0.timeline.json",
+    "review": "reviews/vf2-review-bcca4294ca49cac0.json"
+  },
+  "remaining": []
+}

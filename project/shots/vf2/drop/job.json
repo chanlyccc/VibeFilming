@@ -1,0 +1,13 @@
+{
+  "id": "drop",
+  "route": "code2video",
+  "request": "11677935a27e1bedc5f1b910e9ab91bd616ef64affb8b87b693e039d6528f286",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/drop/11677935a27e1bed.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "2577f9585e0c91d9261c2e9068ae3bbe01e4d5406ef7417dc79948149557eb34"
+}

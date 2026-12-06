@@ -1,0 +1,13 @@
+{
+  "id": "reactor",
+  "route": "code2video",
+  "request": "69aff5d8168361ffa1a69efd5e8543fed1faa5d10ac6962776516de6d3eacac3",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/reactor/69aff5d8168361ff.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "a133b7400f4cc1593eab70000a7afbc060171d1d66d173824782e4d3638ae05e"
+}

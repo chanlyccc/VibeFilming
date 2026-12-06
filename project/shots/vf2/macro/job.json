@@ -1,0 +1,13 @@
+{
+  "id": "macro",
+  "route": "code2video",
+  "request": "3df68292a5504077bcc382905e9ddccbe51c1cea22a093c0fcd17d6466a3f562",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/macro/3df68292a5504077.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "fc2bf9e9cbd2c02739d8cc02df9e12c9237cdd4e2f1fc7b2753958fb35721e79"
+}

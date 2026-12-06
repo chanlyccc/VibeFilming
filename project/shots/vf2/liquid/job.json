@@ -1,0 +1,13 @@
+{
+  "id": "liquid",
+  "route": "code2video",
+  "request": "2e00bbad8cc6d235df14d1a12abd52078a843696d68cc8239e58140950da37b2",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/liquid/2e00bbad8cc6d235.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "62f91109e87af1c4e79d8360f9b39ad3c4bdd80b40f0cf212d22aa9b9848e4ef"
+}

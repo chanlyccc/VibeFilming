@@ -1,0 +1,13 @@
+{
+  "id": "final",
+  "route": "code2video",
+  "request": "31c932d41f945751eb74e0d75f4cfbf0946d2af1e72fd1f1a3714cc15bc2eab9",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/final/31c932d41f945751.mp4",
+  "duration_s": 5.6249997,
+  "observed_frames": 135,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "aa70a4cbdf83950e82419a2483e663bde893e3d188068d0837bffe03e62e6363"
+}

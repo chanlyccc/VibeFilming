@@ -1,0 +1,241 @@
+{
+  "project_id": "phase01-motion-v2",
+  "project_dir": ".",
+  "brief": "PHASE / 01 · 3D 运动重制",
+  "remake_spec": "",
+  "created_at": "2026-11-21 22:49:32",
+  "execution_mode": {
+    "mode": "autonomous",
+    "label": "端到端无人干预",
+    "human_gates": [],
+    "source": "explicit"
+  },
+  "video_model": "doubao-seedance-2-0-260128",
+  "material_types": [
+    {
+      "id": "reference_video",
+      "label": "参考视频",
+      "media_kind": "video",
+      "accept": ".mp4,.mov",
+      "extensions": [
+        ".mp4",
+        ".mov"
+      ],
+      "max_bytes": 209715200,
+      "max_items": 3,
+      "entity_lock": false
+    },
+    {
+      "id": "product_image",
+      "label": "产品图",
+      "media_kind": "image",
+      "accept": "image/*",
+      "extensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif"
+      ],
+      "max_bytes": 20971520,
+      "max_items": 0,
+      "entity_lock": true
+    },
+    {
+      "id": "character_image",
+      "label": "人物图",
+      "media_kind": "image",
+      "accept": "image/*",
+      "extensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif"
+      ],
+      "max_bytes": 20971520,
+      "max_items": 0,
+      "entity_lock": true
+    },
+    {
+      "id": "reference_image",
+      "label": "其他参考图",
+      "media_kind": "image",
+      "accept": "image/*",
+      "extensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif"
+      ],
+      "max_bytes": 20971520,
+      "max_items": 0,
+      "entity_lock": false
+    },
+    {
+      "id": "reference_audio",
+      "label": "音频参考",
+      "media_kind": "audio",
+      "accept": ".mp3,.wav",
+      "extensions": [
+        ".mp3",
+        ".wav"
+      ],
+      "max_bytes": 15728640,
+      "max_items": 3,
+      "entity_lock": false
+    },
+    {
+      "id": "document",
+      "label": "脚本/文档",
+      "media_kind": "document",
+      "accept": ".pdf,.txt,.md,.docx,.pptx,.xlsx,.csv,.json,.srt",
+      "extensions": [
+        ".pdf",
+        ".txt",
+        ".md",
+        ".docx",
+        ".pptx",
+        ".xlsx",
+        ".csv",
+        ".json",
+        ".srt"
+      ],
+      "max_bytes": 52428800,
+      "max_items": 0,
+      "entity_lock": false
+    }
+  ],
+  "workflow": {
+    "phases": [
+      {
+        "id": "breakdown",
+        "label": "拆镜"
+      },
+      {
+        "id": "story",
+        "label": "剧本"
+      },
+      {
+        "id": "entity",
+        "label": "编导方案"
+      },
+      {
+        "id": "asset",
+        "label": "参考资产与故事板"
+      },
+      {
+        "id": "animate",
+        "label": "视频段"
+      },
+      {
+        "id": "compose",
+        "label": "合成"
+      },
+      {
+        "id": "review",
+        "label": "审查"
+      }
+    ],
+    "stages": [
+      {
+        "id": "breakdown",
+        "label": "拆镜"
+      },
+      {
+        "id": "story",
+        "label": "剧本"
+      },
+      {
+        "id": "plan",
+        "label": "编导方案"
+      },
+      {
+        "id": "assets",
+        "label": "参考资产"
+      },
+      {
+        "id": "storyboard",
+        "label": "故事板"
+      },
+      {
+        "id": "video",
+        "label": "视频段"
+      },
+      {
+        "id": "review",
+        "label": "审查"
+      },
+      {
+        "id": "compose",
+        "label": "合成成片"
+      }
+    ]
+  },
+  "phases": {
+    "breakdown": {
+      "status": "pending"
+    },
+    "story": {
+      "status": "done",
+      "artifact": "script.md",
+      "started_at": "2026-11-21 22:53:56",
+      "finished_at": "2026-11-21 22:53:56",
+      "duration_s": 0
+    },
+    "entity": {
+      "status": "done",
+      "artifact": "director_plan.json",
+      "started_at": "2026-11-21 22:53:56",
+      "finished_at": "2026-11-21 22:53:56",
+      "duration_s": 0
+    },
+    "asset": {
+      "status": "done",
+      "shots_done": 0,
+      "shots_total": 0,
+      "artifact": "storyboards",
+      "started_at": "2026-11-21 22:53:56",
+      "finished_at": "2026-11-21 22:55:40",
+      "duration_s": 104.0,
+      "note": "17 份三帧分镜及场景源文件均已登记"
+    },
+    "animate": {
+      "status": "done",
+      "shots_done": 17,
+      "shots_total": 17,
+      "artifact": "shots/vf2",
+      "started_at": "2026-11-21 22:55:52",
+      "finished_at": "2026-11-21 23:04:37",
+      "duration_s": 525.0
+    },
+    "compose": {
+      "status": "done",
+      "started_at": "2026-11-21 23:04:38",
+      "artifact": "composed/vf2-bcca4294ca49cac0.mp4",
+      "finished_at": "2026-11-21 23:05:09",
+      "duration_s": 31.0
+    },
+    "review": {
+      "status": "done",
+      "note": "成片可解码，待确认实际画面、字幕和听感",
+      "artifact": "reviews/vf2-review-bcca4294ca49cac0.json",
+      "started_at": "2026-11-21 23:06:27",
+      "finished_at": "2026-11-21 23:06:27",
+      "duration_s": 0
+    }
+  },
+  "budget": {
+    "max_seedance_calls": 0,
+    "seedance_used": 0,
+    "max_vlm_calls": 0,
+    "vlm_used": 0
+  },
+  "entities": {},
+  "materials": {
+    "reference_audio": [
+      "materials/phase01-original.wav"
+    ]
+  }
+}

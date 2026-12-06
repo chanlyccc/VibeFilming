@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VibeFilming 2.0 架构。素材与音频并行分析，编导逐镜选择素材复用、Seedance 或 Code2Video，并在同一时间轴完成剪辑、字幕与混音。">
+  <title>VF 2.0 整体架构 · VibeFilming</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #182c24;
+      --muted: #4e6056;
+      --paper: #fffefa;
+      --ground: #f2f4ee;
+      --line: #d7ded4;
+      --wire: #86998c;
+      --green: #203d31;
+      --lime: #def397;
+      --audio: #eef2fa;
+      --audio-line: #d4dfef;
+      --audio-ink: #344d72;
+      --code: #f0f6e3;
+      --code-line: #d8e4c1;
+      --gap: 12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--ground);
+      color: var(--ink);
+      font: 15px/1.58 -apple-system, BlinkMacSystemFont, "PingFang SC",
+        "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    }
+    h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+    a { color: inherit; text-underline-offset: .23em; }
+    a:focus-visible { outline: 2px solid #526e30; outline-offset: 4px; }
+    code { font: .92em ui-monospace, "SF Mono", Consolas, monospace; overflow-wrap: anywhere; }
+    .shell { width: min(1300px, calc(100% - 80px)); margin-inline: auto; }
+
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .shell, .masthead nav, .wordmark {
+      display: flex;
+      align-items: center;
+    }
+    .masthead .shell { min-height: 60px; justify-content: space-between; gap: 16px; }
+    .masthead nav { flex-wrap: wrap; gap: 6px 20px; }
+    .masthead a { color: var(--muted); font-size: 13px; }
+    .wordmark { gap: 9px; font-weight: 700; }
+    .monogram {
+      display: grid;
+      width: 28px;
+      height: 28px;
+      place-items: center;
+      border-radius: 7px;
+      color: var(--lime);
+      background: var(--green);
+      line-height: 1;
+    }
+    main { padding-block: 34px 52px; }
+    h1 { font-size: clamp(2.05rem, 4.4vw, 3.55rem); line-height: 1.13; letter-spacing: -.045em; }
+    .intro { max-width: 67em; margin-top: 8px; color: var(--muted); }
+    .diagram {
+      margin-top: 22px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: var(--paper);
+    }
+    .agent {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 18px;
+      padding: 12px 16px;
+      border-radius: 9px;
+      background: var(--green);
+      color: var(--paper);
+    }
+    .agent h2 { color: var(--lime); font-size: 16px; }
+    .agent p { color: #e0ebe2; font-size: 13px; }
+    .board {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(188px, 20%);
+      gap: 16px;
+      margin-top: 14px;
+      align-items: start;
+    }
+
+    .card {
+      min-width: 0;
+      padding: 11px 14px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--paper);
+    }
+    .card h3, .card h4 { font-size: 15px; line-height: 1.4; }
+    .card p, .review p { margin-top: 4px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .input, .handoff, .delivery {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 3px 13px;
+      background: var(--ground);
+    }
+    .input p, .handoff p, .delivery p { margin-top: 0; }
+    .stage-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    .phase {
+      display: inline-grid;
+      flex: 0 0 24px;
+      width: 24px;
+      height: 24px;
+      place-items: center;
+      border-radius: 50%;
+      background: #e8efe5;
+      color: #395347;
+      font: 11px/1 ui-monospace, "SF Mono", Consolas, monospace;
+    }
+    .phase + span { min-width: 0; }
+    .artifact { display: inline-block; margin-top: 5px; color: #42624f; }
+    .input .artifact, .handoff .artifact, .delivery .artifact { margin-top: 0; }
+    .audio { border-color: var(--audio-line); background: var(--audio); }
+    .audio h3, .audio h4 { color: var(--audio-ink); }
+    .code { border-color: var(--code-line); background: var(--code); }
+    .group-title { margin-bottom: 8px; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+    .planning {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr);
+      align-items: stretch;
+    }
+    .plan-arrow { align-self: center; color: #52715e; font-size: 17px; text-align: center; }
+    .wire, .fork, .routes-wire { position: relative; height: 18px; }
+    .wire::before, .fork::before, .routes-wire::before {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 1px;
+      background: var(--wire);
+      content: "";
+    }
+    .wire::after, .join-tip {
+      position: absolute;
+      bottom: 1px;
+      left: 50%;
+      width: 6px;
+      height: 6px;
+      border-right: 1px solid var(--wire);
+      border-bottom: 1px solid var(--wire);
+      transform: translateX(-50%) rotate(45deg);
+      content: "";
+    }
+    .fork, .routes-wire { --first: calc((100% - var(--gap)) / 4); --last: var(--first); }
+    .fork::before, .routes-wire::before { bottom: 50%; }
+    .fork::after, .routes-wire::after {
+      position: absolute;
+      top: 50%;
+      right: var(--last);
+      bottom: 0;
+      left: var(--first);
+      border: 1px solid var(--wire);
+      border-bottom: 0;
+      border-radius: 4px 4px 0 0;
+      content: "";
+    }
+    .join::before { top: 50%; bottom: 0; }
+    .join::after {
+      top: 0;
+      bottom: 50%;
+      border: 1px solid var(--wire);
+      border-top: 0;
+      border-radius: 0 0 4px 4px;
+    }
+    .planning-fork { --first: calc((100% - 20px) / 4); }
+    .director-wire::before, .director-wire::after { left: calc((300% + 20px) / 4); }
+
+    .production-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 3px 12px;
+    }
+    .production-head p { margin: 0; }
+    .production-head .stage-title { flex-shrink: 0; }
+    .routes-wire {
+      --first: calc((100% - 2 * var(--gap)) / 8);
+      --last: calc((100% - 2 * var(--gap)) / 4);
+    }
+    .routes-wire span {
+      position: absolute;
+      top: 50%;
+      bottom: 0;
+      left: calc(3 * (100% - 2 * var(--gap)) / 8 + var(--gap));
+      width: 1px;
+      background: var(--wire);
+    }
+    .routes-wire.join span { top: 0; bottom: 50%; }
+    .routes {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 2fr);
+      gap: var(--gap);
+    }
+    .routes .code { padding-bottom: 9px; }
+    .renderers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      margin-top: 7px;
+      padding: 6px 0 0;
+      border-top: 1px solid var(--code-line);
+      list-style: none;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .renderers span { display: block; color: var(--muted); }
+    .renderers .extension { grid-column: 1 / -1; }
+    .renderers .extension span { display: inline; }
+    .flow {
+      --clips-center: calc((100% - var(--gap)) * .2125);
+      --audio-center-inset: calc((100% - var(--gap)) * .2875);
+    }
+    .clips-wire::before, .clips-wire .join-tip { left: var(--clips-center); }
+    .merge-inputs { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: var(--gap); }
+    .merge-wire { --first: var(--clips-center); --last: var(--audio-center-inset); }
+    .mix-tracks { display: grid; gap: 1px; padding: 0; margin-top: 4px; list-style: none; }
+    .mix-tracks li { color: var(--muted); font-size: 13px; }
+    .mix-tracks strong { color: var(--audio-ink); margin-right: 5px; }
+
+    .assembly { background: var(--green); border-color: var(--green); color: var(--paper); }
+    .assembly .phase { background: var(--lime); color: var(--ink); }
+    .assembly p, .assembly .artifact { color: #e0ebe2; }
+    .assembly-tools {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--gap);
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid #607869;
+    }
+    .assembly-tools > div + div { padding-left: var(--gap); border-left: 1px solid #607869; }
+    .assembly-tools h3 { color: var(--lime); }
+    .assembly-tools p { margin-top: 2px; }
+    .delivery { border-color: #d4dfc6; background: #f3f6ea; }
+
+    .review {
+      padding: 14px 13px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: #f4f6f0;
+    }
+    .review h2 { font-size: 17px; }
+    .review ol { display: grid; gap: 11px; margin-top: 13px; padding: 0; list-style: none; }
+    .review li { display: grid; grid-template-columns: 24px 1fr; gap: 6px; align-items: start; }
+    .review li h3 { padding-top: 2px; font-size: 13px; line-height: 1.4; }
+    .review li p { margin-top: 1px; font-size: 12px; }
+    .review .feedback { margin-top: 13px; padding-top: 8px; border-top: 1px solid var(--line); }
+
+    @media (max-width: 1000px) {
+      .shell { width: calc(100% - 40px); }
+      .board { grid-template-columns: minmax(0, 1fr); }
+      .review ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .shell { width: calc(100% - 24px); }
+      .masthead .shell { min-height: 54px; }
+      .masthead nav { column-gap: 11px; }
+      main { padding-block: 24px 32px; }
+      .diagram { margin-top: 16px; padding: 10px; }
+      .agent, .card { padding: 10px; }
+      .two-col, .planning, .routes, .merge-inputs { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .plan-arrow { justify-self: center; line-height: 1; transform: rotate(90deg); }
+      .fork::before, .routes-wire::before { top: 0; bottom: 0; }
+      .fork::after, .routes-wire::after {
+        inset: auto auto 1px 50%;
+        width: 6px;
+        height: 6px;
+        border: 0;
+        border-right: 1px solid var(--wire);
+        border-bottom: 1px solid var(--wire);
+        border-radius: 0;
+        transform: translateX(-50%) rotate(45deg);
+      }
+      .join-tip, .routes-wire span { display: none; }
+      .director-wire::before, .director-wire::after, .clips-wire::before { left: 50%; }
+      .assembly-tools { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .assembly-tools > div + div { padding: 8px 0 0; border: 0; border-top: 1px solid #607869; }
+      .review ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media print {
+      @page { size: A3 portrait; margin: 10mm; }
+      body { background: white; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .shell { width: 100%; }
+      main { padding-block: 16px; }
+      h1 { font-size: 32px; }
+      .masthead .shell { min-height: 36px; }
+      .board { grid-template-columns: minmax(0, 1fr) minmax(170px, 20%); }
+      .review ol { grid-template-columns: 1fr; }
+      .card, .review { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <div class="wordmark"><span class="monogram" aria-hidden="true">V</span>VibeFilming</div>
+      <nav aria-label="相关文档">
+        <a href="VF2.md">使用与验证</a>
+        <a href="vf-2-implementation-plan.md">实现计划</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <h1 id="architecture-title">VF 2.0 整体架构</h1>
+    <p class="intro" id="architecture-summary">素材与音频并行分析，编导逐镜选择复用、Seedance 或 Code2Video。画面、字幕和音轨最终汇入同一条成片时间轴。</p>
+
+    <figure class="diagram" aria-labelledby="architecture-title" aria-describedby="architecture-summary">
+      <header class="agent">
+        <h2>System Prompt + 主 Agent</h2>
+        <p>按依赖调度 Skills，管理任务与产物版本，组织审查、修复和交付。</p>
+      </header>
+
+      <div class="board">
+        <div class="flow">
+          <section class="card input">
+            <h2 class="stage-title">用户输入</h2>
+            <p>需求 / 文案 · 图片 / 视频 · 纯音乐 / 带歌词歌曲 · 参考文档</p>
+          </section>
+          <div class="wire" aria-hidden="true"></div>
+
+          <section aria-labelledby="analysis-title">
+            <h2 class="stage-title group-title" id="analysis-title"><span class="phase" aria-hidden="true">01</span><span>素材与音频分析</span></h2>
+            <div class="two-col">
+              <article class="card">
+                <h3>视觉与文本</h3>
+                <p>用 VLM 与 Skills 抽帧、读图和文档，记录素材事实、来源、人物、画面及可复用区间。</p>
+              </article>
+              <article class="card audio">
+                <h3>音频</h3>
+                <p>从节拍、音色和编曲理解乐句、段落与情绪，保留起音等候选事件的原曲时间。带歌词时补充词句语义、时间码和对齐状态。</p>
+              </article>
+            </div>
+            <div class="fork join" aria-hidden="true"><span class="join-tip"></span></div>
+            <div class="card handoff">
+              <h3>分析汇总</h3>
+              <code class="artifact">analysis.json</code>
+              <p>创作线索供剧本使用，素材事实和带时间码的音频事件也直接传给编导。</p>
+            </div>
+          </section>
+          <div class="fork planning-fork" aria-hidden="true"></div>
+
+          <div class="planning">
+            <section class="card">
+              <h2 class="stage-title"><span class="phase" aria-hidden="true">02</span><span>剧本</span></h2>
+              <p>结合素材、音乐情绪和可用歌词写场景因果、逐秒动作、人物状态与逐字台词。</p>
+              <code class="artifact">script.md</code>
+            </section>
+            <div class="plan-arrow" aria-hidden="true">→</div>
+            <section class="card">
+              <h2 class="stage-title"><span class="phase" aria-hidden="true">03</span><span>编导方案</span></h2>
+              <p>读取剧本与分析结果，确定景别、机位、动作、色调、声音、起止帧和工具。选定音轨后，将原曲事件换算为成片帧，供切点、动作和字幕使用。</p>
+              <code class="artifact">director_plan.json</code>
+            </section>
+          </div>
+          <div class="wire director-wire" aria-hidden="true"></div>
+
+          <section class="card">
+            <h2 class="stage-title"><span class="phase" aria-hidden="true">04</span><span>参考素材准备</span></h2>
+            <p>按镜头整理角色、产品、场景、故事板和运动参考。优先复用已有素材，缺失图片可通过 Seedream 补齐。</p>
+          </section>
+          <div class="wire" aria-hidden="true"></div>
+
+          <section aria-labelledby="production-title">
+            <div class="card production-head">
+              <h2 class="stage-title" id="production-title"><span class="phase" aria-hidden="true">05</span><span>视频片段生产</span></h2>
+              <p>镜头任务同时读取参考素材和编导方案，审核请求后按镜执行，同一部片可混用三条路径。</p>
+            </div>
+            <div class="routes-wire" aria-hidden="true"><span></span></div>
+            <div class="routes">
+              <article class="card">
+                <h3>已有素材复用</h3>
+                <p>从已获使用权的动态素材中提取可用区间，按镜头安排入出点与动作承接，按需保留原声。</p>
+              </article>
+              <article class="card">
+                <h3>普通视频模型</h3>
+                <p>使用项目配置的 Seedance 等模型，依据参考素材和镜头要求生成摄影感画面、人物表演与自然动作，可回收原生对白和环境声。</p>
+              </article>
+              <article class="card code">
+                <h3>Code2Video 镜头渲染</h3>
+                <p>按目标帧数制作可精控的文字、图形、三维和数据动效，工具由编导逐镜选择。</p>
+                <ul class="renderers">
+                  <li><strong>本地渲染器</strong><span>标题、图表、节拍与图层</span></li>
+                  <li><strong>Blender</strong><span>产品建模、材质与镜头运动</span></li>
+                  <li><strong>Three.js / WebGL</strong><span>空间运镜与逐帧着色</span></li>
+                  <li><strong>Canvas 2D</strong><span>屏幕、信号和精确的平面动效</span></li>
+                  <li class="extension"><strong>可扩展工具</strong> <span>Remotion（排版 / UI）、Manim（公式动画）、D3 / ECharts（数据动画）</span></li>
+                </ul>
+              </article>
+            </div>
+            <div class="routes-wire join clips-wire" aria-hidden="true"><span></span><i class="join-tip"></i></div>
+            <div class="merge-inputs">
+              <article class="card">
+                <h3>片段汇集</h3>
+                <p>汇集视频、原生音轨和可用的源文件或图层，登记实际帧数、入出点与可测动作位置。</p>
+                <code class="artifact">shots/vf2/&lt;镜头 ID&gt;/job.json</code>
+              </article>
+              <article class="card audio">
+                <h3>合成音轨</h3>
+                <ul class="mix-tracks">
+                  <li><strong>同期声</strong> Seedance 或复用片段的对白、环境声</li>
+                  <li><strong>旁白</strong> 按需接入 TTS，输出 WAV</li>
+                  <li><strong>配乐</strong> 选定音乐及原曲区间，按成片时间铺设，可无配乐</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+          <div class="fork join merge-wire" aria-hidden="true"><span class="join-tip"></span></div>
+
+          <section class="card assembly">
+            <h2 class="stage-title"><span class="phase" aria-hidden="true">06</span><span>整片剪辑与合成</span></h2>
+            <p>片段、编导方案和选定音轨在这里汇合。画面切点、字幕、转场与声音共用成片帧时间轴。</p>
+            <div class="assembly-tools">
+              <div>
+                <h3>Code2Video 图层与转场</h3>
+                <p>按成片帧渲染标题、对白或歌词字幕、图层和切点动效。</p>
+              </div>
+              <div>
+                <h3>FFmpeg 剪辑与混音</h3>
+                <p>按时间轴裁切、拼接与叠层，混合所选音轨并编码输出。</p>
+              </div>
+            </div>
+            <code class="artifact">composed/vf2-*.timeline.json</code>
+          </section>
+          <div class="wire" aria-hidden="true"></div>
+
+          <section class="card delivery">
+            <h2 class="stage-title">成片与制作资料</h2>
+            <p>在 Studio 播放成片或逐镜查看回执。导出 MP4、SRT 和带剧本、选型与审查记录的离线 HTML ZIP。</p>
+            <code class="artifact">delivery_manifest.json</code>
+          </section>
+        </div>
+
+        <aside class="review" aria-labelledby="review-title">
+          <h2 id="review-title">全程审查</h2>
+          <p>分阶段检查产物和外部请求。发现问题时，回到负责阶段修复并复审。</p>
+          <ol>
+            <li><span class="phase" aria-hidden="true">01</span><div><h3>素材与音频</h3><p>事实来源、可用区间、歌词与原曲时码</p></div></li>
+            <li><span class="phase" aria-hidden="true">02</span><div><h3>剧本</h3><p>故事因果、人物动作、逐字台词</p></div></li>
+            <li><span class="phase" aria-hidden="true">03</span><div><h3>编导方案</h3><p>镜头路由、任务依赖、音频事件与目标帧</p></div></li>
+            <li><span class="phase" aria-hidden="true">04</span><div><h3>参考素材</h3><p>素材齐备性与补图提示词</p></div></li>
+            <li><span class="phase" aria-hidden="true">05</span><div><h3>片段生产</h3><p>提交参数、返回产物、帧数与动作位置</p></div></li>
+            <li><span class="phase" aria-hidden="true">06</span><div><h3>合成与交付</h3><p>解码核对切点、字幕、音轨偏移与成片时长</p></div></li>
+          </ol>
+          <p class="feedback">自动检查覆盖文本、参数、文件与可测时间点。画面效果和听感单独验收。</p>
+        </aside>
+      </div>
+    </figure>
+  </main>
+</body>
+</html>

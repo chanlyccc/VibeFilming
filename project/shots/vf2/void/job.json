@@ -1,0 +1,13 @@
+{
+  "id": "void",
+  "route": "code2video",
+  "request": "ecdb4a0154c4b58d7c23f51a90c764035d8091fc2813274eb5a69ad47cfa0270",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/void/ecdb4a0154c4b58d.mp4",
+  "duration_s": 0.9166667,
+  "observed_frames": 22,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "6374d74140db423deafbe854a68eaadf6656f234cee33433c5bdfa7fd7d04dd9"
+}

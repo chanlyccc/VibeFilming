@@ -1,0 +1,13 @@
+{
+  "id": "sweep",
+  "route": "code2video",
+  "request": "dc67a50b53c5237762ff8d7b22bd37797714da9c840370aad7d27222fdf686e7",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/sweep/dc67a50b53c52377.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "a3f0e6d6309306e0c128c53d8ac946e94a2237022d033ef02846a198b698b807"
+}

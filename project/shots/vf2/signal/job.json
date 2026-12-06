@@ -1,0 +1,13 @@
+{
+  "id": "signal",
+  "route": "code2video",
+  "request": "6c9dc1340b85660668677c482b62c9573bf52231afd2e2b3c849fcd8842a81a0",
+  "backend": "vf2-local-canvas-code2video",
+  "status": "ready",
+  "path": "shots/vf2/signal/6c9dc1340b856606.mp4",
+  "duration_s": 4.6666667,
+  "observed_frames": 112,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "3a0a9eb9c213548e6996dbfd0ee147726f6945bd2c5c247d03c4efb91846444f"
+}

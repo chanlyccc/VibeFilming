@@ -1,0 +1,575 @@
+{
+  "contract": "vibefilming.director-plan/v1",
+  "project": "PHASE / 01 · 3D 运动重制",
+  "production": {
+    "contract": "vibefilming.production/v2",
+    "script_sha256": "712be6a82aec33d3c2489fe62d0512fec316408edfffbf73a3a67623a43156ef",
+    "analysis_revision": "87371538932670c7afa9e76a614be9ceddd5b75bc6c7e67563001cecb672116e",
+    "fps": 24,
+    "width": 1280,
+    "height": 720,
+    "frames": 1440,
+    "soundtrack": {
+      "path": "materials/phase01-original.wav",
+      "sha256": "d130202731d938c5f0eac109cf9f496e8ce7c5f2a6af1d58523601b4ae67f352",
+      "start_s": 0.0,
+      "end_s": 60.0,
+      "offset_frame": 0,
+      "gain": 1.0
+    },
+    "shots": [
+      {
+        "id": "signal",
+        "route": "code2video",
+        "start_frame": 0,
+        "end_frame": 112,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "稀疏拨弦首次建立产品轮廓",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "WHAT IF SOUND",
+          "subtitle": "HAD A SHAPE?",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "signal"
+        }
+      },
+      {
+        "id": "explode",
+        "route": "code2video",
+        "start_frame": 112,
+        "end_frame": 180,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "第 7.5 秒鼓组入场，结束悬停",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "拆解环体",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "explode"
+        }
+      },
+      {
+        "id": "macro",
+        "route": "code2video",
+        "start_frame": 180,
+        "end_frame": 270,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "音色亮起后换到快速纵深",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "微孔扫光",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "macro"
+        }
+      },
+      {
+        "id": "flight",
+        "route": "code2video",
+        "start_frame": 270,
+        "end_frame": 338,
+        "end_event": "beat-0023",
+        "source_in_frame": 0,
+        "reason": "鼓滚由快变密时压缩画面",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "声学管道",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "flight"
+        }
+      },
+      {
+        "id": "charge",
+        "route": "code2video",
+        "start_frame": 338,
+        "end_frame": 360,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "前半小节的蓄力后落到 15 秒主重拍",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "收拢蓄力",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "charge"
+        }
+      },
+      {
+        "id": "drop",
+        "route": "code2video",
+        "start_frame": 360,
+        "end_frame": 450,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "15 秒 Drop 揭晓 PHASE / 01",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "PHASE / 01",
+          "subtitle": "SOUND TAKES SHAPE",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "drop"
+        }
+      },
+      {
+        "id": "reactor",
+        "route": "code2video",
+        "start_frame": 450,
+        "end_frame": 540,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "在下一组 kick 把力传给液面",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "声核转子",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "reactor"
+        }
+      },
+      {
+        "id": "liquid",
+        "route": "code2video",
+        "start_frame": 540,
+        "end_frame": 630,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "让一次鼓点对应可见的波传播",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "液面冲击",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "liquid"
+        }
+      },
+      {
+        "id": "sweep",
+        "route": "code2video",
+        "start_frame": 630,
+        "end_frame": 720,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "30 秒抽掉鼓组",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "逆向掠影",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "sweep"
+        }
+      },
+      {
+        "id": "silence",
+        "route": "code2video",
+        "start_frame": 720,
+        "end_frame": 810,
+        "end_event": "onset-0145",
+        "source_in_frame": 0,
+        "reason": "留长镜，减少可视节奏",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "失重间奏",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "silence"
+        },
+        "transition_in": {
+          "kind": "dip",
+          "frames": 3
+        }
+      },
+      {
+        "id": "wave",
+        "route": "code2video",
+        "start_frame": 810,
+        "end_frame": 900,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "37.5 秒琶音开始回升",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "干涉声场",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "wave"
+        }
+      },
+      {
+        "id": "rebuild",
+        "route": "code2video",
+        "start_frame": 900,
+        "end_frame": 990,
+        "end_event": "beat-0081",
+        "source_in_frame": 0,
+        "reason": "旋律密度上升时重新组装",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "弧片回舱",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "rebuild"
+        }
+      },
+      {
+        "id": "run",
+        "route": "code2video",
+        "start_frame": 990,
+        "end_frame": 1058,
+        "end_event": "beat-0087",
+        "source_in_frame": 0,
+        "reason": "加密鼓滚的最后一次加速",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "二次穿行",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "run"
+        }
+      },
+      {
+        "id": "void",
+        "route": "code2video",
+        "start_frame": 1058,
+        "end_frame": 1080,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "44.06–45 秒留一拍再放开",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "预留真空",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "void"
+        }
+      },
+      {
+        "id": "impact",
+        "route": "code2video",
+        "start_frame": 1080,
+        "end_frame": 1192,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "45 秒第二次爆发，锁在重拍",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "暖色爆发",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "impact"
+        }
+      },
+      {
+        "id": "orbit",
+        "route": "code2video",
+        "start_frame": 1192,
+        "end_frame": 1305,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "最后的鼓组给尾卡让出空间",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "解构回圆",
+          "subtitle": "",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "orbit"
+        }
+      },
+      {
+        "id": "final",
+        "route": "code2video",
+        "start_frame": 1305,
+        "end_frame": 1440,
+        "end_event": null,
+        "source_in_frame": 0,
+        "reason": "54.375 秒进入尾奏，60 秒结束",
+        "keep_audio": false,
+        "code": {
+          "kind": "canvas",
+          "title": "PHASE / 01",
+          "subtitle": "SOUND TAKES SHAPE",
+          "palette": [
+            "#102629",
+            "#d2ff85",
+            "#f1f5ea"
+          ],
+          "bars": [],
+          "image": null,
+          "scene": "production/phase-scene.html",
+          "variant": "final"
+        }
+      }
+    ],
+    "captions": [
+      {
+        "start_frame": 198,
+        "end_frame": 252,
+        "text": "BUILT FROM FREQUENCY.",
+        "source": "director",
+        "start_event": null,
+        "end_event": null
+      },
+      {
+        "start_frame": 552,
+        "end_frame": 618,
+        "text": "PRESSURE BECOMES FORM.",
+        "source": "director",
+        "start_event": null,
+        "end_event": null
+      },
+      {
+        "start_frame": 744,
+        "end_frame": 804,
+        "text": "THE SPACE BETWEEN BEATS.",
+        "source": "director",
+        "start_event": null,
+        "end_event": null
+      },
+      {
+        "start_frame": 1098,
+        "end_frame": 1170,
+        "text": "THE SECOND WAVE.",
+        "source": "director",
+        "start_event": null,
+        "end_event": null
+      }
+    ],
+    "revision": "bfabbf72f7994f83ae6986c24395707cbe747b46e60f3a35c1db4c093ede46e3"
+  },
+  "segments": [
+    {
+      "id": "signal",
+      "duration": 4.666666666666667,
+      "scene": "稀疏拨弦首次建立产品轮廓",
+      "route": "code2video"
+    },
+    {
+      "id": "explode",
+      "duration": 2.8333333333333335,
+      "scene": "第 7.5 秒鼓组入场，结束悬停",
+      "route": "code2video"
+    },
+    {
+      "id": "macro",
+      "duration": 3.75,
+      "scene": "音色亮起后换到快速纵深",
+      "route": "code2video"
+    },
+    {
+      "id": "flight",
+      "duration": 2.8333333333333335,
+      "scene": "鼓滚由快变密时压缩画面",
+      "route": "code2video"
+    },
+    {
+      "id": "charge",
+      "duration": 0.9166666666666666,
+      "scene": "前半小节的蓄力后落到 15 秒主重拍",
+      "route": "code2video"
+    },
+    {
+      "id": "drop",
+      "duration": 3.75,
+      "scene": "15 秒 Drop 揭晓 PHASE / 01",
+      "route": "code2video"
+    },
+    {
+      "id": "reactor",
+      "duration": 3.75,
+      "scene": "在下一组 kick 把力传给液面",
+      "route": "code2video"
+    },
+    {
+      "id": "liquid",
+      "duration": 3.75,
+      "scene": "让一次鼓点对应可见的波传播",
+      "route": "code2video"
+    },
+    {
+      "id": "sweep",
+      "duration": 3.75,
+      "scene": "30 秒抽掉鼓组",
+      "route": "code2video"
+    },
+    {
+      "id": "silence",
+      "duration": 3.75,
+      "scene": "留长镜，减少可视节奏",
+      "route": "code2video"
+    },
+    {
+      "id": "wave",
+      "duration": 3.75,
+      "scene": "37.5 秒琶音开始回升",
+      "route": "code2video"
+    },
+    {
+      "id": "rebuild",
+      "duration": 3.75,
+      "scene": "旋律密度上升时重新组装",
+      "route": "code2video"
+    },
+    {
+      "id": "run",
+      "duration": 2.8333333333333335,
+      "scene": "加密鼓滚的最后一次加速",
+      "route": "code2video"
+    },
+    {
+      "id": "void",
+      "duration": 0.9166666666666666,
+      "scene": "44.06–45 秒留一拍再放开",
+      "route": "code2video"
+    },
+    {
+      "id": "impact",
+      "duration": 4.666666666666667,
+      "scene": "45 秒第二次爆发，锁在重拍",
+      "route": "code2video"
+    },
+    {
+      "id": "orbit",
+      "duration": 4.708333333333333,
+      "scene": "最后的鼓组给尾卡让出空间",
+      "route": "code2video"
+    },
+    {
+      "id": "final",
+      "duration": 5.625,
+      "scene": "54.375 秒进入尾奏，60 秒结束",
+      "route": "code2video"
+    }
+  ],
+  "segments_generated_from": "vibefilming.production/v2"
+}
