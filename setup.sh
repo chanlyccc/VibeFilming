@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 
 echo "==> 1/4 检查 Python 版本"
 PY=""
-for c in python3.13 python3.12 python3.11 python3.10 python3; do
+for c in .venv/bin/python python3.13 python3.12 python3.11 python3.10 python3; do
     candidate=$(command -v "$c" || true)
     if [ -n "$candidate" ] && "$candidate" -c \
         'import sys; raise SystemExit(not ((3, 10) <= sys.version_info[:2] < (3, 14)))'
@@ -24,25 +24,21 @@ if [ -z "$PY" ]; then
 fi
 echo "    使用 $PY ($($PY --version))"
 
-echo "==> 2/4 创建虚拟环境 .venv"
-# 如果 .venv 存在但没有 pip（如 uv venv 创建的），删掉重建
-if [ -d ".venv" ] && { [ ! -x ".venv/bin/pip" ] || [ ! -x ".venv/bin/python" ] \
-    || ! .venv/bin/python -c \
-        'import sys; raise SystemExit(not ((3, 10) <= sys.version_info[:2] < (3, 14)))'; }
-then
-    echo "    检测到 .venv 缺少 pip 或 Python 版本不受支持，重建..."
-    rm -rf .venv
-fi
-if [ ! -d ".venv" ]; then
-    $PY -m venv .venv
-    echo "    .venv 已创建"
-else
-    echo "    .venv 已存在，跳过"
+echo "==> 2/4 检查项目虚拟环境"
+if [ -e .venv ] && ! .venv/bin/python -c \
+    'import sys; raise SystemExit(not ((3, 10) <= sys.version_info[:2] < (3, 14)))'; then
+    echo "[X] 当前 .venv 无法使用。请将它移到备份位置后再运行安装。"
+    exit 1
 fi
 
-echo "==> 3/4 安装依赖"
-.venv/bin/python -m pip install --upgrade pip --quiet
-.venv/bin/python -m pip install --quiet ".[rhythm,cli]"
+echo "==> 3/4 安装音乐制作与命令行依赖"
+if command -v uv >/dev/null 2>&1; then
+    UV_PROJECT_ENVIRONMENT=.venv uv sync --locked --inexact --extra rhythm --extra cli --python "$PY"
+else
+    if [ ! -d .venv ]; then "$PY" -m venv .venv; fi
+    if ! .venv/bin/python -m pip --version >/dev/null 2>&1; then .venv/bin/python -m ensurepip; fi
+    .venv/bin/python -m pip install --quiet ".[rhythm,cli]"
+fi
 echo "    依赖装好"
 
 echo "==> 4/4 检查 vibefilming.config.json"

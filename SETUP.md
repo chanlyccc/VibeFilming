@@ -28,9 +28,9 @@ bash setup.sh
 
 [setup.sh](./setup.sh) 会自动完成 4 步：
 
-1. 检测本机受支持的 Python（优先 `3.13 → 3.12 → 3.11 → 3.10`，拒绝 3.14+）；
-2. 在项目下创建虚拟环境 `.venv`（若已有则跳过）；
-3. 用 `.venv` 的 pip 安装依赖：`requests / beautifulsoup4 / bleach / bottle / simple-websocket-server / aiohttp / imageio-ffmpeg / mistune / prompt_toolkit / cozeloop`；
+1. 检查已有项目环境或本机 Python 3.10–3.13。
+2. 创建或复用项目的 `.venv`。
+3. 安装基础依赖以及 `rhythm`、`cli` 两组依赖。已安装 uv 时按仓库锁文件同步，其他机器使用 pip。
 4. 若没有 `vibefilming.config.json`，从 `vibefilming.config.example.json` 复制一份模板并提示你去填 Key。
 
 > ⚠️ **不要用 `python agentmain.py` 启动。** 如果你的 shell 里有 `alias python3=...`，即使 `source .venv/bin/activate` 后 `python3` 仍可能指向系统 Python。统一用 **`.venv/bin/python`** 最稳。
@@ -40,9 +40,9 @@ bash setup.sh
 ```bash
 python3.12 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
-.venv/bin/python -m pip install requests beautifulsoup4 bleach bottle \
+.venv/bin/python -m pip install ".[rhythm,cli]"
   simple-websocket-server aiohttp imageio-ffmpeg mistune prompt_toolkit "cozeloop>=0.1.28,<0.2"
-cp vibefilming.config.example.json vibefilming.config.json
+test -f vibefilming.config.json || cp vibefilming.config.example.json vibefilming.config.json
 ```
 
 ---
