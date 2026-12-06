@@ -1,6 +1,6 @@
 ---
 name: music-direction
-description: 在当前 VibeFilming 项目中制作叙事 MV、配乐剪辑或节奏改片，或在保留原曲和剪辑时复核逐词歌词。覆盖混合渲染选型、节拍与动作对点、字幕和前后对比。
+description: 在当前 CineTakt 项目中制作叙事 MV、配乐剪辑或节奏改片，或在保留原曲和剪辑时复核逐词歌词。覆盖混合渲染选型、节拍与动作对点、字幕和前后对比。
 runtime: local
 ---
 
