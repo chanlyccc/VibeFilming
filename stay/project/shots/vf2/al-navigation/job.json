@@ -1,0 +1,13 @@
+{
+  "id": "al-navigation",
+  "route": "reuse",
+  "request": "50bb918fab526b4f6594b18ddd2e7dcb954dd31dec8c104ca5ac46e9e54e41bf",
+  "status": "ready",
+  "path": "production/afterlight/wayfinder.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "687b0027d76b0feda90cd51a2e491dcbf7e49a3169c8a4745bb80311bc36d939",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

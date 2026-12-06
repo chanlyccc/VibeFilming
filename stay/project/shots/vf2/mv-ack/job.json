@@ -1,0 +1,13 @@
+{
+  "id": "mv-ack",
+  "route": "reuse",
+  "request": "b8db36d64299812879c37f17c72b2b24c0aa3f351b97444313297f3597c9b026",
+  "status": "ready",
+  "path": "production/approved-plates/ack-panel.mp4",
+  "duration_s": 1.0833336999999998,
+  "observed_frames": 26,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "8620d29269e8d5467513bc86a9448b856b3e8f269814303d98a3971c9ee3b109",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

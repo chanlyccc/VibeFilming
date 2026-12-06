@@ -1,0 +1,139 @@
+{
+  "timeline": "3862f59e8d8c354e",
+  "frameCount": 1440,
+  "fps": 24,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "duration": 59.999999700000004,
+  "audio": {
+    "has_audio": true,
+    "packets_equal": true,
+    "pcm_equal": true,
+    "packets": "SHA256=81dd44415168966b15e8a7a783b08480de6717b1099eb57ecd1c5d6d83feff6b",
+    "pcm": "SHA256=f7c40d4555dd56b6bee084686e420ca2f2016b2399ccaee9d11737930a08a631"
+  },
+  "captionLines": 9,
+  "timedWords": 79,
+  "nativeSubtitleInk": [
+    [
+      311,
+      1018
+    ],
+    [
+      389,
+      1067
+    ],
+    [
+      464,
+      1067
+    ],
+    [
+      523,
+      774
+    ],
+    [
+      612,
+      799
+    ],
+    [
+      682,
+      818
+    ],
+    [
+      749,
+      754
+    ],
+    [
+      818,
+      795
+    ],
+    [
+      1130,
+      698
+    ]
+  ],
+  "protectedFrames": 860,
+  "protectedMinimumCorrelation": 0.9995458651928373,
+  "nearBlack": [],
+  "isolatedFlashes": [],
+  "longestNearStatic": 0,
+  "trainEntryContinuity": {
+    "890": 0.91,
+    "891": 1.72,
+    "892": 0.58,
+    "893": 1.12,
+    "894": 1.97,
+    "895": 0.52,
+    "896": 0.85
+  },
+  "captureFrames": [
+    45,
+    366,
+    499,
+    513,
+    514,
+    541,
+    602,
+    720,
+    810,
+    864,
+    878,
+    885,
+    894,
+    963,
+    980,
+    998,
+    1006,
+    1036,
+    1100,
+    1235,
+    1268,
+    1312,
+    1354,
+    1419
+  ],
+  "newProviderSeconds": 0,
+  "referenceVideoPixels": 0,
+  "watermarkScan": {
+    "decodedFrames": 1440,
+    "matches": [],
+    "ocrFrames": 352,
+    "source": "vf2-3862f59e8d8c354e.mp4"
+  },
+  "impactComparison": [
+    {
+      "frames": [
+        507,
+        514,
+        525
+      ],
+      "pivot_s": 21.416667,
+      "pivot_jump": {
+        "before": 5.205,
+        "after": 45.402
+      },
+      "peak_window_jump": {
+        "before": 5.205,
+        "after": 45.402
+      }
+    },
+    {
+      "frames": [
+        535,
+        541,
+        550
+      ],
+      "pivot_s": 22.541667,
+      "pivot_jump": {
+        "before": 4.984,
+        "after": 45.076
+      },
+      "peak_window_jump": {
+        "before": 4.984,
+        "after": 45.076
+      }
+    }
+  ]
+}

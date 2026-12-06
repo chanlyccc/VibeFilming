@@ -1,0 +1,13 @@
+{
+  "id": "mv-tail",
+  "route": "reuse",
+  "request": "b50112219b8d75e2b65582296572dc3cb219da348b9fc1decea343567a10911f",
+  "status": "ready",
+  "path": "production/approved-plates/rain-composite.mp4",
+  "duration_s": 9.9999997,
+  "observed_frames": 240,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "ade0abe94edda769e8828bf81c22e92bbc8aedb125d13700693f50e384384bdd",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

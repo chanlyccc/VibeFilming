@@ -1,0 +1,13 @@
+{
+  "id": "hl-glass",
+  "route": "reuse",
+  "request": "e783beb6737debb857acdb95f2f5401bf1cc4310f145bb39054794788ddf135e",
+  "status": "ready",
+  "path": "production/halo/glass-flock.mp4",
+  "duration_s": 5.708333700000001,
+  "observed_frames": 137,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "074e2c8a13a084af6d604e194677ca9ea1104a71278a06b9588720610d3c90df",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

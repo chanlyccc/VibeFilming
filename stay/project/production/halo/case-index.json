@@ -1,0 +1,238 @@
+{
+  "encoder": "Apple Vision VNGenerateImageFeaturePrintRequest revision 2",
+  "distance": "cosine on unit-normalised feature prints",
+  "entries": [
+    {
+      "id": "a",
+      "title": "银色粒子雕塑",
+      "author": "海",
+      "url": "https://www.rednote.com/discovery/item/6adca9df000000002c038939",
+      "source": "materials/a.mp4",
+      "duration": 50.8000003,
+      "size": [
+        720,
+        790
+      ],
+      "observation": "暗室的地面反射固定了空间，亮点从球面脱离又聚拢。适合短促过载。",
+      "sha256": "770a6349e2580de0d09eba250f7ea62b243ea45a190c715b0020f4573fe9081a",
+      "public_reuse_license": "not established from post",
+      "use": "观察暗部留白，本版让完整的铬环先出现。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/a-0.jpg",
+        "production/case-library/a-1.jpg",
+        "production/case-library/a-2.jpg"
+      ],
+      "study_interval_seconds": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "b",
+      "title": "P(doom) 代码 MV",
+      "author": "造梦师手册 / 原作 mexicat",
+      "url": "https://www.rednote.com/discovery/item/6acf3a77000000001803b8af",
+      "source": "materials/b.mp4",
+      "duration": 156.7000003,
+      "size": [
+        1280,
+        720
+      ],
+      "observation": "细线透视和单词共用冲击点。原片带其他歌词，适合借用计时方法。",
+      "sha256": "bda11dbdb0b3bee8e6299e08404c32638cb3de642f1232749714428f967de2e3",
+      "public_reuse_license": "not established from post",
+      "use": "在词头给屏中大字短促回弹。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/b-0.jpg",
+        "production/case-library/b-1.jpg",
+        "production/case-library/b-2.jpg"
+      ],
+      "study_interval_seconds": [
+        27,
+        31
+      ]
+    },
+    {
+      "id": "c",
+      "title": "从显像管进入像素街景",
+      "author": "柚子酱虾球 / MotionHarness",
+      "url": "https://www.rednote.com/discovery/item/6af40ff00000000024030422",
+      "source": "materials/c.mp4",
+      "duration": 127.3166667,
+      "size": [
+        1280,
+        720
+      ],
+      "observation": "像素车、商铺和远景楼体按三个速度平移。把终端边框作为下一场戏的入口。",
+      "sha256": "1c415553f49a635f389d8477e90ad49d3db0fd1a4278ab35a8b80dceb49085c2",
+      "public_reuse_license": "not established from post",
+      "use": "让导航玻璃框变成进入城市的入口，保留自制像素夜城。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/c-0.jpg",
+        "production/case-library/c-1.jpg",
+        "production/case-library/c-2.jpg"
+      ],
+      "study_interval_seconds": [
+        52,
+        58
+      ]
+    },
+    {
+      "id": "d",
+      "title": "坠入世界的另一面",
+      "author": "Oile",
+      "url": "https://www.rednote.com/discovery/item/6abccfc400000000190329d0",
+      "source": "materials/d.mp4",
+      "duration": 20.0000003,
+      "size": [
+        720,
+        960
+      ],
+      "observation": "视线沿轨面消失点前推，墙面明暗交替。竖幅可以作为车载导航的活动窗口。",
+      "sha256": "437f5ab8df42b271501808b3fa5e81738804424f1c4cf6f42d20f4283824b473",
+      "public_reuse_license": "not established from post",
+      "use": "同一消失点从模型镜头引向手工建模的立体楼群。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/d-0.jpg",
+        "production/case-library/d-1.jpg",
+        "production/case-library/d-2.jpg"
+      ],
+      "study_interval_seconds": [
+        4.25,
+        8.25
+      ]
+    },
+    {
+      "id": "e",
+      "title": "宇宙光影",
+      "author": "小白和大强 / RAN design",
+      "url": "https://www.rednote.com/discovery/item/6b042d2d000000001802465c",
+      "source": "materials/e.mp4",
+      "duration": 12.6333337,
+      "size": [
+        1280,
+        720
+      ],
+      "observation": "金色亮头与冷蓝尾迹共享弧线。亮头到达重音，余辉衰减后回到实体车灯。",
+      "sha256": "cc811dc374c15648b971d4b13de883b6bca7276385c9643745d3c71342a06951",
+      "public_reuse_license": "not established from post",
+      "use": "研究亮头及余光衰减，重新绘制车身字轨。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/e-0.jpg",
+        "production/case-library/e-1.jpg",
+        "production/case-library/e-2.jpg"
+      ],
+      "study_interval_seconds": [
+        2.6,
+        4.5
+      ]
+    },
+    {
+      "id": "f",
+      "title": "Freedom",
+      "author": "小团子",
+      "url": "https://www.rednote.com/discovery/item/6aff157d000000002b034e67",
+      "source": "materials/f.mp4",
+      "duration": 24.999999699999996,
+      "size": [
+        720,
+        960
+      ],
+      "observation": "暗底里蝴蝶的形体由光点聚成。候选为车窗里的短暂倒影，按窗面透视叠加，车框始终压在反射前面。",
+      "sha256": "31eada0be9fbefdb56d91cea2add0499d5ddec4c51534b85257ce1419891bdda",
+      "public_reuse_license": "not established from post",
+      "use": "研究聚形、振翅与散形；本版用原创参数化翼膜、翼脉和光粒完成玻璃中的蝶影。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/f-0.jpg",
+        "production/case-library/f-1.jpg",
+        "production/case-library/f-2.jpg"
+      ],
+      "study_interval_seconds": [
+        1.8,
+        3.4
+      ]
+    },
+    {
+      "id": "g",
+      "title": "和你，等一场星辰大海",
+      "author": "momo",
+      "url": "https://www.rednote.com/discovery/item/6a9c317a0000000028033f8a",
+      "source": "materials/g.mp4",
+      "duration": 22.2333337,
+      "size": [
+        720,
+        1086
+      ],
+      "observation": "伞面维持轮廓，下面的小人和落光交代上下方向。可用候车者的剪影和顶光转移这种空间关系。",
+      "sha256": "7a47489ada11319bdc8a986e866f41d7104cfa68b4572e74e8a88515855f4d46",
+      "public_reuse_license": "not established from post",
+      "use": "近景人物遮住站台发光物。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/g-0.jpg",
+        "production/case-library/g-1.jpg",
+        "production/case-library/g-2.jpg"
+      ],
+      "study_interval_seconds": [
+        6.0,
+        9.0
+      ]
+    },
+    {
+      "id": "h",
+      "title": "ChatGPT+代码做3D歌词，没用AE",
+      "author": "T.",
+      "url": "https://www.rednote.com/discovery/item/6b062c02000000002b038456",
+      "source": "materials/h.mp4",
+      "duration": 39.366666300000006,
+      "size": [
+        720,
+        1280
+      ],
+      "observation": "单词处在街道深处并随相机远近变化。可将本片的词头投到同一街道平面，正式歌词仍在底部安全区。",
+      "sha256": "66d9a305cfb10acba6bb7c67913d75fe2a985cdd611871813bae4edd370e01bc",
+      "public_reuse_license": "not established from post",
+      "use": "让文字依附在真实感车身和三维路牌上。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/case-library/h-0.jpg",
+        "production/case-library/h-1.jpg",
+        "production/case-library/h-2.jpg"
+      ],
+      "study_interval_seconds": [
+        12,
+        16
+      ]
+    },
+    {
+      "id": "6aa94d8000000000190275a1",
+      "url": "https://www.rednote.com/discovery/item/6aa94d8000000000190275a1",
+      "title": "Manifold 无尽回廊",
+      "author": "兼容不可",
+      "use": "近处桥拱越过摄影机，之后再次出现层层柱列和透视中心。本版独立建模拱石、柱身、横向肋、长廊与高架。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/halo/studies/lantern.jpg"
+      ]
+    },
+    {
+      "id": "6af21fd9000000002c03a9ea",
+      "url": "https://www.rednote.com/discovery/item/6af21fd9000000002c03a9ea",
+      "title": "照片烟花",
+      "author": "罗伯特亚当斯",
+      "use": "暗夜先出现一枚上行光点，照片向四周分层展开，近景可以辨认图像。本版使用原创剧照，重新设计发射、两次绽放、显影和河面反射。",
+      "adopted_footage": false,
+      "reference_frames": [
+        "production/halo/studies/passage.jpg"
+      ]
+    }
+  ],
+  "edition": "回响版",
+  "composited_case_frames": 0
+}

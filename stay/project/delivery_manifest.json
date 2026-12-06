@@ -1,0 +1,20 @@
+{
+  "contract": "vibefilming.delivery-manifest/v1",
+  "status": "passed",
+  "vf2_timeline": "3862f59e8d8c354e",
+  "revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821",
+  "files": {
+    "video": "composed/vf2-3862f59e8d8c354e.mp4",
+    "timeline": "composed/vf2-3862f59e8d8c354e.timeline.json",
+    "review": "reviews/vf2-review-3862f59e8d8c354e.json",
+    "subtitles": "composed/vf2-3862f59e8d8c354e.en.srt",
+    "verification": "reviews/halo-verification.json",
+    "shot_reviews": "reviews/halo-shots.json",
+    "case_library": "production/halo/case-index.json",
+    "style_card": "production/halo/art.json",
+    "director_decisions": "production/halo/decisions.json",
+    "seam_evidence": "reviews/halo-seams.json"
+  },
+  "remaining": [],
+  "edition": "STAY · 末班信号 / 回响版"
+}

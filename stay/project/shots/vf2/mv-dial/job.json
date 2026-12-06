@@ -1,0 +1,13 @@
+{
+  "id": "mv-dial",
+  "route": "reuse",
+  "request": "f17448e7bc8da0189a38dfc44e7c19db1f25ca741d74b9bb1b2853c1ff19d2ab",
+  "status": "ready",
+  "path": "production/approved-plates/40e1b9404e1ecded.mp4",
+  "duration_s": 3.7499997,
+  "observed_frames": 90,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "6b8b117d77d1fc06f8e0b23c716c49ca89e01017105aecafe268f532b70ffc46",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

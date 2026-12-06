@@ -1,0 +1,272 @@
+{
+  "project_id": "p_stay_vf2_neon",
+  "project_dir": "p_stay_vf2_neon",
+  "brief": "STAY · 末班信号｜霓虹版",
+  "remake_spec": "沿用夜城回执的原声和字幕。用本对话五支 C2V 参考按需剪辑或重建。Seedream 主视觉和 Seedance 2.5 动态样片共同定调。",
+  "created_at": "2026-11-27 12:18:25",
+  "execution_mode": {
+    "mode": "autonomous",
+    "label": "端到端无人干预",
+    "human_gates": [],
+    "source": "explicit"
+  },
+  "video_model": "doubao-seedance-2-5-260628",
+  "material_types": [
+    {
+      "id": "reference_video",
+      "label": "参考视频",
+      "media_kind": "video",
+      "accept": ".mp4,.mov",
+      "extensions": [
+        ".mp4",
+        ".mov"
+      ],
+      "max_bytes": 209715200,
+      "max_items": 10,
+      "entity_lock": false
+    },
+    {
+      "id": "product_image",
+      "label": "产品图",
+      "media_kind": "image",
+      "accept": "image/*",
+      "extensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif"
+      ],
+      "max_bytes": 20971520,
+      "max_items": 0,
+      "entity_lock": true
+    },
+    {
+      "id": "character_image",
+      "label": "人物图",
+      "media_kind": "image",
+      "accept": "image/*",
+      "extensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif"
+      ],
+      "max_bytes": 20971520,
+      "max_items": 0,
+      "entity_lock": true
+    },
+    {
+      "id": "reference_image",
+      "label": "其他参考图",
+      "media_kind": "image",
+      "accept": "image/*",
+      "extensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif"
+      ],
+      "max_bytes": 20971520,
+      "max_items": 0,
+      "entity_lock": false
+    },
+    {
+      "id": "reference_audio",
+      "label": "音频参考",
+      "media_kind": "audio",
+      "accept": ".mp3,.wav",
+      "extensions": [
+        ".mp3",
+        ".wav"
+      ],
+      "max_bytes": 15728640,
+      "max_items": 10,
+      "entity_lock": false
+    },
+    {
+      "id": "document",
+      "label": "脚本/文档",
+      "media_kind": "document",
+      "accept": ".pdf,.txt,.md,.docx,.pptx,.xlsx,.csv,.json,.srt",
+      "extensions": [
+        ".pdf",
+        ".txt",
+        ".md",
+        ".docx",
+        ".pptx",
+        ".xlsx",
+        ".csv",
+        ".json",
+        ".srt"
+      ],
+      "max_bytes": 52428800,
+      "max_items": 0,
+      "entity_lock": false
+    },
+    {
+      "id": "edit_footage",
+      "label": "C2V 候选动态素材",
+      "media_kind": "video",
+      "accept": ".mp4,.mov",
+      "extensions": [
+        ".mp4",
+        ".mov"
+      ],
+      "max_bytes": 209715200,
+      "max_items": 0,
+      "entity_lock": false
+    }
+  ],
+  "workflow": {
+    "phases": [
+      {
+        "id": "breakdown",
+        "label": "拆镜"
+      },
+      {
+        "id": "story",
+        "label": "剧本"
+      },
+      {
+        "id": "entity",
+        "label": "编导方案"
+      },
+      {
+        "id": "asset",
+        "label": "参考资产与故事板"
+      },
+      {
+        "id": "animate",
+        "label": "视频段"
+      },
+      {
+        "id": "compose",
+        "label": "合成"
+      },
+      {
+        "id": "review",
+        "label": "审查"
+      }
+    ],
+    "stages": [
+      {
+        "id": "breakdown",
+        "label": "拆镜"
+      },
+      {
+        "id": "story",
+        "label": "剧本"
+      },
+      {
+        "id": "plan",
+        "label": "编导方案"
+      },
+      {
+        "id": "assets",
+        "label": "参考资产"
+      },
+      {
+        "id": "storyboard",
+        "label": "故事板"
+      },
+      {
+        "id": "video",
+        "label": "视频段"
+      },
+      {
+        "id": "review",
+        "label": "审查"
+      },
+      {
+        "id": "compose",
+        "label": "合成成片"
+      }
+    ]
+  },
+  "phases": {
+    "breakdown": {
+      "status": "done",
+      "artifact": "production/reference-bin.json",
+      "started_at": "2026-11-27 12:28:28",
+      "finished_at": "2026-11-27 12:28:28",
+      "duration_s": 0
+    },
+    "story": {
+      "status": "done",
+      "artifact": "script.md",
+      "started_at": "2026-11-27 12:28:28",
+      "finished_at": "2026-11-27 12:28:28",
+      "duration_s": 0
+    },
+    "entity": {
+      "status": "done",
+      "artifact": "director_plan.json",
+      "started_at": "2026-11-27 12:28:28",
+      "finished_at": "2026-11-27 12:28:28",
+      "duration_s": 0
+    },
+    "asset": {
+      "status": "done",
+      "shots_done": 14,
+      "shots_total": 14,
+      "artifact": "director_plan.json",
+      "started_at": "2026-11-27 12:28:28",
+      "finished_at": "2026-11-27 12:28:28",
+      "duration_s": 0
+    },
+    "animate": {
+      "status": "done",
+      "shots_done": 14,
+      "shots_total": 14,
+      "artifact": "shots/vf2",
+      "started_at": "2026-11-27 12:28:45",
+      "finished_at": "2026-11-27 13:40:52",
+      "duration_s": 4327.0
+    },
+    "compose": {
+      "status": "done",
+      "started_at": "2026-11-27 12:48:53",
+      "artifact": "composed/vf2-3862f59e8d8c354e.mp4",
+      "finished_at": "2026-11-27 13:42:26",
+      "duration_s": 3213.0
+    },
+    "review": {
+      "status": "done",
+      "note": "成片可解码，待确认实际画面、字幕和听感",
+      "artifact": "reviews/vf2-review-3862f59e8d8c354e.json",
+      "started_at": "2026-11-27 12:51:08",
+      "finished_at": "2026-11-27 13:44:12",
+      "duration_s": 3184.0
+    }
+  },
+  "budget": {
+    "max_seedance_calls": 2,
+    "seedance_used": 2,
+    "max_vlm_calls": 0,
+    "vlm_used": 0
+  },
+  "entities": {},
+  "materials": {
+    "edit_footage": [
+      "materials/a.mp4",
+      "materials/b.mp4",
+      "materials/c.mp4",
+      "materials/d.mp4",
+      "materials/e.mp4",
+      "materials/f.mp4",
+      "materials/g.mp4",
+      "materials/h.mp4"
+    ],
+    "document": [
+      "materials/reference-selects.md"
+    ],
+    "reference_audio": [
+      "materials/stay-adt-remix.mp3",
+      "materials/percussion.wav",
+      "materials/vocals.wav"
+    ]
+  }
+}

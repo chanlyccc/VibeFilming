@@ -1,0 +1,13 @@
+{
+  "id": "hl-expose",
+  "route": "reuse",
+  "request": "a73236b9457454088546f0c1f6657eeee511d7e719194a412d4921a40079eef4",
+  "status": "ready",
+  "path": "production/halo/city-memory-b.mp4",
+  "duration_s": 2.2083337,
+  "observed_frames": 53,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "2331d9e165d38c648f79d6c02bab36d9ebbc3ab151f311266b9eadaa4a2ba8fe",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

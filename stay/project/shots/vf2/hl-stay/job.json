@@ -1,0 +1,13 @@
+{
+  "id": "hl-stay",
+  "route": "reuse",
+  "request": "e20568c3c5bca1a73c21dce3b665f7756c5a59a9872768d6ee5119ad5153ad5f",
+  "status": "ready",
+  "path": "production/halo/hold-the-word.mp4",
+  "duration_s": 3.9999997,
+  "observed_frames": 96,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "41653bfffc3411099c2c406ed61b5b994b65aef34fecc3494ec2784cb1e8f2ff",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

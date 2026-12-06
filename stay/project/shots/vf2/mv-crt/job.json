@@ -1,0 +1,13 @@
+{
+  "id": "mv-crt",
+  "route": "reuse",
+  "request": "76468ff7240906ca202b86d7e52a7e30760c22c86d5c7098d6a9c66eddb82a1c",
+  "status": "ready",
+  "path": "production/approved-plates/11fb34e2e1f76ab9.mp4",
+  "duration_s": 7.8749997,
+  "observed_frames": 189,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "4dbe2d9d036459b87eda7e226d94bdf1e25186d509d88d24c829a037f2a17fc1",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

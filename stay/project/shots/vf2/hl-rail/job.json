@@ -1,0 +1,13 @@
+{
+  "id": "hl-rail",
+  "route": "reuse",
+  "request": "51685a002268cd14cbea9bdf918cbed60c71ffe87be610bde157d31ef7aa8fe7",
+  "status": "ready",
+  "path": "production/halo/city-memory-a.mp4",
+  "duration_s": 4.083333700000001,
+  "observed_frames": 98,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "14701d6afec422fa40588ee3364006b6ced9a9929061f0ff5fc54a75585eff42",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

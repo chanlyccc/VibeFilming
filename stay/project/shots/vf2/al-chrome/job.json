@@ -1,0 +1,13 @@
+{
+  "id": "al-chrome",
+  "route": "reuse",
+  "request": "3f4e72a7a54c248c7db3dd00502177eecd17292e472bde75301378d8eafdeb79",
+  "status": "ready",
+  "path": "production/afterlight/chrome-eclipse.mp4",
+  "duration_s": 6.7499997,
+  "observed_frames": 162,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "8f5ecbbe5dd3a6bc4ce0450b8189a24f9e254696b487d06a3813f539c1693565",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

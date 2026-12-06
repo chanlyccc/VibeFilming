@@ -1,0 +1,13 @@
+{
+  "id": "al-chrome-lift",
+  "route": "reuse",
+  "request": "de785f7dc8c2612b215bec76f54ceb1bba1b336332e822b06aef822958404954",
+  "status": "ready",
+  "path": "production/afterlight/chrome-hinge.mp4",
+  "duration_s": 8.9999997,
+  "observed_frames": 216,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "03dcd9b92563f03d7b6e46bc7023330d1652d8106f0c46158851bf2848d05e28",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

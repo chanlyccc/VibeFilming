@@ -1,0 +1,13 @@
+{
+  "id": "al-switchyard",
+  "route": "reuse",
+  "request": "5ac5e3ed4774f10d16b6fe5af7c7f584e583b4984b1a3cbb94df57d4ae796e95",
+  "status": "ready",
+  "path": "production/afterlight/track-dive.mp4",
+  "duration_s": 4.4999997,
+  "observed_frames": 108,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "fd2f0531ad50c73421c302b0e664aabf67fd20bc3850dfbd5601d04de8619ae3",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

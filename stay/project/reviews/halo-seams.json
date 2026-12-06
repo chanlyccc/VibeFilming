@@ -1,0 +1,120 @@
+{
+  "before_timeline": "ae49be27bb293813",
+  "after_timeline": "3862f59e8d8c354e",
+  "fps": 24,
+  "soundtrack_mapping_equal": true,
+  "sample_size": [
+    320,
+    144
+  ],
+  "ignore_bottom": 0.2,
+  "metric": "adjacent-frame RGB mean absolute difference (0–255)",
+  "locked": {
+    "audio": {
+      "has_audio": true,
+      "packets_equal": true,
+      "pcm_equal": true,
+      "packets": "SHA256=81dd44415168966b15e8a7a783b08480de6717b1099eb57ecd1c5d6d83feff6b",
+      "pcm": "SHA256=f7c40d4555dd56b6bee084686e420ca2f2016b2399ccaee9d11737930a08a631"
+    },
+    "caption_intervals_equal": true
+  },
+  "seams": [
+    {
+      "frames": [
+        507,
+        514,
+        525
+      ],
+      "pivot_s": 21.416667,
+      "pivot_jump": {
+        "before": 5.205,
+        "after": 45.402
+      },
+      "peak_window_jump": {
+        "before": 5.205,
+        "after": 45.402
+      }
+    },
+    {
+      "frames": [
+        535,
+        541,
+        550
+      ],
+      "pivot_s": 22.541667,
+      "pivot_jump": {
+        "before": 4.984,
+        "after": 45.076
+      },
+      "peak_window_jump": {
+        "before": 4.984,
+        "after": 45.076
+      }
+    },
+    {
+      "frames": [
+        863,
+        878,
+        893
+      ],
+      "pivot_s": 36.583333,
+      "pivot_jump": {
+        "before": 5.558,
+        "after": 4.793
+      },
+      "peak_window_jump": {
+        "before": 18.298,
+        "after": 7.097
+      }
+    },
+    {
+      "frames": [
+        972,
+        980,
+        991
+      ],
+      "pivot_s": 40.833333,
+      "pivot_jump": {
+        "before": 4.179,
+        "after": 4.863
+      },
+      "peak_window_jump": {
+        "before": 5.165,
+        "after": 4.863
+      }
+    },
+    {
+      "frames": [
+        984,
+        991,
+        1005
+      ],
+      "pivot_s": 41.291667,
+      "pivot_jump": {
+        "before": 2.875,
+        "after": 4.067
+      },
+      "peak_window_jump": {
+        "before": 28.356,
+        "after": 28.107
+      }
+    },
+    {
+      "frames": [
+        1276,
+        1292,
+        1310
+      ],
+      "pivot_s": 53.833333,
+      "pivot_jump": {
+        "before": 14.21,
+        "after": 26.055
+      },
+      "peak_window_jump": {
+        "before": 15.782,
+        "after": 40.225
+      }
+    }
+  ]
+}

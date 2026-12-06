@@ -1,0 +1,13 @@
+{
+  "id": "hl-vault",
+  "route": "reuse",
+  "request": "e24437fa2e90c5f32b50bf55247fe90dcb43bdc89403dc39c161a5bf450c1419",
+  "status": "ready",
+  "path": "production/halo/vault.mp4",
+  "duration_s": 5.833333700000001,
+  "observed_frames": 140,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "6c92dad8924a35fd2e905a81ae4ae87080de7db7f3bd61c5ca4df7f5eb93d88f",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

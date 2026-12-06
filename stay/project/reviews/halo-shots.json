@@ -1,0 +1,428 @@
+{
+  "revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821",
+  "shots": {
+    "mv-dial": {
+      "source_sha256": "6b8b117d77d1fc06f8e0b23c716c49ca89e01017105aecafe268f532b70ffc46",
+      "frames": 90,
+      "sample_indices": [
+        2,
+        24,
+        49,
+        87
+      ],
+      "linterFindings": [],
+      "mean_motion": 3.187,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": null,
+      "rationale": "近景保留扫描线、金属旋钮和琥珀指示灯。相对主视觉主光更克制，冷色边缘把实物与暗场分开。",
+      "vlmScores": {
+        "alignment": 82,
+        "lighting": 85,
+        "material": 87,
+        "composition": 90,
+        "finish": 85
+      },
+      "weightedScore": 84.85,
+      "passed": true,
+      "patches": []
+    },
+    "mv-crt": {
+      "source_sha256": "4dbe2d9d036459b87eda7e226d94bdf1e25186d509d88d24c829a037f2a17fc1",
+      "frames": 189,
+      "sample_indices": [
+        2,
+        51,
+        103,
+        186
+      ],
+      "linterFindings": [],
+      "mean_motion": 1.397,
+      "black_frames": 0,
+      "longest_almost_static_frames": 1,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": null,
+      "rationale": "暖色灯从指示灯延续到管面，推镜最后让光标占据中心。室内的桌面较暖，符合既定开场的空间来源。",
+      "vlmScores": {
+        "alignment": 81,
+        "lighting": 85,
+        "material": 89,
+        "composition": 90,
+        "finish": 85
+      },
+      "weightedScore": 84.75,
+      "passed": true,
+      "patches": []
+    },
+    "al-arrival": {
+      "source_sha256": "41c5d362e25fdc73f3f888036175953d602b5fcda227102f1a079accef098236",
+      "frames": 188,
+      "sample_indices": [
+        73,
+        91,
+        110,
+        134
+      ],
+      "mean_motion": 8.055586628590829,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": "afterlight-glass",
+      "linterFindings": [],
+      "rationale": "近景乘客的剪影与定调图保持清晰，车身青色灯带引出透视框。框在人物入遮前淡出，车体原来的运动仍然可见。",
+      "vlmScores": {
+        "alignment": 95,
+        "lighting": 93,
+        "material": 90,
+        "composition": 93,
+        "finish": 91
+      },
+      "weightedScore": 93.05,
+      "passed": true
+    },
+    "hl-stay": {
+      "source_sha256": "41653bfffc3411099c2c406ed61b5b994b65aef34fecc3494ec2784cb1e8f2ff",
+      "frames": 91,
+      "sample_indices": [
+        40,
+        46,
+        47,
+        74
+      ],
+      "mean_motion": 3.54,
+      "longest_almost_static_frames": 0,
+      "linterFindings": [],
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "rationale": "前一拍字光收细，词头的金白大字占满站牌。紫色残影向画面内消退。字形完整，下方路线提供稳定尺度。",
+      "vlmScores": {
+        "alignment": 93,
+        "lighting": 91,
+        "material": 87,
+        "composition": 94,
+        "finish": 92,
+        "type": 95
+      },
+      "weightedScore": 92.0,
+      "passed": true
+    },
+    "al-navigation": {
+      "source_sha256": "687b0027d76b0feda90cd51a2e491dcbf7e49a3169c8a4745bb80311bc36d939",
+      "frames": 90,
+      "sample_indices": [
+        3,
+        31,
+        50,
+        76
+      ],
+      "mean_motion": 9.804547568090909,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": "afterlight-glass",
+      "linterFindings": [],
+      "rationale": "导航窗和街区沿同一轨面连续扩大。修复前招牌贴图偏右，修复后在 50、55 帧可读，随后从架下穿过。街景作了图形化处理。",
+      "vlmScores": {
+        "alignment": 88,
+        "lighting": 86,
+        "material": 83,
+        "composition": 94,
+        "finish": 92,
+        "type": 90
+      },
+      "weightedScore": 88.65,
+      "passed": true
+    },
+    "al-switchyard": {
+      "source_sha256": "fd2f0531ad50c73421c302b0e664aabf67fd20bc3850dfbd5601d04de8619ae3",
+      "frames": 108,
+      "sample_indices": [
+        21,
+        74,
+        96,
+        105
+      ],
+      "mean_motion": 10.549347542755422,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": "afterlight-glass",
+      "linterFindings": [],
+      "rationale": "柱脚吸引视线，轨道的钢边随真实运动逐渐放大，最后十几帧加速并侧倾。比直接切换更容易顺着动势进入车窗近景。",
+      "vlmScores": {
+        "alignment": 89,
+        "lighting": 87,
+        "material": 85,
+        "composition": 91,
+        "finish": 90
+      },
+      "weightedScore": 88.55,
+      "passed": true
+    },
+    "hl-glass": {
+      "source_sha256": "074e2c8a13a084af6d604e194677ca9ea1104a71278a06b9588720610d3c90df",
+      "frames": 137,
+      "sample_indices": [
+        62,
+        108,
+        121,
+        135
+      ],
+      "mean_motion": 2.74,
+      "longest_almost_static_frames": 0,
+      "linterFindings": [],
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "rationale": "近景半透明的主蝶和几只大小不同的侧蝶共享真实雨窗反射。左侧城市在车窗立柱后逐步出现，随后电车铺满画面。",
+      "vlmScores": {
+        "alignment": 95,
+        "lighting": 95,
+        "material": 91,
+        "composition": 92,
+        "finish": 91
+      },
+      "weightedScore": 93.35,
+      "passed": true
+    },
+    "hl-rail": {
+      "source_sha256": "14701d6afec422fa40588ee3364006b6ced9a9929061f0ff5fc54a75585eff42",
+      "frames": 98,
+      "sample_indices": [
+        2,
+        63,
+        78,
+        95
+      ],
+      "mean_motion": 0.98,
+      "longest_almost_static_frames": 0,
+      "linterFindings": [],
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "rationale": "车身可沿横向轨道追踪，站灯和月亮落在天空相反侧。烟花很晚才点亮，给小像素电车留出一段自己的运动。",
+      "vlmScores": {
+        "alignment": 87,
+        "lighting": 88,
+        "material": 83,
+        "composition": 93,
+        "finish": 89,
+        "type": 89
+      },
+      "weightedScore": 87.94999999999999,
+      "passed": true
+    },
+    "hl-expose": {
+      "source_sha256": "2331d9e165d38c648f79d6c02bab36d9ebbc3ab151f311266b9eadaa4a2ba8fe",
+      "frames": 53,
+      "sample_indices": [
+        3,
+        14,
+        30,
+        49
+      ],
+      "mean_motion": 4.23,
+      "longest_almost_static_frames": 0,
+      "linterFindings": [],
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "rationale": "烟花中央亮、边缘冷。近处相片能读出站牌和车窗，远处变暗后露出月亮。远景个别照片很小，依靠整体轮廓和运动辨识。",
+      "vlmScores": {
+        "alignment": 90,
+        "lighting": 90,
+        "material": 85,
+        "composition": 91,
+        "finish": 89,
+        "type": 90
+      },
+      "weightedScore": 89.25,
+      "passed": true
+    },
+    "al-chrome": {
+      "source_sha256": "8f5ecbbe5dd3a6bc4ce0450b8189a24f9e254696b487d06a3813f539c1693565",
+      "frames": 162,
+      "sample_indices": [
+        17,
+        61,
+        86,
+        124
+      ],
+      "mean_motion": 10.598525901043649,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/02-chrome/key-art.png",
+        "seedreamCandidateId": "style-options/02-chrome"
+      },
+      "template": "afterlight-glass",
+      "linterFindings": [],
+      "rationale": "从前镜月亮的位置接出真实液态铬环。随后车身靠近，RIGHT 仅在暗部漆面出现，主高光保留完整。",
+      "vlmScores": {
+        "alignment": 95,
+        "lighting": 95,
+        "material": 96,
+        "composition": 93,
+        "finish": 92
+      },
+      "weightedScore": 94.4,
+      "passed": true
+    },
+    "al-chrome-lift": {
+      "source_sha256": "03dcd9b92563f03d7b6e46bc7023330d1652d8106f0c46158851bf2848d05e28",
+      "frames": 54,
+      "sample_indices": [
+        5,
+        26,
+        38,
+        50
+      ],
+      "mean_motion": 10.607383519445515,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/02-chrome/key-art.png",
+        "seedreamCandidateId": "style-options/02-chrome"
+      },
+      "template": "afterlight-glass",
+      "linterFindings": [],
+      "rationale": "幕墙合缝从真实高架的天际线生长，玻璃转开时轨线与背面的三维高架仍可同时追踪。左右稿面的冷暖关系连续。",
+      "vlmScores": {
+        "alignment": 90,
+        "lighting": 91,
+        "material": 90,
+        "composition": 91,
+        "finish": 89
+      },
+      "weightedScore": 90.15,
+      "passed": true
+    },
+    "hl-vault": {
+      "source_sha256": "6c92dad8924a35fd2e905a81ae4ae87080de7db7f3bd61c5ca4df7f5eb93d88f",
+      "frames": 108,
+      "sample_indices": [
+        4,
+        37,
+        67,
+        100
+      ],
+      "mean_motion": 17.25,
+      "longest_almost_static_frames": 0,
+      "linterFindings": [],
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "rationale": "从楼顶斜视到拱下平视，重复拱线给出速度，立柱的粉蓝反光和轨道保持同一透视。车尾在追近后清晰，几何建模仍有图形化质感。",
+      "vlmScores": {
+        "alignment": 90,
+        "lighting": 89,
+        "material": 84,
+        "composition": 92,
+        "finish": 88
+      },
+      "weightedScore": 88.95,
+      "passed": true
+    },
+    "mv-ack": {
+      "source_sha256": "8620d29269e8d5467513bc86a9448b856b3e8f269814303d98a3971c9ee3b109",
+      "frames": 26,
+      "sample_indices": [
+        2,
+        7,
+        14,
+        23
+      ],
+      "linterFindings": [],
+      "mean_motion": 1.002,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": "station-glass",
+      "rationale": "已收到的字样逐步亮成，目的地牌与前半段的字形、灯色和透视一致，短镜仍能读完。",
+      "vlmScores": {
+        "alignment": 86,
+        "lighting": 85,
+        "material": 82,
+        "composition": 86,
+        "finish": 86,
+        "type": 93
+      },
+      "weightedScore": 85.95,
+      "passed": true,
+      "patches": []
+    },
+    "mv-tail": {
+      "source_sha256": "ade0abe94edda769e8828bf81c22e92bbc8aedb125d13700693f50e384384bdd",
+      "frames": 46,
+      "sample_indices": [
+        2,
+        12,
+        25,
+        43
+      ],
+      "linterFindings": [],
+      "mean_motion": 0.905,
+      "black_frames": 0,
+      "longest_almost_static_frames": 0,
+      "key_art": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "template": "rail-reflections",
+      "rationale": "尾灯沿湿轨远去，候车人仍留在前景右侧。开头的青粉反射在雨衣上继续变化，最后一帧保留运动。",
+      "vlmScores": {
+        "alignment": 95,
+        "lighting": 93,
+        "material": 93,
+        "composition": 92,
+        "finish": 91
+      },
+      "weightedScore": 93.35,
+      "passed": true,
+      "patches": []
+    }
+  },
+  "contact_sheets": [
+    "reviews/halo-shots.jpg"
+  ],
+  "reviewer": "Codex · multi-frame comparisons and project key art"
+}

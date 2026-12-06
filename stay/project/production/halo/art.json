@@ -1,0 +1,857 @@
+{
+  "styleCard": {
+    "projectId": "p_stay_vf2_neon",
+    "colorGrade": "雨夜蓝黑、青色车窗、品红灯箱，琥珀色作为叙事强调色",
+    "lightingStyle": "cyan station key / magenta reflected rim / amber practical",
+    "texture": "雨水、玻璃和车漆承载主要反光。液态金属只进入副歌高潮。",
+    "lensLanguage": "28–50mm，前推、贴车跟拍与有遮挡的视差",
+    "lutId": "production/rain-neon.cube"
+  },
+  "visualSpec": {
+    "palette": [
+      {
+        "hex": "#081426",
+        "role": "neutral"
+      },
+      {
+        "hex": "#27DDEC",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF47B5",
+        "role": "secondary"
+      },
+      {
+        "hex": "#FFB653",
+        "role": "accent"
+      },
+      {
+        "hex": "#E6F4FF",
+        "role": "neutral"
+      }
+    ],
+    "fontWhitelist": [
+      "DIN Condensed Bold",
+      "Courier New Bold",
+      "VF2 built-in caption face"
+    ],
+    "easingLibrary": [
+      "smoothstep",
+      "cosine-in-out",
+      "exponential-decay"
+    ],
+    "motionTiming": {
+      "transitionMs": [
+        125,
+        500
+      ],
+      "staggerMs": 42
+    }
+  },
+  "thresholds": {
+    "case": 0.85,
+    "template": 0.75,
+    "quality": 80,
+    "retryPatchMax": 2
+  },
+  "templates": {
+    "rail-city": {
+      "slots": {
+        "variant": [
+          "switchyard",
+          "network"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/rail-core.js": "b8a81c8ff184e5f8940cfd623dfec00ebed5ca0b83910222c3f1ad8e1b5a2a5c",
+        "production/rail_scene.js": "5906452159d0217aa0b70d26ed413259fc8eb27a08d627f3c6e30fbd13563360",
+        "production/railway.html": "7fbdfd894a50c12ab54d950cd8b759c9c58fc599401080483e3008ff7451d8c7"
+      }
+    },
+    "station-glass": {
+      "slots": {
+        "variant": [
+          "board",
+          "ack"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/panels.py": "80150a7a8e004e252ec896396ec600a1cd4e89842275a07765f9e8059d48dc92"
+      }
+    },
+    "navigation-lens": {
+      "slots": {
+        "variant": [
+          "navigation"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/panels.py": "80150a7a8e004e252ec896396ec600a1cd4e89842275a07765f9e8059d48dc92",
+        "production/navigation_lens.py": "903f99463557a1ee748791cf35ee6d58376f43b28834b612f9776d235da6b27d"
+      }
+    },
+    "travel-pass": {
+      "slots": {
+        "variant": [
+          "pixel-station"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/pass_card.py": "b386586ceaca8357403cf6fa6003669738fc49a4321727adadc2d177ae9b3d2c"
+      }
+    },
+    "rail-reflections": {
+      "slots": {
+        "variant": [
+          "arrival",
+          "chrome",
+          "chrome-lift",
+          "tail"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/composites.py": "fc956478d7cf80ca056065684f09c41520d7b107df26f12bed822a4d2d7eb0ba"
+      }
+    },
+    "afterlight-glass": {
+      "slots": {
+        "variant": [
+          "arrival",
+          "board",
+          "navigation",
+          "switchyard",
+          "pixel-station",
+          "pixel-open",
+          "chrome",
+          "chrome-lift",
+          "network"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/afterlight/city-camera.js": "8c645fda600fd82ef6fbe6a59c055331a5cf80f502d0b29dab547a38863378d8",
+        "production/afterlight/city.html": "561c03c39539bf7b3e429383d8b32ee36c2a05f7921c9892dd92284e28a15bef",
+        "production/afterlight/glass.html": "8c55afa916a7cadedcec3f05958987151a8ddee662ca88a9cfda7e39f7d0c3f0",
+        "production/afterlight/plates.py": "3ff5ec92432be89e45a938dba7bdcc4305451c20c25e3befca86161a61dcae4a",
+        "production/afterlight/cities.py": "97738a124725de7739cb524d1955e23781e64ab217dc6ee3837fa031c9698e05",
+        "production/afterlight/rain-motion.html": "f9493cfd9baadba92a96c6a29edb4ae6d62e452313d5b9db29e01eb8168cb380",
+        "production/afterlight/optics.py": "70f583fa0191821222ba6dc466691b134809bff1cf3202cdb2a6328711c5b8a5",
+        "production/afterlight/rain-lens-key-art.png": "e439152e8a14df6cd24c7392be2aecb271958d3514c92624d605bdfd9853d79b",
+        "production/rail-core.js": "b8a81c8ff184e5f8940cfd623dfec00ebed5ca0b83910222c3f1ad8e1b5a2a5c",
+        "production/rail_scene.js": "5906452159d0217aa0b70d26ed413259fc8eb27a08d627f3c6e30fbd13563360",
+        "production/railway.html": "7fbdfd894a50c12ab54d950cd8b759c9c58fc599401080483e3008ff7451d8c7"
+      }
+    },
+    "hl-stay": {
+      "slots": {
+        "variant": [
+          "hl-stay"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/halo/stay.py": "0d8b69ff65191c0ea348d0862b4275ef48ca239c8e797db1f586b3f67fc84549"
+      }
+    },
+    "hl-glass": {
+      "slots": {
+        "variant": [
+          "hl-glass"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/halo/wings.py": "fef949b50b1a0148d7b6303f3ee4a552afbd12ccf6a92424a9f954c461fe7d14",
+        "production/halo/nightline-full.html": "01dc4b3b60bf3f9be0190a928728df71a0861dde877f1b98b8fe6d1f3afc2c55",
+        "production/halo/wet-window.html": "12a6dd91c33424407be88c54b1e68a5c9450cd81a1031662e14528d8b3da2329",
+        "production/halo/wing-pass.js": "3586b85b16b613f561a4ea1ce61d60e70273b4624526e62a9d50c299293737e8"
+      }
+    },
+    "hl-rail": {
+      "slots": {
+        "variant": [
+          "hl-rail"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/halo/photos.py": "4dac90e18bd9cee174416ff6615cf83e749e89952ccace869d1d373a12d5f05b",
+        "production/halo/nightline-full.html": "01dc4b3b60bf3f9be0190a928728df71a0861dde877f1b98b8fe6d1f3afc2c55",
+        "production/halo/memory-bloom.html": "904a2ff913c954289bd34567a4e03829b7142138cd83dbc1db6b70caa71b2891",
+        "production/halo/photo-sources.json": "e62b4e7bf0dac1cf6013fb08887ae75f49f9f31654cc53302f9957425fa6e9c0"
+      }
+    },
+    "hl-expose": {
+      "slots": {
+        "variant": [
+          "hl-expose"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/halo/photos.py": "4dac90e18bd9cee174416ff6615cf83e749e89952ccace869d1d373a12d5f05b",
+        "production/halo/memory-bloom.html": "904a2ff913c954289bd34567a4e03829b7142138cd83dbc1db6b70caa71b2891",
+        "production/halo/photo-sources.json": "e62b4e7bf0dac1cf6013fb08887ae75f49f9f31654cc53302f9957425fa6e9c0"
+      }
+    },
+    "hl-vault": {
+      "slots": {
+        "variant": [
+          "hl-vault"
+        ]
+      },
+      "coreLockedFiles": {
+        "production/halo/corridor.py": "cc38d0a63c1a698b47aacbadfa155e083ae8234063dc5e8514524eddd137447a",
+        "production/halo/vault-city.html": "fdb190aadb42ab3eae269f21506cafe8495376676f7d8ee202fdc47827066039",
+        "production/halo/vault.js": "436ec8fa012103680f2691cde100574faa7ef7577f419178c9f315c658194622"
+      }
+    }
+  },
+  "packages": {
+    "mv-dial": {
+      "index": 0,
+      "startSec": 0.0,
+      "endSec": 3.75,
+      "description": "琥珀指示灯随显像管亮起，冷色反光进入桌边。",
+      "sceneType": "product_3d",
+      "shotSize": "macro",
+      "cameraMove": "slide",
+      "emotionTags": [
+        "等待"
+      ],
+      "energyLevel": 0.2873,
+      "isVisualDrop": false,
+      "tool": "Blender 原镜",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.44658
+        },
+        {
+          "case": "a",
+          "frame": 0,
+          "cosine": 0.41967
+        },
+        {
+          "case": "a",
+          "frame": 1,
+          "cosine": 0.41235
+        }
+      ],
+      "templateId": null,
+      "params": {},
+      "templateScore": null,
+      "rubric": "picture",
+      "endMusicEvent": "onset-0021"
+    },
+    "mv-crt": {
+      "index": 1,
+      "startSec": 3.75,
+      "endSec": 11.625,
+      "description": "沿用电视机和推进轨迹，屏幕内的小光点接到真实车头。",
+      "sceneType": "b_roll",
+      "shotSize": "medium",
+      "cameraMove": "dolly_in",
+      "emotionTags": [
+        "期待"
+      ],
+      "energyLevel": 0.1623,
+      "isVisualDrop": false,
+      "tool": "Blender 原镜",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "a",
+          "frame": 0,
+          "cosine": 0.55545
+        },
+        {
+          "case": "a",
+          "frame": 1,
+          "cosine": 0.54693
+        },
+        {
+          "case": "a",
+          "frame": 2,
+          "cosine": 0.5436
+        }
+      ],
+      "templateId": null,
+      "params": {},
+      "templateScore": null,
+      "rubric": "picture",
+      "endMusicEvent": "snare-0040"
+    },
+    "mv-ack": {
+      "index": 12,
+      "startSec": 57.0,
+      "endSec": 58.083333333333336,
+      "description": "同一条线路由等待滚动为接收，亮灯从近端传到远端。",
+      "sceneType": "ui_anim",
+      "shotSize": "close_up",
+      "cameraMove": "push",
+      "emotionTags": [
+        "确认"
+      ],
+      "energyLevel": 0.6274,
+      "isVisualDrop": false,
+      "tool": "Code2Video · 目的地牌",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.48335
+        },
+        {
+          "case": "h",
+          "frame": 1,
+          "cosine": 0.44767
+        },
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.44241
+        }
+      ],
+      "templateId": "station-glass",
+      "params": {
+        "variant": "ack"
+      },
+      "templateScore": 1.0,
+      "rubric": "graphic",
+      "endMusicEvent": "beat-0111"
+    },
+    "mv-tail": {
+      "index": 13,
+      "startSec": 58.083333333333336,
+      "endSec": 60.0,
+      "description": "回到雨夜等车的人，保留车身越过机位的运动到片尾。",
+      "sceneType": "human_realistic",
+      "shotSize": "medium",
+      "cameraMove": "track",
+      "emotionTags": [
+        "余韵"
+      ],
+      "energyLevel": 0.6293,
+      "isVisualDrop": false,
+      "tool": "Seedance 雨夜未用尾段",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.53773
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.52965
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.52345
+        }
+      ],
+      "templateId": "rail-reflections",
+      "params": {
+        "variant": "tail"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "audio excerpt end"
+    },
+    "al-arrival": {
+      "index": 2,
+      "startSec": 11.625,
+      "endSec": 19.458333333333332,
+      "description": "列车从远景驶入，显示框只在左侧车窗下沿亮起。CHANGE 随人声换字，近处乘客始终压在框前。",
+      "sceneType": "human_realistic",
+      "shotSize": "wide",
+      "cameraMove": "track_left",
+      "emotionTags": [
+        "挽留"
+      ],
+      "energyLevel": 0.4213,
+      "isVisualDrop": true,
+      "tool": "Seedance 2.5 × Canvas 车窗字轨",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.56156
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.54424
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.54177
+        }
+      ],
+      "templateId": "afterlight-glass",
+      "params": {
+        "variant": "arrival"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "beat-0040"
+    },
+    "al-navigation": {
+      "index": 4,
+      "startSec": 23.25,
+      "endSec": 27.0,
+      "description": "用原创三维街区重做屏内内容。镜头穿过屏面，WAKE UP 横跨高架，贴着同一组钢架俯冲进下一镜。",
+      "sceneType": "ui_anim",
+      "shotSize": "medium",
+      "cameraMove": "tilt",
+      "emotionTags": [
+        "寻找"
+      ],
+      "energyLevel": 0.6157,
+      "isVisualDrop": true,
+      "tool": "Three.js 街景俯冲 × Canvas 玻璃",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.66079
+        },
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.65512
+        },
+        {
+          "case": "a",
+          "frame": 0,
+          "cosine": 0.64181
+        }
+      ],
+      "templateId": "afterlight-glass",
+      "params": {
+        "variant": "navigation"
+      },
+      "templateScore": 1.0,
+      "rubric": "graphic",
+      "endMusicEvent": "beat-0054"
+    },
+    "al-switchyard": {
+      "index": 5,
+      "startSec": 27.0,
+      "endSec": 31.5,
+      "description": "相机顺轨滑行，近侧钢柱在 kick-0030 前放大并偏转，让下一镜紧贴的车窗立柱接住同一动势。",
+      "sceneType": "data_viz",
+      "shotSize": "wide",
+      "cameraMove": "dolly_forward",
+      "emotionTags": [
+        "急切"
+      ],
+      "energyLevel": 0.5196,
+      "isVisualDrop": false,
+      "tool": "Three.js 轨道俯冲 × 近柱甩镜",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.74519
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.69833
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.69637
+        }
+      ],
+      "templateId": "afterlight-glass",
+      "params": {
+        "variant": "switchyard"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "beat-0063"
+    },
+    "al-chrome": {
+      "index": 9,
+      "startSec": 43.5,
+      "endSec": 50.25,
+      "description": "从 Seedance 原始任务底片起步。液态铬环完整出场，车身侧面的短行灯纹在 RIGHT 字头换版，随后回到真实反光。",
+      "sceneType": "product_3d",
+      "shotSize": "close_up",
+      "cameraMove": "track",
+      "emotionTags": [
+        "释放"
+      ],
+      "energyLevel": 0.5575,
+      "isVisualDrop": true,
+      "tool": "Seedance 2.5 × Canvas 铬面转印",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/02-chrome/key-art.png",
+        "seedreamCandidateId": "style-options/02-chrome"
+      },
+      "globalAnchor": "production/style-options/02-chrome/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.61385
+        },
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.58602
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.5731
+        }
+      ],
+      "templateId": "afterlight-glass",
+      "params": {
+        "variant": "chrome"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "beat-0098"
+    },
+    "al-chrome-lift": {
+      "index": 10,
+      "startSec": 50.25,
+      "endSec": 52.5,
+      "description": "灯轨从车身指向天际线，把楼的玻璃变成两片可旋转幕墙；镜头穿过中缝进入同一消失方向的原创三维街区。",
+      "sceneType": "product_3d",
+      "shotSize": "wide",
+      "cameraMove": "crane",
+      "emotionTags": [
+        "高涨"
+      ],
+      "energyLevel": 0.6218,
+      "isVisualDrop": true,
+      "tool": "Seedance 2.5 × Canvas 双折幕墙 × Three.js",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/02-chrome/key-art.png",
+        "seedreamCandidateId": "style-options/02-chrome"
+      },
+      "globalAnchor": "production/style-options/02-chrome/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.67678
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.64382
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.63943
+        }
+      ],
+      "templateId": "afterlight-glass",
+      "params": {
+        "variant": "chrome-lift"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "kick-0050"
+    },
+    "hl-stay": {
+      "index": 3,
+      "startSec": 19.458333333333332,
+      "endSec": 23.25,
+      "description": "词头前先抽去字光。第 514、541 帧点亮大写 STAY，镜头与字符受同一冲击，再分别回弹。",
+      "sceneType": "title_card",
+      "shotSize": "close_up",
+      "cameraMove": "push",
+      "emotionTags": [
+        "请求"
+      ],
+      "energyLevel": 0.4976,
+      "isVisualDrop": true,
+      "tool": "歌词点阵与光学撞击",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.51529
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.49726
+        },
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.48935
+        }
+      ],
+      "templateId": "hl-stay",
+      "params": {
+        "variant": "hl-stay"
+      },
+      "templateScore": 1.0,
+      "rubric": "graphic",
+      "endMusicEvent": "beat-0047"
+    },
+    "hl-glass": {
+      "index": 6,
+      "startSec": 31.5,
+      "endSec": 37.208333333333336,
+      "description": "雨玻璃中六只透明蝶错层飞行。前景立柱扫过镜头，车窗中的微光变成满幅像素列车，运动从上一镜连续进入下一镜。",
+      "sceneType": "motion_graphic",
+      "shotSize": "close_up",
+      "cameraMove": "orbit",
+      "emotionTags": [
+        "发现"
+      ],
+      "energyLevel": 0.619,
+      "isVisualDrop": false,
+      "tool": "原创蝶群与雨窗遮挡",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.65541
+        },
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.63638
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.62797
+        }
+      ],
+      "templateId": "hl-glass",
+      "params": {
+        "variant": "hl-glass"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "beat-0074",
+      "renderPlate": {
+        "source": "OpenAI imagegen",
+        "path": "production/afterlight/rain-lens-key-art.png",
+        "styleAnchor": "production/style-options/01-rain/key-art.png"
+      }
+    },
+    "hl-rail": {
+      "index": 7,
+      "startSec": 37.208333333333336,
+      "endSec": 41.291666666666664,
+      "description": "像素夜城直接铺满画幅，电车接续相同时间和坐标。车头经过站灯时一枚琥珀色光点沿弧线上升。",
+      "sceneType": "motion_graphic",
+      "shotSize": "medium",
+      "cameraMove": "track",
+      "emotionTags": [
+        "蓄力"
+      ],
+      "energyLevel": 0.4608,
+      "isVisualDrop": false,
+      "tool": "原作像素夜城与照片烟花 · 升空",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.69889
+        },
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.69854
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.66705
+        }
+      ],
+      "templateId": "hl-rail",
+      "params": {
+        "variant": "hl-rail"
+      },
+      "templateScore": 1.0,
+      "rubric": "graphic",
+      "endMusicEvent": "beat-0081"
+    },
+    "hl-expose": {
+      "index": 8,
+      "startSec": 41.291666666666664,
+      "endSec": 43.5,
+      "description": "烟花第二次闪亮时八张本片剧照沿不同纵深翻面。银蓝、淡金的余光在河面闪过，照片落暗后保留像素月亮转入铬环。",
+      "sceneType": "motion_graphic",
+      "shotSize": "wide",
+      "cameraMove": "dolly_in",
+      "emotionTags": [
+        "起势"
+      ],
+      "energyLevel": 0.4404,
+      "isVisualDrop": false,
+      "tool": "照片烟花 · 显影与月亮接镜",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.59654
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.58229
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.5522
+        }
+      ],
+      "templateId": "hl-expose",
+      "params": {
+        "variant": "hl-expose"
+      },
+      "templateScore": 1.0,
+      "rubric": "graphic",
+      "endMusicEvent": "beat-0085"
+    },
+    "hl-vault": {
+      "index": 11,
+      "startSec": 52.5,
+      "endSec": 57.0,
+      "description": "从楼顶看到拱券沿路延伸，镜头掠入拱下。柱脚、拱石和交叉肋拱给出近中远三层视差，摄影机在回执前追上电车。",
+      "sceneType": "data_viz",
+      "shotSize": "extreme_wide",
+      "cameraMove": "crane",
+      "emotionTags": [
+        "抵达"
+      ],
+      "energyLevel": 0.657,
+      "isVisualDrop": false,
+      "tool": "Three.js 港城高架与无尽回廊",
+      "keyArt": {
+        "source": "seedream",
+        "imageUrl": "production/style-options/01-rain/key-art.png",
+        "seedreamCandidateId": "style-options/01-rain"
+      },
+      "globalAnchor": "production/style-options/01-rain/key-art.png",
+      "caseNeighbors": [
+        {
+          "case": "d",
+          "frame": 0,
+          "cosine": 0.76977
+        },
+        {
+          "case": "d",
+          "frame": 2,
+          "cosine": 0.76517
+        },
+        {
+          "case": "d",
+          "frame": 1,
+          "cosine": 0.72505
+        }
+      ],
+      "templateId": "hl-vault",
+      "params": {
+        "variant": "hl-vault"
+      },
+      "templateScore": 1.0,
+      "rubric": "picture",
+      "endMusicEvent": "beat-0109"
+    }
+  },
+  "reviews": "reviews/halo-shots.json",
+  "caseLibrary": "production/halo/case-index.json",
+  "rubric": {
+    "picture": {
+      "alignment": 0.4,
+      "lighting": 0.15,
+      "material": 0.15,
+      "composition": 0.15,
+      "finish": 0.15
+    },
+    "graphic": {
+      "alignment": 0.3,
+      "lighting": 0.15,
+      "material": 0.15,
+      "composition": 0.15,
+      "finish": 0.15,
+      "type": 0.1
+    }
+  }
+}

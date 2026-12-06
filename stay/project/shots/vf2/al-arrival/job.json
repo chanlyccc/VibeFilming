@@ -1,0 +1,13 @@
+{
+  "id": "al-arrival",
+  "route": "reuse",
+  "request": "866242df8ede163788d93284e0ec94e03f6e06ab75b488fbeedba083fa2037ab",
+  "status": "ready",
+  "path": "production/afterlight/rain-fascia.mp4",
+  "duration_s": 7.833333700000001,
+  "observed_frames": 188,
+  "actual_fps": 24.0,
+  "has_audio": false,
+  "sha256": "41c5d362e25fdc73f3f888036175953d602b5fcda227102f1a079accef098236",
+  "plan_revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+}

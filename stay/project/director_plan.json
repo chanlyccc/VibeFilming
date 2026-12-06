@@ -1,0 +1,1202 @@
+{
+  "contract": "vibefilming.director-plan/v1",
+  "project": "STAY · 末班信号｜霓虹版",
+  "production": {
+    "contract": "vibefilming.production/v2",
+    "script_sha256": "685bf619daeb040e1acef6e625c2423f0f2fb614cda1e7cc3b241db621c636b6",
+    "analysis_revision": "46de640dbe78cf176dc0fce1946edae536ddc61157c1f9e9364f95823a0af2b4",
+    "fps": 24,
+    "width": 1280,
+    "height": 720,
+    "frames": 1440,
+    "soundtrack": {
+      "path": "materials/stay-adt-remix.mp3",
+      "sha256": "aa4fe19980a426e7d802b0f67a3736a276eff76485cbe490698ff4335b553950",
+      "start_s": 3.022812,
+      "end_s": 63.022812,
+      "offset_frame": 0,
+      "gain": 0.96
+    },
+    "shots": [
+      {
+        "id": "mv-dial",
+        "route": "reuse",
+        "start_frame": 0,
+        "end_frame": 90,
+        "end_event": "onset-0021",
+        "source_in_frame": 0,
+        "reason": "琥珀指示灯随显像管亮起，冷色反光进入桌边。",
+        "keep_audio": false,
+        "title": "Blender 原镜 · dial",
+        "storyboard": "storyboards/dial.jpg",
+        "source": "production/approved-plates/40e1b9404e1ecded.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Blender 原镜",
+          "selection_reason": "琥珀指示灯随显像管亮起，冷色反光进入桌边。"
+        }
+      },
+      {
+        "id": "mv-crt",
+        "route": "reuse",
+        "start_frame": 90,
+        "end_frame": 279,
+        "end_event": "snare-0040",
+        "source_in_frame": 0,
+        "reason": "沿用电视机和推进轨迹，屏幕内的小光点接到真实车头。",
+        "keep_audio": false,
+        "title": "Blender 原镜 · crt",
+        "storyboard": "storyboards/crt.jpg",
+        "source": "production/approved-plates/11fb34e2e1f76ab9.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Blender 原镜",
+          "selection_reason": "沿用电视机和推进轨迹，屏幕内的小光点接到真实车头。"
+        }
+      },
+      {
+        "id": "al-arrival",
+        "route": "reuse",
+        "start_frame": 279,
+        "end_frame": 467,
+        "end_event": "beat-0040",
+        "source_in_frame": 0,
+        "reason": "列车从远景驶入，显示框只在左侧车窗下沿亮起。CHANGE 随人声换字，近处乘客始终压在框前。",
+        "keep_audio": false,
+        "title": "Seedance 2.5 × Canvas 车窗字轨",
+        "storyboard": "production/afterlight/arrival.jpg",
+        "source": "production/afterlight/rain-fascia.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Seedance 2.5 × Canvas 车窗字轨",
+          "selection_reason": "列车从远景驶入，显示框只在左侧车窗下沿亮起。CHANGE 随人声换字，近处乘客始终压在框前。"
+        },
+        "transition_in": {
+          "kind": "aperture",
+          "start_frame": 275,
+          "pivot_frame": 279,
+          "end_frame": 285,
+          "match": "显像管的琥珀光打开第一句人声，接到真实车头灯。",
+          "center": [
+            0.48,
+            0.48
+          ],
+          "direction": [
+            1,
+            0
+          ],
+          "anchor": {
+            "id": "snare-0040",
+            "frame": 279,
+            "kind": "snare",
+            "source_time_s": 14.62898,
+            "status": "candidate"
+          },
+          "tint": "#ffba78"
+        }
+      },
+      {
+        "id": "hl-stay",
+        "route": "reuse",
+        "start_frame": 467,
+        "end_frame": 558,
+        "end_event": "beat-0047",
+        "source_in_frame": 0,
+        "reason": "词头前先抽去字光。第 514、541 帧点亮大写 STAY，镜头与字符受同一冲击，再分别回弹。",
+        "keep_audio": false,
+        "title": "歌词点阵与光学撞击",
+        "storyboard": "production/halo/hl-stay.jpg",
+        "source": "production/halo/hold-the-word.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "歌词点阵与光学撞击",
+          "selection_reason": "词头前先抽去字光。第 514、541 帧点亮大写 STAY，镜头与字符受同一冲击，再分别回弹。"
+        },
+        "transition_in": {
+          "kind": "directional",
+          "start_frame": 463,
+          "pivot_frame": 467,
+          "end_frame": 472,
+          "match": "从驶过的青色车窗灯带扫到站牌玻璃，确认信号已到站。",
+          "center": [
+            0.5,
+            0.5
+          ],
+          "direction": [
+            1,
+            -0.08
+          ],
+          "anchor": {
+            "id": "beat-0040",
+            "frame": 467,
+            "kind": "beat",
+            "source_time_s": 22.481406,
+            "status": "provided"
+          },
+          "tint": "#ee58ac",
+          "reflection": {
+            "source": "production/approved-plates/rain-composite.mp4",
+            "sha256": "ade0abe94edda769e8828bf81c22e92bbc8aedb125d13700693f50e384384bdd",
+            "opacity": 0.5,
+            "source_in_frame": 148
+          }
+        }
+      },
+      {
+        "id": "al-navigation",
+        "route": "reuse",
+        "start_frame": 558,
+        "end_frame": 648,
+        "end_event": "beat-0054",
+        "source_in_frame": 0,
+        "reason": "用原创三维街区重做屏内内容。镜头穿过屏面，WAKE UP 横跨高架，贴着同一组钢架俯冲进下一镜。",
+        "keep_audio": false,
+        "title": "Three.js 街景俯冲 × Canvas 玻璃",
+        "storyboard": "production/afterlight/navigation.jpg",
+        "source": "production/afterlight/wayfinder.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Three.js 街景俯冲 × Canvas 玻璃",
+          "selection_reason": "用原创三维街区重做屏内内容。镜头穿过屏面，WAKE UP 横跨高架，贴着同一组钢架俯冲进下一镜。"
+        }
+      },
+      {
+        "id": "al-switchyard",
+        "route": "reuse",
+        "start_frame": 648,
+        "end_frame": 756,
+        "end_event": "beat-0063",
+        "source_in_frame": 0,
+        "reason": "相机顺轨滑行，近侧钢柱在 kick-0030 前放大并偏转，让下一镜紧贴的车窗立柱接住同一动势。",
+        "keep_audio": false,
+        "title": "Three.js 轨道俯冲 × 近柱甩镜",
+        "storyboard": "production/afterlight/switchyard.jpg",
+        "source": "production/afterlight/track-dive.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Three.js 轨道俯冲 × 近柱甩镜",
+          "selection_reason": "相机顺轨滑行，近侧钢柱在 kick-0030 前放大并偏转，让下一镜紧贴的车窗立柱接住同一动势。"
+        },
+        "transition_in": {
+          "kind": "aperture",
+          "start_frame": 645,
+          "pivot_frame": 648,
+          "end_frame": 652,
+          "match": "牌架下的轨线仍在中央，极短的轴向接镜保持下潜方向。",
+          "center": [
+            0.5,
+            0.48
+          ],
+          "direction": [
+            1,
+            0
+          ],
+          "anchor": {
+            "id": "beat-0054",
+            "frame": 648,
+            "kind": "beat",
+            "source_time_s": 30.020862,
+            "status": "provided"
+          },
+          "tint": "#51dcf1"
+        }
+      },
+      {
+        "id": "hl-glass",
+        "route": "reuse",
+        "start_frame": 756,
+        "end_frame": 893,
+        "end_event": "beat-0074",
+        "source_in_frame": 0,
+        "reason": "雨玻璃中六只透明蝶错层飞行。前景立柱扫过镜头，车窗中的微光变成满幅像素列车，运动从上一镜连续进入下一镜。",
+        "keep_audio": false,
+        "title": "原创蝶群与雨窗遮挡",
+        "storyboard": "production/halo/hl-glass.jpg",
+        "source": "production/halo/glass-flock.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "原创蝶群与雨窗遮挡",
+          "selection_reason": "雨玻璃中六只透明蝶错层飞行。前景立柱扫过镜头，车窗中的微光变成满幅像素列车，运动从上一镜连续进入下一镜。"
+        },
+        "transition_in": {
+          "kind": "directional",
+          "start_frame": 752,
+          "pivot_frame": 756,
+          "end_frame": 761,
+          "match": "同向掠过街边钢柱与积雨车窗立柱。近景给挽留的人声留出呼吸。",
+          "center": [
+            0.39,
+            0.53
+          ],
+          "direction": [
+            -0.96,
+            -0.2
+          ],
+          "anchor": {
+            "id": "beat-0063",
+            "frame": 756,
+            "kind": "beat",
+            "source_time_s": 34.524399,
+            "status": "provided"
+          },
+          "tint": "#48d3e4"
+        }
+      },
+      {
+        "id": "hl-rail",
+        "route": "reuse",
+        "start_frame": 893,
+        "end_frame": 991,
+        "end_event": "beat-0081",
+        "source_in_frame": 0,
+        "reason": "像素夜城直接铺满画幅，电车接续相同时间和坐标。车头经过站灯时一枚琥珀色光点沿弧线上升。",
+        "keep_audio": false,
+        "title": "原作像素夜城与照片烟花 · 升空",
+        "storyboard": "production/halo/hl-rail.jpg",
+        "source": "production/halo/city-memory-a.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "原作像素夜城与照片烟花 · 升空",
+          "selection_reason": "像素夜城直接铺满画幅，电车接续相同时间和坐标。车头经过站灯时一枚琥珀色光点沿弧线上升。"
+        }
+      },
+      {
+        "id": "hl-expose",
+        "route": "reuse",
+        "start_frame": 991,
+        "end_frame": 1044,
+        "end_event": "beat-0085",
+        "source_in_frame": 0,
+        "reason": "烟花第二次闪亮时八张本片剧照沿不同纵深翻面。银蓝、淡金的余光在河面闪过，照片落暗后保留像素月亮转入铬环。",
+        "keep_audio": false,
+        "title": "照片烟花 · 显影与月亮接镜",
+        "storyboard": "production/halo/hl-expose.jpg",
+        "source": "production/halo/city-memory-b.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "照片烟花 · 显影与月亮接镜",
+          "selection_reason": "烟花第二次闪亮时八张本片剧照沿不同纵深翻面。银蓝、淡金的余光在河面闪过，照片落暗后保留像素月亮转入铬环。"
+        }
+      },
+      {
+        "id": "al-chrome",
+        "route": "reuse",
+        "start_frame": 1044,
+        "end_frame": 1206,
+        "end_event": "beat-0098",
+        "source_in_frame": 0,
+        "reason": "从 Seedance 原始任务底片起步。液态铬环完整出场，车身侧面的短行灯纹在 RIGHT 字头换版，随后回到真实反光。",
+        "keep_audio": false,
+        "title": "Seedance 2.5 × Canvas 铬面转印",
+        "storyboard": "production/afterlight/chrome.jpg",
+        "source": "production/afterlight/chrome-eclipse.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Seedance 2.5 × Canvas 铬面转印",
+          "selection_reason": "从 Seedance 原始任务底片起步。液态铬环完整出场，车身侧面的短行灯纹在 RIGHT 字头换版，随后回到真实反光。"
+        }
+      },
+      {
+        "id": "al-chrome-lift",
+        "route": "reuse",
+        "start_frame": 1206,
+        "end_frame": 1260,
+        "end_event": "kick-0050",
+        "source_in_frame": 162,
+        "reason": "灯轨从车身指向天际线，把楼的玻璃变成两片可旋转幕墙；镜头穿过中缝进入同一消失方向的原创三维街区。",
+        "keep_audio": false,
+        "title": "Seedance 2.5 × Canvas 双折幕墙 × Three.js",
+        "storyboard": "production/afterlight/chrome-lift.jpg",
+        "source": "production/afterlight/chrome-hinge.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Seedance 2.5 × Canvas 双折幕墙 × Three.js",
+          "selection_reason": "灯轨从车身指向天际线，把楼的玻璃变成两片可旋转幕墙；镜头穿过中缝进入同一消失方向的原创三维街区。"
+        }
+      },
+      {
+        "id": "hl-vault",
+        "route": "reuse",
+        "start_frame": 1260,
+        "end_frame": 1368,
+        "end_event": "beat-0109",
+        "source_in_frame": 32,
+        "reason": "从楼顶看到拱券沿路延伸，镜头掠入拱下。柱脚、拱石和交叉肋拱给出近中远三层视差，摄影机在回执前追上电车。",
+        "keep_audio": false,
+        "title": "Three.js 港城高架与无尽回廊",
+        "storyboard": "production/halo/hl-vault.jpg",
+        "source": "production/halo/vault.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Three.js 港城高架与无尽回廊",
+          "selection_reason": "从楼顶看到拱券沿路延伸，镜头掠入拱下。柱脚、拱石和交叉肋拱给出近中远三层视差，摄影机在回执前追上电车。"
+        }
+      },
+      {
+        "id": "mv-ack",
+        "route": "reuse",
+        "start_frame": 1368,
+        "end_frame": 1394,
+        "end_event": "beat-0111",
+        "source_in_frame": 0,
+        "reason": "同一条线路由等待滚动为接收，亮灯从近端传到远端。",
+        "keep_audio": false,
+        "title": "Code2Video · 目的地牌 · ack",
+        "storyboard": "storyboards/ack.jpg",
+        "source": "production/approved-plates/ack-panel.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Code2Video · 目的地牌",
+          "selection_reason": "同一条线路由等待滚动为接收，亮灯从近端传到远端。"
+        }
+      },
+      {
+        "id": "mv-tail",
+        "route": "reuse",
+        "start_frame": 1394,
+        "end_frame": 1440,
+        "end_event": null,
+        "source_in_frame": 194,
+        "reason": "回到雨夜等车的人，保留车身越过机位的运动到片尾。",
+        "keep_audio": false,
+        "title": "Seedance 雨夜未用尾段 · tail",
+        "storyboard": "storyboards/tail.jpg",
+        "source": "production/approved-plates/rain-composite.mp4",
+        "tool_choice": {
+          "renderer": "reuse",
+          "build": "Seedance 雨夜未用尾段",
+          "selection_reason": "回到雨夜等车的人，保留车身越过机位的运动到片尾。"
+        },
+        "transition_in": {
+          "kind": "aperture",
+          "start_frame": 1391,
+          "pivot_frame": 1394,
+          "end_frame": 1399,
+          "match": "回执灯的暖色接回雨夜里远去的尾灯。",
+          "center": [
+            0.37,
+            0.43
+          ],
+          "direction": [
+            1,
+            0
+          ],
+          "anchor": {
+            "id": "beat-0111",
+            "frame": 1394,
+            "kind": "beat",
+            "source_time_s": 61.091701,
+            "status": "provided"
+          },
+          "tint": "#ffa45d"
+        }
+      }
+    ],
+    "captions": [
+      {
+        "start_frame": 278,
+        "end_frame": 344,
+        "text": "I do the same thing I told you that I never would",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "I",
+            "start_frame": 280,
+            "end_frame": 290,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "do",
+            "start_frame": 290,
+            "end_frame": 294,
+            "status": "provided",
+            "text_start": 2
+          },
+          {
+            "text": "the",
+            "start_frame": 294,
+            "end_frame": 298,
+            "status": "provided",
+            "text_start": 5
+          },
+          {
+            "text": "same",
+            "start_frame": 298,
+            "end_frame": 307,
+            "status": "provided",
+            "text_start": 9
+          },
+          {
+            "text": "thing",
+            "start_frame": 307,
+            "end_frame": 316,
+            "status": "provided",
+            "text_start": 14
+          },
+          {
+            "text": "I",
+            "start_frame": 316,
+            "end_frame": 321,
+            "status": "provided",
+            "text_start": 20
+          },
+          {
+            "text": "told",
+            "start_frame": 321,
+            "end_frame": 325,
+            "status": "provided",
+            "text_start": 22
+          },
+          {
+            "text": "you",
+            "start_frame": 325,
+            "end_frame": 330,
+            "status": "provided",
+            "text_start": 27
+          },
+          {
+            "text": "that",
+            "start_frame": 330,
+            "end_frame": 334,
+            "status": "provided",
+            "text_start": 31
+          },
+          {
+            "text": "I",
+            "start_frame": 334,
+            "end_frame": 339,
+            "status": "provided",
+            "text_start": 36
+          },
+          {
+            "text": "never",
+            "start_frame": 339,
+            "end_frame": 344,
+            "status": "provided",
+            "text_start": 38
+          }
+        ]
+      },
+      {
+        "start_frame": 353,
+        "end_frame": 426,
+        "text": "I told you I'd change, even when I knew I never could",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "I",
+            "start_frame": 353,
+            "end_frame": 357,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "told",
+            "start_frame": 357,
+            "end_frame": 361,
+            "status": "provided",
+            "text_start": 2
+          },
+          {
+            "text": "you",
+            "start_frame": 361,
+            "end_frame": 366,
+            "status": "provided",
+            "text_start": 7
+          },
+          {
+            "text": "I'd",
+            "start_frame": 366,
+            "end_frame": 370,
+            "status": "provided",
+            "text_start": 11
+          },
+          {
+            "text": "change,",
+            "start_frame": 370,
+            "end_frame": 380,
+            "status": "provided",
+            "text_start": 15
+          },
+          {
+            "text": "even",
+            "start_frame": 381,
+            "end_frame": 391,
+            "status": "provided",
+            "text_start": 23
+          },
+          {
+            "text": "when",
+            "start_frame": 391,
+            "end_frame": 397,
+            "status": "provided",
+            "text_start": 28
+          },
+          {
+            "text": "I",
+            "start_frame": 397,
+            "end_frame": 402,
+            "status": "provided",
+            "text_start": 33
+          },
+          {
+            "text": "knew",
+            "start_frame": 402,
+            "end_frame": 406,
+            "status": "provided",
+            "text_start": 35
+          },
+          {
+            "text": "I",
+            "start_frame": 406,
+            "end_frame": 411,
+            "status": "provided",
+            "text_start": 40
+          },
+          {
+            "text": "never",
+            "start_frame": 411,
+            "end_frame": 418,
+            "status": "provided",
+            "text_start": 42
+          },
+          {
+            "text": "could",
+            "start_frame": 418,
+            "end_frame": 425,
+            "status": "provided",
+            "text_start": 48
+          }
+        ]
+      },
+      {
+        "start_frame": 431,
+        "end_frame": 497,
+        "text": "Know that I can't find nobody else as good as you",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "Know",
+            "start_frame": 431,
+            "end_frame": 433,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "that",
+            "start_frame": 433,
+            "end_frame": 437,
+            "status": "provided",
+            "text_start": 5
+          },
+          {
+            "text": "I",
+            "start_frame": 437,
+            "end_frame": 443,
+            "status": "provided",
+            "text_start": 10
+          },
+          {
+            "text": "can't",
+            "start_frame": 443,
+            "end_frame": 455,
+            "status": "provided",
+            "text_start": 12
+          },
+          {
+            "text": "nobody",
+            "start_frame": 461,
+            "end_frame": 469,
+            "status": "provided",
+            "text_start": 23
+          },
+          {
+            "text": "else",
+            "start_frame": 469,
+            "end_frame": 480,
+            "status": "provided",
+            "text_start": 30
+          },
+          {
+            "text": "as",
+            "start_frame": 480,
+            "end_frame": 484,
+            "status": "provided",
+            "text_start": 35
+          },
+          {
+            "text": "good",
+            "start_frame": 484,
+            "end_frame": 489,
+            "status": "provided",
+            "text_start": 38
+          },
+          {
+            "text": "as",
+            "start_frame": 489,
+            "end_frame": 494,
+            "status": "provided",
+            "text_start": 43
+          },
+          {
+            "text": "you",
+            "start_frame": 494,
+            "end_frame": 497,
+            "status": "provided",
+            "text_start": 46
+          }
+        ]
+      },
+      {
+        "start_frame": 499,
+        "end_frame": 548,
+        "text": "I need you to stay, need you to stay, hey",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "I",
+            "start_frame": 499,
+            "end_frame": 502,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "need",
+            "start_frame": 502,
+            "end_frame": 505,
+            "status": "provided",
+            "text_start": 2
+          },
+          {
+            "text": "you",
+            "start_frame": 505,
+            "end_frame": 511,
+            "status": "provided",
+            "text_start": 7
+          },
+          {
+            "text": "to",
+            "start_frame": 511,
+            "end_frame": 514,
+            "status": "provided",
+            "text_start": 11
+          },
+          {
+            "text": "stay,",
+            "start_frame": 514,
+            "end_frame": 520,
+            "status": "provided",
+            "text_start": 14
+          },
+          {
+            "text": "need",
+            "start_frame": 528,
+            "end_frame": 533,
+            "status": "provided",
+            "text_start": 20
+          },
+          {
+            "text": "you",
+            "start_frame": 533,
+            "end_frame": 538,
+            "status": "provided",
+            "text_start": 25
+          },
+          {
+            "text": "to",
+            "start_frame": 538,
+            "end_frame": 541,
+            "status": "provided",
+            "text_start": 29
+          },
+          {
+            "text": "stay,",
+            "start_frame": 541,
+            "end_frame": 546,
+            "status": "provided",
+            "text_start": 32
+          }
+        ]
+      },
+      {
+        "start_frame": 572,
+        "end_frame": 652,
+        "text": "I get drunk, wake up, I'm wasted still",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "I",
+            "start_frame": 574,
+            "end_frame": 581,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "get",
+            "start_frame": 581,
+            "end_frame": 587,
+            "status": "provided",
+            "text_start": 2
+          },
+          {
+            "text": "drunk,",
+            "start_frame": 587,
+            "end_frame": 598,
+            "status": "provided",
+            "text_start": 6
+          },
+          {
+            "text": "wake",
+            "start_frame": 608,
+            "end_frame": 613,
+            "status": "provided",
+            "text_start": 13
+          },
+          {
+            "text": "up,",
+            "start_frame": 613,
+            "end_frame": 622,
+            "status": "provided",
+            "text_start": 18
+          },
+          {
+            "text": "I'm",
+            "start_frame": 626,
+            "end_frame": 629,
+            "status": "provided",
+            "text_start": 22
+          },
+          {
+            "text": "wasted",
+            "start_frame": 629,
+            "end_frame": 645,
+            "status": "provided",
+            "text_start": 26
+          },
+          {
+            "text": "still",
+            "start_frame": 646,
+            "end_frame": 652,
+            "status": "provided",
+            "text_start": 33
+          }
+        ]
+      },
+      {
+        "start_frame": 652,
+        "end_frame": 712,
+        "text": "I realize the time that I wasted here",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "realize",
+            "start_frame": 652,
+            "end_frame": 671,
+            "status": "provided",
+            "text_start": 2
+          },
+          {
+            "text": "the",
+            "start_frame": 671,
+            "end_frame": 674,
+            "status": "provided",
+            "text_start": 10
+          },
+          {
+            "text": "time",
+            "start_frame": 674,
+            "end_frame": 684,
+            "status": "provided",
+            "text_start": 14
+          },
+          {
+            "text": "that",
+            "start_frame": 684,
+            "end_frame": 691,
+            "status": "provided",
+            "text_start": 19
+          },
+          {
+            "text": "I",
+            "start_frame": 692,
+            "end_frame": 698,
+            "status": "provided",
+            "text_start": 24
+          },
+          {
+            "text": "wasted",
+            "start_frame": 698,
+            "end_frame": 712,
+            "status": "provided",
+            "text_start": 26
+          }
+        ]
+      },
+      {
+        "start_frame": 719,
+        "end_frame": 779,
+        "text": "I feel like you can't feel the way I feel",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "I",
+            "start_frame": 719,
+            "end_frame": 723,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "feel",
+            "start_frame": 723,
+            "end_frame": 731,
+            "status": "provided",
+            "text_start": 2
+          },
+          {
+            "text": "like",
+            "start_frame": 731,
+            "end_frame": 742,
+            "status": "provided",
+            "text_start": 7
+          },
+          {
+            "text": "you",
+            "start_frame": 742,
+            "end_frame": 750,
+            "status": "provided",
+            "text_start": 12
+          },
+          {
+            "text": "can't",
+            "start_frame": 750,
+            "end_frame": 758,
+            "status": "provided",
+            "text_start": 16
+          },
+          {
+            "text": "feel",
+            "start_frame": 758,
+            "end_frame": 763,
+            "status": "provided",
+            "text_start": 22
+          },
+          {
+            "text": "the",
+            "start_frame": 763,
+            "end_frame": 770,
+            "status": "provided",
+            "text_start": 27
+          },
+          {
+            "text": "way",
+            "start_frame": 770,
+            "end_frame": 778,
+            "status": "provided",
+            "text_start": 31
+          },
+          {
+            "text": "I",
+            "start_frame": 778,
+            "end_frame": 779,
+            "status": "provided",
+            "text_start": 35
+          }
+        ]
+      },
+      {
+        "start_frame": 780,
+        "end_frame": 857,
+        "text": "I'll be fucked up if you can't be right here",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "I'll",
+            "start_frame": 785,
+            "end_frame": 795,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "be",
+            "start_frame": 800,
+            "end_frame": 804,
+            "status": "provided",
+            "text_start": 5
+          },
+          {
+            "text": "fucked",
+            "start_frame": 804,
+            "end_frame": 814,
+            "status": "provided",
+            "text_start": 8
+          },
+          {
+            "text": "up",
+            "start_frame": 814,
+            "end_frame": 823,
+            "status": "provided",
+            "text_start": 15
+          },
+          {
+            "text": "if",
+            "start_frame": 824,
+            "end_frame": 831,
+            "status": "provided",
+            "text_start": 18
+          },
+          {
+            "text": "you",
+            "start_frame": 831,
+            "end_frame": 834,
+            "status": "provided",
+            "text_start": 21
+          },
+          {
+            "text": "be",
+            "start_frame": 839,
+            "end_frame": 843,
+            "status": "provided",
+            "text_start": 31
+          },
+          {
+            "text": "right",
+            "start_frame": 843,
+            "end_frame": 850,
+            "status": "provided",
+            "text_start": 34
+          },
+          {
+            "text": "here",
+            "start_frame": 850,
+            "end_frame": 857,
+            "status": "provided",
+            "text_start": 40
+          }
+        ]
+      },
+      {
+        "start_frame": 1114,
+        "end_frame": 1147,
+        "text": "If you can't be right here",
+        "source": "lyrics_provided",
+        "words": [
+          {
+            "text": "If",
+            "start_frame": 1114,
+            "end_frame": 1119,
+            "status": "provided",
+            "text_start": 0
+          },
+          {
+            "text": "you",
+            "start_frame": 1119,
+            "end_frame": 1121,
+            "status": "provided",
+            "text_start": 3
+          },
+          {
+            "text": "can't",
+            "start_frame": 1121,
+            "end_frame": 1126,
+            "status": "provided",
+            "text_start": 7
+          },
+          {
+            "text": "be",
+            "start_frame": 1126,
+            "end_frame": 1130,
+            "status": "provided",
+            "text_start": 13
+          },
+          {
+            "text": "right",
+            "start_frame": 1130,
+            "end_frame": 1138,
+            "status": "provided",
+            "text_start": 16
+          }
+        ]
+      }
+    ],
+    "caption_style": "karaoke",
+    "impacts": [
+      {
+        "kind": "rebound",
+        "frame": 279,
+        "anchor": {
+          "id": "snare-0040",
+          "frame": 279,
+          "kind": "snare",
+          "source_time_s": 14.62898,
+          "status": "candidate"
+        },
+        "strength": 0.34,
+        "end_frame": 287
+      },
+      {
+        "kind": "scan",
+        "frame": 674,
+        "anchor": {
+          "id": "snare-0066",
+          "frame": 674,
+          "kind": "snare",
+          "source_time_s": 31.126349,
+          "status": "candidate"
+        },
+        "strength": 0.42,
+        "end_frame": 682
+      },
+      {
+        "kind": "rebound",
+        "frame": 1044,
+        "anchor": {
+          "id": "snare-0091",
+          "frame": 1044,
+          "kind": "snare",
+          "source_time_s": 46.502404,
+          "status": "candidate"
+        },
+        "strength": 0.86,
+        "end_frame": 1052
+      },
+      {
+        "kind": "scan",
+        "frame": 1066,
+        "anchor": {
+          "id": "snare-0095",
+          "frame": 1066,
+          "kind": "snare",
+          "source_time_s": 47.439909,
+          "status": "candidate"
+        },
+        "strength": 0.5,
+        "end_frame": 1074
+      },
+      {
+        "kind": "rebound",
+        "frame": 1206,
+        "anchor": {
+          "id": "snare-0102",
+          "frame": 1206,
+          "kind": "snare",
+          "source_time_s": 53.258503,
+          "status": "candidate"
+        },
+        "strength": 0.8,
+        "end_frame": 1214
+      },
+      {
+        "kind": "rebound",
+        "frame": 1260,
+        "anchor": {
+          "id": "kick-0050",
+          "frame": 1260,
+          "kind": "kick",
+          "source_time_s": 55.50322,
+          "status": "candidate"
+        },
+        "strength": 0.35,
+        "end_frame": 1268
+      }
+    ],
+    "encoding_crf": 18,
+    "art_direction": {
+      "path": "production/halo/art.json",
+      "sha256": "4d753b5fe85b718aaf035748e2c103e582f578fc6e472c7a3b25fe68f4ab4c91",
+      "assets": {
+        "production/rain-neon.cube": "ea13fa3d7f221992ccda9f695dafef2fc705cc21e8953cc50bb9f1566b984030",
+        "production/style-options/01-rain/key-art.png": "29b6f6bb00cbb8781a07046fa71ac87522d425d33d05e904e2aa62c18eb91608",
+        "production/style-options/02-chrome/key-art.png": "41d078b92faf2342804437c51202b082f626c4012733046e2fd0242a40993d7e"
+      }
+    },
+    "revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821"
+  },
+  "segments": [
+    {
+      "id": "mv-dial",
+      "duration": 3.75,
+      "scene": "琥珀指示灯随显像管亮起，冷色反光进入桌边。",
+      "route": "reuse"
+    },
+    {
+      "id": "mv-crt",
+      "duration": 7.875,
+      "scene": "沿用电视机和推进轨迹，屏幕内的小光点接到真实车头。",
+      "route": "reuse"
+    },
+    {
+      "id": "al-arrival",
+      "duration": 7.833333333333333,
+      "scene": "列车从远景驶入，显示框只在左侧车窗下沿亮起。CHANGE 随人声换字，近处乘客始终压在框前。",
+      "route": "reuse"
+    },
+    {
+      "id": "hl-stay",
+      "duration": 3.7916666666666665,
+      "scene": "词头前先抽去字光。第 514、541 帧点亮大写 STAY，镜头与字符受同一冲击，再分别回弹。",
+      "route": "reuse"
+    },
+    {
+      "id": "al-navigation",
+      "duration": 3.75,
+      "scene": "用原创三维街区重做屏内内容。镜头穿过屏面，WAKE UP 横跨高架，贴着同一组钢架俯冲进下一镜。",
+      "route": "reuse"
+    },
+    {
+      "id": "al-switchyard",
+      "duration": 4.5,
+      "scene": "相机顺轨滑行，近侧钢柱在 kick-0030 前放大并偏转，让下一镜紧贴的车窗立柱接住同一动势。",
+      "route": "reuse"
+    },
+    {
+      "id": "hl-glass",
+      "duration": 5.708333333333333,
+      "scene": "雨玻璃中六只透明蝶错层飞行。前景立柱扫过镜头，车窗中的微光变成满幅像素列车，运动从上一镜连续进入下一镜。",
+      "route": "reuse"
+    },
+    {
+      "id": "hl-rail",
+      "duration": 4.083333333333333,
+      "scene": "像素夜城直接铺满画幅，电车接续相同时间和坐标。车头经过站灯时一枚琥珀色光点沿弧线上升。",
+      "route": "reuse"
+    },
+    {
+      "id": "hl-expose",
+      "duration": 2.2083333333333335,
+      "scene": "烟花第二次闪亮时八张本片剧照沿不同纵深翻面。银蓝、淡金的余光在河面闪过，照片落暗后保留像素月亮转入铬环。",
+      "route": "reuse"
+    },
+    {
+      "id": "al-chrome",
+      "duration": 6.75,
+      "scene": "从 Seedance 原始任务底片起步。液态铬环完整出场，车身侧面的短行灯纹在 RIGHT 字头换版，随后回到真实反光。",
+      "route": "reuse"
+    },
+    {
+      "id": "al-chrome-lift",
+      "duration": 2.25,
+      "scene": "灯轨从车身指向天际线，把楼的玻璃变成两片可旋转幕墙；镜头穿过中缝进入同一消失方向的原创三维街区。",
+      "route": "reuse"
+    },
+    {
+      "id": "hl-vault",
+      "duration": 4.5,
+      "scene": "从楼顶看到拱券沿路延伸，镜头掠入拱下。柱脚、拱石和交叉肋拱给出近中远三层视差，摄影机在回执前追上电车。",
+      "route": "reuse"
+    },
+    {
+      "id": "mv-ack",
+      "duration": 1.0833333333333333,
+      "scene": "同一条线路由等待滚动为接收，亮灯从近端传到远端。",
+      "route": "reuse"
+    },
+    {
+      "id": "mv-tail",
+      "duration": 1.9166666666666667,
+      "scene": "回到雨夜等车的人，保留车身越过机位的运动到片尾。",
+      "route": "reuse"
+    }
+  ],
+  "segments_generated_from": "vibefilming.production/v2"
+}

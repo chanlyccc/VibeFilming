@@ -1,0 +1,95 @@
+{
+  "revision": "95694db465db57e4a8aab9fb71b593677006e440c37f68c46abf5649d3840821",
+  "shots": {
+    "mv-dial": {
+      "layers": [
+        "blender"
+      ],
+      "source_sha256": "6b8b117d77d1fc06f8e0b23c716c49ca89e01017105aecafe268f532b70ffc46"
+    },
+    "mv-crt": {
+      "layers": [
+        "blender"
+      ],
+      "source_sha256": "4dbe2d9d036459b87eda7e226d94bdf1e25186d509d88d24c829a037f2a17fc1"
+    },
+    "al-arrival": {
+      "layers": [
+        "seedance",
+        "canvas"
+      ],
+      "source_sha256": "41c5d362e25fdc73f3f888036175953d602b5fcda227102f1a079accef098236"
+    },
+    "hl-stay": {
+      "layers": [
+        "code2video"
+      ],
+      "source_sha256": "41653bfffc3411099c2c406ed61b5b994b65aef34fecc3494ec2784cb1e8f2ff"
+    },
+    "al-navigation": {
+      "layers": [
+        "threejs",
+        "canvas"
+      ],
+      "source_sha256": "687b0027d76b0feda90cd51a2e491dcbf7e49a3169c8a4745bb80311bc36d939"
+    },
+    "al-switchyard": {
+      "layers": [
+        "threejs"
+      ],
+      "source_sha256": "fd2f0531ad50c73421c302b0e664aabf67fd20bc3850dfbd5601d04de8619ae3"
+    },
+    "hl-glass": {
+      "layers": [
+        "imagegen",
+        "canvas"
+      ],
+      "source_sha256": "074e2c8a13a084af6d604e194677ca9ea1104a71278a06b9588720610d3c90df"
+    },
+    "hl-rail": {
+      "layers": [
+        "canvas"
+      ],
+      "source_sha256": "14701d6afec422fa40588ee3364006b6ced9a9929061f0ff5fc54a75585eff42"
+    },
+    "hl-expose": {
+      "layers": [
+        "canvas"
+      ],
+      "source_sha256": "2331d9e165d38c648f79d6c02bab36d9ebbc3ab151f311266b9eadaa4a2ba8fe"
+    },
+    "al-chrome": {
+      "layers": [
+        "seedance",
+        "canvas"
+      ],
+      "source_sha256": "8f5ecbbe5dd3a6bc4ce0450b8189a24f9e254696b487d06a3813f539c1693565"
+    },
+    "al-chrome-lift": {
+      "layers": [
+        "seedance",
+        "canvas",
+        "threejs"
+      ],
+      "source_sha256": "03dcd9b92563f03d7b6e46bc7023330d1652d8106f0c46158851bf2848d05e28"
+    },
+    "hl-vault": {
+      "layers": [
+        "threejs"
+      ],
+      "source_sha256": "6c92dad8924a35fd2e905a81ae4ae87080de7db7f3bd61c5ca4df7f5eb93d88f"
+    },
+    "mv-ack": {
+      "layers": [
+        "code2video"
+      ],
+      "source_sha256": "8620d29269e8d5467513bc86a9448b856b3e8f269814303d98a3971c9ee3b109"
+    },
+    "mv-tail": {
+      "layers": [
+        "seedance"
+      ],
+      "source_sha256": "ade0abe94edda769e8828bf81c22e92bbc8aedb125d13700693f50e384384bdd"
+    }
+  }
+}
