@@ -1,4 +1,4 @@
-# VibeFilming 导演工作流与扩展指南
+# 镜律 CineTakt 导演工作流与扩展指南
 
 [返回 VF2.0 首页](./README.md)
 
@@ -6,7 +6,7 @@
 
 VF 2.0 Studio 将项目对话与实时制作工作区并排。素材与音频并行分析，在写剧本前汇总；Director Plan 逐镜决定素材复用、普通视频模型或 Blender、Three.js、Canvas、WebGL 等 Code2Video 路线。各片段进入同一帧轴剪辑、铺音和加歌词。工作台可播放成片和镜头、查看实际选型与回执、下载 SRT 及离线 HTML ZIP。 [VF 2.0 使用与架构](./docs/VF2.md)
 
-![VibeFilming 实时工作流画布](./docs/全流程自动画布.png)
+![CineTakt 实时工作流画布](./docs/全流程自动画布.png)
 
 工作台保留「工作流画布」，可切回上图的节点详情。
 想看从需求到成片、再到对话改片的制作记录，打开[使用示例](./demo.md)。

@@ -2,7 +2,7 @@
 # minimal core first; missing packages can be installed on demand.
 
 [project]
-name = "vibefilming"
+name = "cinetakt"
 version = "2.0.0"
 description = "AI music video director with beat-synced editing, lyric captions, generative video and code rendering."
 readme = "README.md"
@@ -57,4 +57,5 @@ py-modules = []
 packages = ["ga_cli"]
 
 [project.scripts]
+cinetakt = "ga_cli.cli:main"
 vibefilming = "ga_cli.cli:main"

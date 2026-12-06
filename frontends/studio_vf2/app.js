@@ -839,7 +839,7 @@
     function canvasView() {
       if (!canvasPanel) {
         canvasFrame = el('iframe', '', 'vf-canvas-frame');
-        canvasFrame.title = 'VibeFilming 工作流画布';
+        canvasFrame.title = 'CineTakt 工作流画布';
         canvasEmpty = el('p', '', 'vf-canvas-empty');
         canvasEmpty.setAttribute('role', 'status');
         canvasPanel = group('section', 'vf-canvas-view', canvasFrame, canvasEmpty);

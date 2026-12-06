@@ -1,4 +1,4 @@
-"""Local chat + workflow canvas studio for VibeFilming."""
+"""Local chat + workflow canvas studio for CineTakt."""
 
 from __future__ import annotations
 
@@ -1031,7 +1031,7 @@ def render_studio_html() -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VibeFilming 2.0 · 导演工作台</title>
+  <title>镜律 CineTakt · 导演工作台</title>
   <style>
     :root {
       --bg: #090b0e;
@@ -1512,8 +1512,8 @@ def render_studio_html() -> str:
     <section class="chat">
       <header class="brand">
         <div class="brand-lockup">
-          <div class="mark">V</div>
-          <div><h1>VibeFilming 2.0</h1><p>一个对话，从想法到成片</p></div>
+          <div class="mark">C</div>
+          <div><h1>镜律 CineTakt</h1><p>一个对话，从想法到成片</p></div>
         </div>
         <div class="brand-actions">
           <a class="brand-btn" href="/case.html">项目展示</a>
@@ -1636,7 +1636,7 @@ def render_studio_html() -> str:
     <section class="workspace">
       <header class="workspace-bar">
         <div class="vf-top-left">
-          <div class="vf-wordmark" aria-label="VibeFilming"><span class="vf-gate" aria-hidden="true"></span><span>VibeFilming</span></div>
+          <div class="vf-wordmark" aria-label="镜律 CineTakt"><span class="vf-gate" aria-hidden="true"></span><span>镜律 CineTakt</span></div>
           <button id="studio-project" class="vf-project-button" type="button" aria-label="切换项目">
             <strong id="project-name">未打开项目</strong><span aria-hidden="true">⌄</span>
           </button>
@@ -1652,7 +1652,7 @@ def render_studio_html() -> str:
       </header>
       <div class="canvas-shell">
         <iframe id="canvas" title="历史音乐工作台" hidden></iframe>
-        <main id="vf2-workbench" class="vf-workbench" aria-label="VF 2.0 制作工作区"></main>
+        <main id="vf2-workbench" class="vf-workbench" aria-label="镜律 CineTakt 制作工作区"></main>
       </div>
     </section>
   </div>
@@ -1936,7 +1936,7 @@ def render_studio_html() -> str:
     function addMessage(role, text, running=false) {
       const box = document.createElement('article');
       box.className = `msg ${role} ${running ? 'running' : ''}`;
-      box.innerHTML = `<div class="msg-head">${role === 'user' ? 'You' : 'VibeFilming'}</div><div class="bubble"></div>`;
+      box.innerHTML = `<div class="msg-head">${role === 'user' ? 'You' : 'CineTakt'}</div><div class="bubble"></div>`;
       box.querySelector('.bubble').textContent = text;
       messages.appendChild(box);
       messages.scrollTop = messages.scrollHeight;
@@ -1948,7 +1948,7 @@ def render_studio_html() -> str:
       const box = document.createElement('article');
       box.className = 'msg assistant running';
       box.innerHTML =
-        '<div class="msg-head">VibeFilming</div>' +
+        '<div class="msg-head">CineTakt</div>' +
         '<div class="activity" hidden>' +
         '  <button class="activity-head" type="button">' +
         '    <span class="spinner"></span><span class="caret">▾</span>' +

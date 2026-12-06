@@ -1,4 +1,4 @@
-"""VibeFilming：影视短片 agent 的领域能力模块。
+"""CineTakt：影视短片 agent 的领域能力模块。
 
 模块结构：
   workspace.py            项目工作区 / manifest.json 读写

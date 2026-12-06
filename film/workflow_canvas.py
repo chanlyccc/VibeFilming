@@ -1,4 +1,4 @@
-"""Generate a read-only workflow canvas for a VibeFilming project.
+"""Generate a read-only workflow canvas for a CineTakt project.
 
 The canvas is an audit view, not an editor: it reconstructs the production
 graph from project files and tool logs, then writes workflow_graph.json and
@@ -1338,7 +1338,7 @@ def render_html(graph: dict[str, Any]) -> str:
     <div id="drawer-body" class="drawer-body"></div>
   </aside>
   <header>
-    <div class="eyebrow">VibeFilming 工作流画布</div>
+    <div class="eyebrow">CineTakt 工作流画布</div>
     <h1>{escape(graph["project"]["brief"])}</h1>
     <div id="phases" class="topline"></div>
     <div class="toolbar">
@@ -2102,7 +2102,7 @@ def serve_canvas(project_dir: Path, host: str | None = None, port: int | None = 
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="生成或启动 VibeFilming 项目的只读工作流画布")
+    parser = argparse.ArgumentParser(description="生成或启动 CineTakt 项目的只读工作流画布")
     parser.add_argument("project", help="项目 id 或项目目录路径")
     parser.add_argument("--serve", action="store_true", help="启动本地网站，页面自动轮询刷新")
     parser.add_argument("--host", default=None, help="监听地址；默认读取 server.canvas.host 或继承 Studio")

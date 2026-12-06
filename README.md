@@ -1,4 +1,4 @@
-# VibeFilming 2.0 · AI 音乐视频导演
+# 镜律 CineTakt · AI 音乐视频导演
 
 [打开 Studio 在线演示](https://chanlyccc.github.io/VibeFilming/) · [English](README.en.md) · [作品放映室](docs/examples/README.md) · [本地安装](SETUP.md)
 
@@ -8,7 +8,7 @@
 
 **《末班信号》** · 60 秒 · 14 镜。上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。往后看，同一列车还会穿过像素夜城、液态铬轨道和三维拱廊。[下载完整无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [逐镜时间线与工具](docs/examples/nightline-cues.json)
 
-VibeFilming 把一首歌、一个创意和手头的素材放进同一张导演画布。你可以听着歌写下「这两秒还不够狠」，回到那一镜调整字光、机位或切点，再把两版放在同一帧比较。
+镜律 CineTakt（原 VF2.0）把一首歌、一个创意和手头的素材放进同一张导演画布。你可以听着歌写下「这两秒还不够狠」，回到那一镜调整字光、机位或切点，再把两版放在同一帧比较。
 
 ## 打开 Studio，看看 45 秒的重拍是怎么剪的
 

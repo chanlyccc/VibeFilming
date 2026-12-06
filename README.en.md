@@ -1,4 +1,4 @@
-# VibeFilming 2.0 · AI Music Video Director
+# CineTakt · AI Music Video Director
 
 [Open Studio demo](https://chanlyccc.github.io/VibeFilming/) · [中文](README.md) · [Screening room and credits](docs/examples/README.md) · [API and credentials](docs/API.md)
 
@@ -21,7 +21,7 @@ Scrub to **44 seconds** and press Space. The tunnel narrows just before the bass
 
 ## Direct a song of your own
 
-VibeFilming analyzes your music and footage in parallel, writes a script, then selects a production route for each shot. Use generated video for a performance, Blender or Three.js for a camera move, and Canvas or WebGL for a graphic that needs to land on an exact frame. Inspect the plan, compare revisions and export MP4, SRT or an offline viewing package.
+CineTakt (formerly VibeFilming 2.0) analyzes your music and footage in parallel, writes a script, then selects a production route for each shot. Use generated video for a performance, Blender or Three.js for a camera move, and Canvas or WebGL for a graphic that needs to land on an exact frame. Inspect the plan, compare revisions and export MP4, SRT or an offline viewing package.
 
 From a source checkout with Python 3.10–3.13 on macOS or Linux:
 

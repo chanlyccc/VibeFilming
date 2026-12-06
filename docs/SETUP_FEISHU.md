@@ -181,7 +181,7 @@ def handle(data):
 
 ### 确认 LLM 配置
 
-确保同一个 `vibefilming.config.json` 中已配置 VibeFilming 必填的 ARK API Key：
+确保同一个 `vibefilming.config.json` 中已配置 CineTakt 必填的 ARK API Key：
 
 ```json
 {
@@ -291,7 +291,7 @@ App ID: cli_xxxxxxxxxxxxxxxx
 
 ## 下一步
 
-- 自定义 VibeFilming 行为：编辑 `assets/sys_prompt_film.txt`
+- 自定义 CineTakt 行为：编辑 `assets/sys_prompt_film.txt`
 - 添加影视工具：在 `film/tools.py` 里新增 `@film_tool(...)` 函数；基础工具 schema 保留在 `assets/tools_schema_film.json`
 - 查看日志：运行时观察终端输出
 

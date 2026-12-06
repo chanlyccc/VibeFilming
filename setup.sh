@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# VibeFilming 一键安装脚本
+# CineTakt 一键安装脚本
 # 用法：bash setup.sh
 set -e
 
@@ -37,7 +37,7 @@ if command -v uv >/dev/null 2>&1; then
 else
     if [ ! -d .venv ]; then "$PY" -m venv .venv; fi
     if ! .venv/bin/python -m pip --version >/dev/null 2>&1; then .venv/bin/python -m ensurepip; fi
-    .venv/bin/python -m pip install --quiet ".[rhythm,cli]"
+    .venv/bin/python -m pip install --quiet --editable ".[rhythm,cli]"
 fi
 echo "    依赖装好"
 

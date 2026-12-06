@@ -1,4 +1,4 @@
-"""VibeFilming 命令行入口。"""
+"""CineTakt 命令行入口。"""
 import os, sys, subprocess, argparse
 
 # Windows GBK 终端兼容
@@ -34,7 +34,7 @@ def cmd_status():
         for p in running:
             print(f"   PID {p.info['pid']} — {' '.join(p.info['cmdline'][:3])}")
     else:
-        print("⚫ VibeFilming 进程未运行")
+        print("⚫ CineTakt 进程未运行")
 
 
 def cmd_update():
@@ -55,8 +55,8 @@ def cmd_update():
 
 def main():
     parser = argparse.ArgumentParser(
-        prog="vibefilming",
-        description="VibeFilming 命令行入口",
+        prog="cinetakt",
+        description="CineTakt 命令行入口",
     )
     parser.add_argument("command", nargs="?", choices=["run", "music", "feishu", "status", "update"],
                         help="run=启动 CLI；music=音乐工作台；feishu=启动飞书机器人；status=检查进程；update=更新依赖")
@@ -66,7 +66,7 @@ def main():
     args, unknown = parser.parse_known_args()
 
     if args.version:
-        print("VibeFilming v0.1.0")
+        print("CineTakt 2.0.0")
         return
 
     cmd = args.command or "run"

@@ -35,11 +35,10 @@
   position: relative; display: grid; place-items: center; flex: none; width: 25px; height: 25px;
   border-radius: 7px; background: #ad9bff; box-shadow: inset 0 0 0 1px #d5ccff;
 }
-.vf-gate::before, .vf-gate::after {
-  content: ""; position: absolute; width: 5px; height: 12px; background: #291c55; top: 6px; border-radius: 1px;
+.vf-gate::before {
+  content: ""; width: 11px; height: 11px; border: 3px solid #291c55;
+  border-right-color: transparent; border-radius: 50%; transform: rotate(-12deg);
 }
-.vf-gate::before { left: 7px; transform: skew(22deg); }
-.vf-gate::after { right: 7px; transform: skew(-22deg); }
 .vf-project-button {
   display: inline-flex; align-items: center; min-width: 0; gap: 6px; background: transparent;
   border: 0; border-left: 1px solid var(--vf-border); padding: 2px 5px 2px 13px; margin-left: 7px;

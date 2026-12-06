@@ -1,4 +1,4 @@
-"""VibeFilming SDK：所有外部 API + 本地 ffmpeg 封装。
+"""CineTakt SDK：所有外部 API + 本地 ffmpeg 封装。
 
 设计原则：
   - 每个函数职责单一，输入输出清晰
@@ -320,7 +320,7 @@ def _img_to_url(ref: str) -> str:
                 "请改用项目内 path 或 project:// artifact_ref。"
             )
         request = urllib.request.Request(
-            s, headers={"User-Agent": "VibeFilming/1.0"})
+            s, headers={"User-Agent": "CineTakt/2.0"})
         try:
             with urllib.request.urlopen(request, timeout=180) as response:
                 data = response.read(20 * 1024 * 1024 + 1)

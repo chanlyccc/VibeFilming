@@ -117,7 +117,7 @@ def url(p, filename):
 
 
 def bind_workspace(p, workspace_id):
-    """Music is a capability of an existing VibeFilming project, not a new film."""
+    """Music is a capability of an existing CineTakt project, not a new film."""
     from . import workspace as ws
     ws.read_manifest(workspace_id)
     update(p, workspace_id=workspace_id)
@@ -238,7 +238,7 @@ def generation_requirements(p, requirements):
     if cursor!=round(s['settings']['duration']*24):raise ValueError('生成需求时长不匹配')
     requirements['planned_video_calls']=sum(x['source_kind']=='generate' for x in rows)
     requirements['status']='planned_not_submitted'
-    requirements['execution_note']='由原 VibeFilming Agent 使用 gen_image / gen_video_t2v / code_run 执行；遵循项目预算和模型能力；生成后复查实际动作再卡点。'
+    requirements['execution_note']='由原 CineTakt Agent 使用 gen_image / gen_video_t2v / code_run 执行；遵循项目预算和模型能力；生成后复查实际动作再卡点。'
     save(p/'generation_requirements.json',requirements)
     event(p,'plan','镜头需求已写回原项目；尚未提交付费生成任务','ready')
     sync_workspace(p)

@@ -362,7 +362,7 @@ def _bundle_html(state, captions):
         f'src="project/{quote(comparison, safe="/")}"></video>' if comparison else "")
     return f'''<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · VibeFilming</title>
+<title>{title} · CineTakt</title>
 <style>
 :root{{color-scheme:dark}}body{{background:#181a20;color:#faf1de;font:16px/1.6 system-ui;margin:auto;width:min(100% - 36px,960px);padding-bottom:50px}}
 video{{display:block;width:100%;aspect-ratio:16/9;background:#08090b;margin:10px 0}}a{{color:#e8ca98}}
