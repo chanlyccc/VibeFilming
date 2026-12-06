@@ -3,6 +3,8 @@
 > A Python AI music video director. It analyzes music and footage before scripting, selects a renderer per shot, aligns edits and captions to frames, and exports a local film and its production records. The Chinese name used in the project is VF2.0 音乐视频导演工作台.
 
 ## Start
+
+- [Interactive Studio demo](https://chanlyccc.github.io/VibeFilming/) — Read-only PHASE / 01 project with playback, a 17-shot timeline, frame stepping and an L0–L5 director canvas.
 - [README](https://github.com/chanlyccc/VibeFilming/blob/main/README.md) — Chinese landing page with a timecoded before/after edit, two scored films and local quickstart.
 - [English overview](https://github.com/chanlyccc/VibeFilming/blob/main/README.en.md) — Screening notes and English quickstart.
 - [API and credentials](https://github.com/chanlyccc/VibeFilming/blob/main/docs/API.md) — Ark models, optional providers and local Studio routes.

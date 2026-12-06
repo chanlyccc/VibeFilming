@@ -1,6 +1,12 @@
 # VF2 放映室 · 看成片，也看镜头怎么做
 
-[返回首页](../../README.md) · [下载三支完整展示片](https://github.com/chanlyccc/VibeFilming/releases/tag/showcase-v1)
+[在线剪辑工作台](https://chanlyccc.github.io/VibeFilming/) · [返回首页](../../README.md) · [下载三支完整展示片](https://github.com/chanlyccc/VibeFilming/releases/tag/showcase-v1)
+
+## 在导演画布上看《PHASE / 01》
+
+[![《PHASE / 01》的导演画布，展开各节点可查看输入、导演计划、工具选型与交付记录](studio-direction.jpg)](https://chanlyccc.github.io/VibeFilming/project/direction.html)
+
+点「创意规划」里的 Director Plan 看逐镜方案，再到「路由生成」的 Code2Video / Canvas 节点看这支片选中的 17 个镜头。画布按项目记录显示每个节点的实际状态。[打开剪辑时间线](https://chanlyccc.github.io/VibeFilming/) · [下载离线项目](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/phase-01-offline.zip)
 
 ## 末班信号
 

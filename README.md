@@ -1,6 +1,6 @@
 # VibeFilming 2.0 · AI 音乐视频导演
 
-[English](README.en.md) · [作品放映室](docs/examples/README.md) · [本地安装](SETUP.md)
+[打开 Studio 在线演示](https://chanlyccc.github.io/VibeFilming/) · [English](README.en.md) · [作品放映室](docs/examples/README.md) · [本地安装](SETUP.md)
 
 **同一句「STAY」唱了两遍，第二遍该怎么拍？** 在《末班信号》里，我们把这个词放进站台的电子屏。人声进来前，屏幕先暗两帧。歌手一开口，整块字牌亮起来，字和镜头一起震动，再各自回弹。两次落点分别在第 514 和 541 帧。
 
@@ -9,6 +9,12 @@
 **《末班信号》** · 60 秒 · 14 镜。上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。往后看，同一列车还会穿过像素夜城、液态铬轨道和三维拱廊。[下载完整无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [逐镜时间线与工具](docs/examples/nightline-cues.json)
 
 VibeFilming 把一首歌、一个创意和手头的素材放进同一张导演画布。你可以听着歌写下「这两秒还不够狠」，回到那一镜调整字光、机位或切点，再把两版放在同一帧比较。
+
+## 打开 Studio，看看 45 秒的重拍是怎么剪的
+
+[![VF2 剪辑工作台实屏。中间是暖色爆发的成片预览，下方并排显示字幕、画面、音频三条轨道，右侧是该镜头的导演选型。](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
+
+点图就能进入《PHASE / 01》的真实剪辑界面，无需安装或填 Key。把时间线拖到 **44 秒**，按空格听隧道收紧，再看低音回来的那一帧。点「暖色爆发」能看导演为什么选这一镜，左右方向键可以逐帧对照。公开版供浏览和试听，上传新歌和生成镜头在本地 Studio 里完成。[打开导演画布](https://chanlyccc.github.io/VibeFilming/project/direction.html) · [下载可离线播放的项目 ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/phase-01-offline.zip)
 
 ## 戴上耳机，看两种完全不同的卡点
 

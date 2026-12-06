@@ -1,12 +1,18 @@
 # VibeFilming 2.0 · AI Music Video Director
 
-[中文](README.md) · [Screening room and credits](docs/examples/README.md) · [API and credentials](docs/API.md)
+[Open Studio demo](https://chanlyccc.github.io/VibeFilming/) · [中文](README.md) · [Screening room and credits](docs/examples/README.md) · [API and credentials](docs/API.md)
 
 A singer asks someone to stay twice. How do you give the second plea its own cut? In *Nightline*, the lyric lives on a station sign. The light drops out for two frames before the word lands. At frames 514 and 541, the letters and camera punch forward together, then settle at different speeds.
 
 ![A train pulls into a rain-soaked neon station in Nightline](docs/examples/nightline-arrival.gif)
 
 **Nightline** follows one train through a rain-soaked station, a pixel city and a chrome rail loop. Its 14-shot Director Plan mixes Blender, Seedance and code-rendered scenes. [60-second silent picture cut](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [Frame-by-frame revision comparison](docs/examples/stay-word-ab.mp4) · [Shot list and cue frames](docs/examples/nightline-cues.json)
+
+## Step inside the edit
+
+[![The PHASE / 01 edit in VF2 Studio, with the shot inspector and separate caption, picture and waveform tracks](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
+
+Scrub to **44 seconds** and press Space. The tunnel narrows just before the bass lands. Select the warm burst on the timeline to read its shot decision, or use the arrow keys to step through the cut. The public Studio opens this 17-shot project in read-only mode. The local app also accepts new songs and runs generation. [Explore the director canvas](https://chanlyccc.github.io/VibeFilming/project/direction.html) · [Download the offline screening ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/phase-01-offline.zip)
 
 ## Two cuts to watch with sound
 
