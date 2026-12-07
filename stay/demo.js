@@ -24,6 +24,12 @@
     studio.update(state);
     const video = root.querySelector('video.vf-video');
     if (video) video.poster = 'poster.jpg';
+    const frame = new URLSearchParams(location.search).get('frame');
+    if (video && frame !== null && /^\d+$/.test(frame)) {
+      const inspect = () => studio.inspectFrame(Number(frame));
+      if (video.readyState >= HTMLMediaElement.HAVE_METADATA) inspect();
+      else video.addEventListener('loadedmetadata', inspect, {once: true});
+    }
   } catch (error) {
     const link = document.createElement('a');
     link.href = 'screening.html';
