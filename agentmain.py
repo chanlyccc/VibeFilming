@@ -426,7 +426,7 @@ if __name__ == '__main__':
                     agent,
                 )
                 if studio:
-                    print(f'\n\x1b[92m● CineTakt Studio\x1b[0m {studio["url"]}  '
+                    print(f'\n\x1b[92m● VibeFilming Studio\x1b[0m {studio["url"]}  '
                           f'\x1b[90m(剪辑工作台 · 制作流程 · 导演对话)\x1b[0m\n', flush=True)
                     if args.open_studio:
                         import webbrowser
@@ -470,7 +470,7 @@ if __name__ == '__main__':
             try: model = agent.get_llm_name(model=True) or '?'
             except Exception: model = '?'
             try:
-                sys.stdout.write(f'\x1b[92m✦\x1b[0m \x1b[1mCineTakt\x1b[0m '
+                sys.stdout.write(f'\x1b[92m✦\x1b[0m \x1b[1mVibeFilming\x1b[0m '
                                  f'\x1b[90m· cli · model:\x1b[0m {model}\n'
                                  f'\x1b[90m  (Enter 发送 · Ctrl+J 换行 · Ctrl+C 两次或 Ctrl+D 退出)\x1b[0m\n')
                 sys.stdout.flush()

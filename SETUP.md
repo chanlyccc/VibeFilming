@@ -1,10 +1,8 @@
-# 镜律 CineTakt 启动与环境配置指南
+# VibeFilming 启动与环境配置指南
 
 本文档面向第一次在本地把项目跑起来的人，讲清楚：**装什么环境、填什么配置、怎么启动前端（Studio 网页 + 实时画布）、常见坑怎么排。**
 
 > 只想看产品能力和使用示例，请看 [README.md](./README.md) 和 [DIRECTOR_GUIDE.md](./DIRECTOR_GUIDE.md)。
-
-安装完成后可运行 `.venv/bin/cinetakt --version` 查看版本，`.venv/bin/cinetakt run --open-studio` 打开导演工作台。原有的 `vibefilming` 命令和配置文件仍然可用。
 
 ---
 
@@ -123,7 +121,7 @@ test -f vibefilming.config.json || cp vibefilming.config.example.json vibefilmin
 启动成功后终端会打印链接：
 
 ```
-● CineTakt Studio http://127.0.0.1:8764/   (左侧对话 · 右侧实时画布)
+● VibeFilming Studio http://127.0.0.1:8764/   (左侧对话 · 右侧实时画布)
 ```
 
 - **Studio 主界面**：默认 `http://127.0.0.1:8764/`，左侧对话、右侧工作流画布。

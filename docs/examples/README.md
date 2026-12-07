@@ -1,4 +1,4 @@
-# 镜律 CineTakt 放映室 · 看成片，也看镜头怎么做
+# VF2 放映室 · 看成片，也看镜头怎么做
 
 [在线剪辑工作台](https://chanlyccc.github.io/VibeFilming/) · [返回首页](../../README.md) · [下载三支完整展示片](https://github.com/chanlyccc/VibeFilming/releases/tag/showcase-v1)
 

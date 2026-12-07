@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# CineTakt 一键安装脚本
+# VibeFilming 一键安装脚本
 # 用法：bash setup.sh
 set -e
 

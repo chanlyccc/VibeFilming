@@ -1,4 +1,4 @@
-"""Preview the actual CineTakt Studio with the music capability attached.
+"""Preview the actual VibeFilming Studio with the music capability attached.
 
 Does not construct a paid LLM client. For normal chat use agentmain.py, whose
 tool discovery now includes music_director and the music-direction skill.
@@ -39,6 +39,6 @@ ws.set_active_project(pid)
 music.sync_workspace(p)
 server=studio.start_studio_server(None,port=args.port)
 if not server:raise SystemExit('预览端口已被占用')
-print('CineTakt integrated Studio:',server['url'],flush=True)
+print('VibeFilming integrated Studio:',server['url'],flush=True)
 print('Chat model is not connected in this preview; no paid calls are made.',flush=True)
 threading.Event().wait()

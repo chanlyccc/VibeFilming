@@ -33,5 +33,5 @@ const steps=[['理解输入','视频作为可剪素材；原片音轨提取为�
 $('actual').textContent=`本次采用已有素材剪辑，动作落点来自会话抽帧观察。没有独立远程视觉 API 调用，没有视频模型新生成画面，也没有使用变速或代码特效。末尾 ${data.settings.tail||0} 秒静音为收尾设计。`;
 $('limitations').textContent=`证据边界：${data.evidence.provenance.limitations} ${data.validation.limits} 报告中的视频是同版剪辑的便携预览，技术检查数据来自正式导出。`;
 $('shotCount').textContent=`${rows.length} 个镜头`;
-$('saveReport').onclick=()=>{const blob=new Blob([originalDocument],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='CineTakt-音乐制作说明.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('saveReport').onclick=()=>{const blob=new Blob([originalDocument],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='VibeFilming-音乐制作说明.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 showShot(0);update(0);

@@ -168,12 +168,14 @@
       return node;
     }
 
-    function seek(frame, {play = false, useMaster = true} = {}) {
+    function seek(frame, {play = false, useMaster = true, insideFrame = false} = {}) {
       if (useMaster && source) closeSource();
       const end = Math.max(0, (frames() || current.film?.frames || 1) - 1);
       playFrame = Math.max(0, Math.min(end, Math.round(frame)));
       if (canSeek()) {
-        player.currentTime = playFrame / fps();
+        // Seek slightly inside the frame for visual inspection. Some decoders show
+        // the preceding image when the exact boundary rounds down in media time.
+        player.currentTime = (playFrame + (insideFrame ? 0.25 : 0)) / fps();
         if (play) player.play().catch(() => player.focus());
       }
       sync();
@@ -196,7 +198,7 @@
     }
 
     function sync(fromVideo = false) {
-      if (fromVideo && canSeek()) playFrame = Math.round(player.currentTime * fps());
+      if (fromVideo && canSeek()) playFrame = Math.floor(player.currentTime * fps() + 1e-6);
       if (readout) readout.textContent = tc(playFrame, fps());
       if (rulerSeek) rulerSeek.value = playFrame;
       if (head) head.style.left = (frames() ? Math.min(100, playFrame / frames() * 100) : 0) + '%';
@@ -839,7 +841,7 @@
     function canvasView() {
       if (!canvasPanel) {
         canvasFrame = el('iframe', '', 'vf-canvas-frame');
-        canvasFrame.title = 'CineTakt 工作流画布';
+        canvasFrame.title = 'VibeFilming 工作流画布';
         canvasEmpty = el('p', '', 'vf-canvas-empty');
         canvasEmpty.setAttribute('role', 'status');
         canvasPanel = group('section', 'vf-canvas-view', canvasFrame, canvasEmpty);
@@ -1025,12 +1027,19 @@
       } else if (['ArrowLeft', 'ArrowRight'].includes(event.key) && frames()) {
         event.preventDefault();
         player?.pause();
-        seek(playFrame + (event.key === 'ArrowLeft' ? -1 : 1));
+        seek(playFrame + (event.key === 'ArrowLeft' ? -1 : 1), {insideFrame: true});
       }
     });
     update({});
     return {
       update,
+      inspectFrame(frame) {
+        if (!canSeek() || !Number.isInteger(frame) || frame < 0 || frame >= frames()) return;
+        player.pause();
+        const shot = shots().find(row => row.start <= frame && frame < row.end);
+        if (shot) selectShot(shot.id, false);
+        seek(frame, {insideFrame: true});
+      },
       setDetails(next) {
         detailAvailability = next;
         updateDetails();

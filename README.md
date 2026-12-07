@@ -1,20 +1,24 @@
-# 镜律 CineTakt · AI 音乐视频导演
+# VibeFilming 2.0 · AI 音乐视频导演
 
 [打开 Studio 在线演示](https://chanlyccc.github.io/VibeFilming/) · [English](README.en.md) · [作品放映室](docs/examples/README.md) · [本地安装](SETUP.md)
 
-**同一句「STAY」唱了两遍，第二遍该怎么拍？** 在《末班信号》里，我们把这个词放进站台的电子屏。人声进来前，屏幕先暗两帧。歌手一开口，整块字牌亮起来，字和镜头一起震动，再各自回弹。两次落点分别在第 514 和 541 帧。
+**同一句「STAY」唱了两遍，第二遍该怎么拍？** 在《末班信号》里，歌词写在站台的电子屏上。第二次唱到这个词之前，站牌先暗两帧。人声一进，四个字母和镜头一起向前冲，再各自回弹。
 
-![《末班信号》实拍感生成镜头。一位乘客站在粉色灯箱旁，青蓝色列车驶过雨夜站台。](docs/examples/nightline-arrival.gif)
+[![VibeFilming 2.0 剪辑工作台实屏。中央显示 STAY 字牌，下方是字幕、画面和音频波形，播放头停在第 541 帧。](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/?frame=541)
 
-**《末班信号》** · 60 秒 · 14 镜。上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。往后看，同一列车还会穿过像素夜城、液态铬轨道和三维拱廊。[播放带音乐与歌词的定稿](https://chanlyccc.github.io/VibeFilming/) · [下载无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [逐镜时间线与工具](docs/examples/nightline-cues.json)
+**点上图，工作台就停在截图这一帧。** 按两下 ← 回到暗场，再按两下 → 看字牌亮起。想判断它和人声贴不贴，从 20.5 秒开始按空格试听。时间线是 24 fps，左右方向键每次移动一帧。[从 20.5 秒听两个词头](https://chanlyccc.github.io/VibeFilming/?frame=492) · [从电视机开场看 60 秒成片](https://chanlyccc.github.io/VibeFilming/)
 
-镜律 CineTakt（原 VF2.0）把一首歌、一个创意和手头的素材放进同一张导演画布。你可以听着歌写下「这两秒还不够狠」，回到那一镜调整字光、机位或切点，再把两版放在同一帧比较。
+### 相隔两帧，字牌发生了什么？
 
-## 在 Studio 里听《STAY》，看那两个词怎么落下
+| 第 539 帧 · 字牌熄灯 | 第 541 帧 · 第二个 STAY 亮起 |
+| --- | --- |
+| [![第 539 帧的工作台监视器，屏幕留着边框，字光已经熄灭](docs/examples/stay-frame-539.jpg)](https://chanlyccc.github.io/VibeFilming/?frame=539) | [![第 541 帧的工作台监视器，四个字母撑满站牌](docs/examples/stay-frame-541.jpg)](https://chanlyccc.github.io/VibeFilming/?frame=541) |
 
-[![《STAY · 末班信号》工作台，站台字牌在第二次词头亮起，字幕、镜头和音频波形位于同一条时间线上。](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
+《末班信号》有 14 个镜头，配乐采用 The Kid LAROI 与 Justin Bieber 的《STAY》（Adt Remix），保留定稿歌词字幕。点时间线上的任一镜头，就能查它的制作工具和导演选型。到 37 秒，留意车窗怎样把雨夜站台带进像素电车。[看导演画布](https://chanlyccc.github.io/VibeFilming/stay/project/direction.html) · [下载离线放映版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/STAY-Halo-offline.zip)
 
-点图从电视机开场播放 **60 秒回响版**，配乐是 The Kid LAROI 与 Justin Bieber 的《STAY》（Adt Remix），保留定稿的歌词字幕。把时间线拖到 **20.5 秒**，听两次词头，看站牌在第 514、541 帧亮起。继续看到 **37 秒**，车窗擦过镜头，雨夜站台切进像素电车。14 个镜头都可以点选，左右方向键可逐帧查看。[打开导演画布](https://chanlyccc.github.io/VibeFilming/stay/project/direction.html) · [下载离线放映版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/STAY-Halo-offline.zip)
+![《末班信号》雨夜到站镜头，青蓝色列车从粉色灯箱旁驶过](docs/examples/nightline-arrival.gif)
+
+上面是 Seedance 生成的到站镜头，站牌编号由 Canvas 叠入。后面的像素电车、液态铬轨道和三维拱廊也在同一张导演计划里。VibeFilming 把音乐、素材和剧本放进同一条制作流程，你可以听着歌指出要修改的那两秒，再按帧比较前后两版。[逐镜时间线与工具](docs/examples/nightline-cues.json) · [下载无声画面版](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4)
 
 ## 戴上耳机，看两种完全不同的卡点
 

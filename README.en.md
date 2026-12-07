@@ -1,18 +1,24 @@
-# CineTakt · AI Music Video Director
+# VibeFilming 2.0 · AI Music Video Director
 
 [Open Studio demo](https://chanlyccc.github.io/VibeFilming/) · [中文](README.md) · [Screening room and credits](docs/examples/README.md) · [API and credentials](docs/API.md)
 
-A singer asks someone to stay twice. How do you give the second plea its own cut? In *Nightline*, the lyric lives on a station sign. The light drops out for two frames before the word lands. At frames 514 and 541, the letters and camera punch forward together, then settle at different speeds.
+**The singer asks someone to stay twice. What should change on the second word?** In *Nightline*, the lyric lives on a station sign. The letters go dark for two frames before the second vocal accent, then punch forward with the camera.
+
+[![The VibeFilming 2.0 editor paused on frame 541 of STAY, with the lyric, picture and audio waveform aligned under the playhead](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/?frame=541)
+
+**Click the screenshot to open the same frame in Studio.** Press ← twice to see the unlit sign, then → twice to bring the letters back. To judge the timing by ear, start at 20.5 seconds and press Space. Each arrow-key step moves one frame at 24 fps. [Listen to both vocal accents](https://chanlyccc.github.io/VibeFilming/?frame=492) · [Play the 60-second film from the CRT opening](https://chanlyccc.github.io/VibeFilming/)
+
+### Two frames across a vocal accent
+
+| Frame 539 · the letters go dark | Frame 541 · the second STAY hits |
+| --- | --- |
+| [![Studio monitor at frame 539 with the words extinguished](docs/examples/stay-frame-539.jpg)](https://chanlyccc.github.io/VibeFilming/?frame=539) | [![Studio monitor at frame 541 with STAY filling the sign](docs/examples/stay-frame-541.jpg)](https://chanlyccc.github.io/VibeFilming/?frame=541) |
+
+The 14-shot Halo cut features the Adt Remix of *STAY* by The Kid LAROI and Justin Bieber, with finished lyric captions. Click any shot on the timeline to inspect its production route. Around 37 seconds a passing window pillar carries the train into a pixel city. [Director canvas](https://chanlyccc.github.io/VibeFilming/stay/project/direction.html) · [Offline screening ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/STAY-Halo-offline.zip)
 
 ![A train pulls into a rain-soaked neon station in Nightline](docs/examples/nightline-arrival.gif)
 
-**Nightline** follows one train through a rain-soaked station, a pixel city and a chrome rail loop. Its 14-shot Director Plan mixes Blender, Seedance and code-rendered scenes. [60-second silent picture cut](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4) · [Frame-by-frame revision comparison](docs/examples/stay-word-ab.mp4) · [Shot list and cue frames](docs/examples/nightline-cues.json)
-
-## Step inside the STAY edit
-
-[![The station sign at the second vocal accent in STAY, with separate caption, shot and waveform tracks](docs/examples/studio-editor.jpg)](https://chanlyccc.github.io/VibeFilming/)
-
-Play the **60-second Halo cut** from the CRT opening with its finished lyric captions and the Adt Remix of *STAY* by The Kid LAROI and Justin Bieber. Scrub to **20.5 seconds** to hear the two vocal accents land on frames 514 and 541. Around **37 seconds**, a passing window pillar carries the train into a pixel city. Select any of the 14 shots or use the arrow keys to step one frame at a time. [Director canvas](https://chanlyccc.github.io/VibeFilming/stay/project/direction.html) · [Offline screening ZIP](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/STAY-Halo-offline.zip)
+The station shot combines Seedance footage with a Canvas sign overlay. The same Director Plan takes the train through a pixel city and onto a chrome rail loop. [Shot list and cue frames](docs/examples/nightline-cues.json) · [Frame-matched revision comparison](docs/examples/stay-word-ab.mp4) · [Silent picture cut](https://github.com/chanlyccc/VibeFilming/releases/download/showcase-v1/nightline-picture-cut.mp4)
 
 ## Two cuts to watch with sound
 
@@ -21,7 +27,7 @@ Play the **60-second Halo cut** from the CRT opening with its finished lyric cap
 
 ## Direct a song of your own
 
-CineTakt (formerly VibeFilming 2.0) analyzes your music and footage in parallel, writes a script, then selects a production route for each shot. Use generated video for a performance, Blender or Three.js for a camera move, and Canvas or WebGL for a graphic that needs to land on an exact frame. Inspect the plan, compare revisions and export MP4, SRT or an offline viewing package.
+VibeFilming analyzes your music and footage in parallel, writes a script, then selects a production route for each shot. Use generated video for a performance, Blender or Three.js for a camera move, and Canvas or WebGL for a graphic that needs to land on an exact frame. Inspect the plan, compare revisions and export MP4, SRT or an offline viewing package.
 
 From a source checkout with Python 3.10–3.13 on macOS or Linux:
 
